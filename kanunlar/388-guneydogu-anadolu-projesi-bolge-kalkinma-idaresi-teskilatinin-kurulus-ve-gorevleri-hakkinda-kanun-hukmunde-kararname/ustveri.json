@@ -1,0 +1,18 @@
+{
+  "law_number": "388",
+  "title": "GÜNEYDOĞU ANADOLU PROJESİ BÖLGE KALKINMA İDARESİ TEŞKİLATININ KURULUŞ VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "388-guneydogu-anadolu-projesi-bolge-kalkinma-idaresi-teskilatinin-kurulus-ve-gorevleri-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1989-11-06",
+    "number": "20334"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103409",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103409",
+  "source_type": "KHK",
+  "content_sha256": "12ba66e8e19ef33b8c82e65c70634f25485985c4aee9fef5aade5af59a7a443a",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "375",
+  "title": "657 SAYILI DEVLET MEMURLARI KANUNU, 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU, 2802 SAYILI HAKİMLER VE SAVCILAR KANUNU, 2914 SAYILI YÜKSEKÖĞRETİM PERSONEL KANUNU, 5434 SAYILI T.C. EMEKLİ SANDIĞI KANUNU İLE DİĞER BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI, DEVLET MEMURLARI VE DİĞER KAMU GÖREVLİLERİNE MEMURİYET TABAN AYLIĞI VE KIDEM AYLIĞI İLE EK TAZMİNAT ÖDENMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "375-657-sayili-devlet-memurlari-kanunu-926-sayili-turk-silahli-kuvvetleri-personel-kanunu-2802-sayili-hakimler-ve-savcilar-kanunu-2914-say-103277",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "20211 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103277",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103277",
+  "source_type": "KHK",
+  "content_sha256": "67e7c955f4ff2ae70f082c8ec79a629a64dd5e65d108b3dab371da70b1d286fc",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

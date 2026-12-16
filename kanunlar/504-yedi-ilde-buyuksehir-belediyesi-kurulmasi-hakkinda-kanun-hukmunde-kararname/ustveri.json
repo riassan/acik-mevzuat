@@ -1,0 +1,18 @@
+{
+  "law_number": "504",
+  "title": "YEDİ İLDE BÜYÜKŞEHİR BELEDİYESİ KURULMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "504-yedi-ilde-buyuksehir-belediyesi-kurulmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1993-09-09",
+    "number": "21693"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103387",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103387",
+  "source_type": "KHK",
+  "content_sha256": "ac60993b3148cd640c56d17863748e63f96dea0ea86c1a02fe46d4282e8c91da",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

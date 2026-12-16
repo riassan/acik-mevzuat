@@ -1,0 +1,18 @@
+{
+  "law_number": "23",
+  "title": "TÜRKİYE UZAY AJANSI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 23)",
+  "slug": "23-turkiye-uzay-ajansi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-23",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2018-12-13",
+    "number": "30624"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114894",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114894",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "4deab1381df04b4ebafe4dd3c339b5b26d95cb54b1db57f7da10ce6e3c7d38d3",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

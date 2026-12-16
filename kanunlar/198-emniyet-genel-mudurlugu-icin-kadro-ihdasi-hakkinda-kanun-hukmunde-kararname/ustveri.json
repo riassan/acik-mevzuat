@@ -1,0 +1,18 @@
+{
+  "law_number": "198",
+  "title": "EMNİYET GENEL MÜDÜRLÜĞÜ İÇİN KADRO İHDASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "198-emniyet-genel-mudurlugu-icin-kadro-ihdasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1984-05-08",
+    "number": "18395"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103456",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103456",
+  "source_type": "KHK",
+  "content_sha256": "7319fe176d324e6c34ea45c6064f72403c512bb0b3aa109395d9601c7415e264",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

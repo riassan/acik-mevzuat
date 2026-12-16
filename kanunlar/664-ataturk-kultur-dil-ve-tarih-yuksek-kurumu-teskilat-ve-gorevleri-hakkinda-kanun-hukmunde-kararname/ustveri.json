@@ -1,0 +1,18 @@
+{
+  "law_number": "664",
+  "title": "ATATÜRK KÜLTÜR, DİL VE TARİH YÜKSEK KURUMU TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "664-ataturk-kultur-dil-ve-tarih-yuksek-kurumu-teskilat-ve-gorevleri-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2011-11-02",
+    "number": "28103 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103321",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103321",
+  "source_type": "KHK",
+  "content_sha256": "3be27e9e278ddb3e04f2be41192d96df1cfa8fe9b97f74650819c16323eb5df4",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

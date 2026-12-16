@@ -1,0 +1,18 @@
+{
+  "law_number": "10",
+  "title": "RESMÎ GAZETE HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 10)",
+  "slug": "10-resmi-gazete-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-10",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "30479"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114897",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114897",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "4ef1eb32267e1fc998edd1cc4d9e1f082f939692fa13f1fd341b4c525ca4d98e",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

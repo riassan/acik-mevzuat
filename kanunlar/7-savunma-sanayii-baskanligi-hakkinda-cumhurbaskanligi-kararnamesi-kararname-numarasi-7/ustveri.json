@@ -1,0 +1,18 @@
+{
+  "law_number": "7",
+  "title": "SAVUNMA SANAYİİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 7)",
+  "slug": "7-savunma-sanayii-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-7",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2018-07-15",
+    "number": "30479"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114839",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114839",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "403b4fe427bada3a2134817b29caeca735b81e597043f09d6af976176be0111e",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

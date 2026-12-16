@@ -1,0 +1,18 @@
+{
+  "law_number": "652",
+  "title": "ÖZEL BARINMA HİZMETİ VEREN KURUMLAR VE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "652-ozel-barinma-hizmeti-veren-kurumlar-ve-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "28054"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103306",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103306",
+  "source_type": "KHK",
+  "content_sha256": "093a7987b051c981fcdd8dede89b296ba46b0f1f6d339996bb602b3bb53c7e82",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

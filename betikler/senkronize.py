@@ -602,7 +602,13 @@ def mode_reindex(args: argparse.Namespace) -> int:
 
 
 def mode_daily(args: argparse.Namespace) -> int:
-    types = types_arg(args.types)
+    previous_state = load_json(STATE_PATH, {})
+    requested_types = types_arg(args.types)
+    tracked_types = [
+        t for t in (previous_state.get("types") or [])
+        if t in SUPPORTED_TYPES and t not in requested_types
+    ]
+    types = requested_types + tracked_types
     catalog_live = True
     try:
         docs = list_documents(types)
@@ -621,7 +627,6 @@ def mode_daily(args: argparse.Namespace) -> int:
         )
 
     current_state = catalog_state(docs)
-    previous_state = load_json(STATE_PATH, {})
     previous_map = {
         str(d.get("mevzuatId") or ""): d
         for d in (previous_state.get("documents") or [])
@@ -648,7 +653,7 @@ def mode_daily(args: argparse.Namespace) -> int:
     day_bucket = date.today().toordinal() % args.rotation_buckets
     rotation = {
         sid for sid, item in current_map.items()
-        if str(item.get("_source_type") or "") == "KANUN"
+        if str(item.get("_source_type") or "") in ("KANUN", "CB_KARARNAME", "KHK")
         and int(hashlib.sha256(sid.encode()).hexdigest()[:8], 16) % args.rotation_buckets == day_bucket
     }
 
@@ -709,7 +714,7 @@ def mode_daily(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser()
     p.add_argument("--mode", choices=("daily", "catalog", "shard", "reindex"), default="daily")
-    p.add_argument("--types", default="KANUN,MULGA")
+    p.add_argument("--types", default="KANUN,MULGA,CB_KARARNAME,KHK")
     p.add_argument("--delay", type=float, default=0.35)
     p.add_argument("--min-documents", type=int, default=1000)
     p.add_argument("--catalog-out", default="/tmp/mevzuat-catalog.json")

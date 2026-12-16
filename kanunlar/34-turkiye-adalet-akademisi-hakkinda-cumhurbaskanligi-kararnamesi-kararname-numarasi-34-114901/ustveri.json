@@ -1,0 +1,18 @@
+{
+  "law_number": "34",
+  "title": "TÜRKİYE ADALET AKADEMİSİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 34)",
+  "slug": "34-turkiye-adalet-akademisi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-34-114901",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2019-05-02",
+    "number": "30762"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114901",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114901",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "86a7212ea4364d3c5ddedb6949a00eedc0ca7d5dd9aec5fe0328dea9bdebd283",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

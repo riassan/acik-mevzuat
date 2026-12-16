@@ -1,0 +1,18 @@
+{
+  "law_number": "136",
+  "title": "OLAĞANÜSTÜ HAL KAPSAMINDA SANAYİ İŞYERLERİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 136)",
+  "slug": "136-olaganustu-hal-kapsaminda-sanayi-isyerlerine-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-136-119777",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2023-03-12",
+    "number": "32130"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/119777",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "119777",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "51bf51ea55c69e970c07d9ffec84bd0452399d507c9b8ac7182d34cf303258ff",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

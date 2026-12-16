@@ -1,0 +1,18 @@
+{
+  "law_number": "123",
+  "title": "BAZI KAMU KURUM VE KURULUŞLARINA KADRO İHDAS EDİLMESİ VE İHDAS EDİLEN KADROLARA EMSAL BELİRLENMESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 123)",
+  "slug": "123-bazi-kamu-kurum-ve-kuruluslarina-kadro-ihdas-edilmesi-ve-ihdas-edilen-kadrolara-emsal-belirlenmesi-hakkinda-cumhurbaskanligi-kararname-114816",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2023-02-15",
+    "number": "32105"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114816",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114816",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "02176b5e20443cb7b618f99028f8b35ff3791b0d49115237d9ac895d422b9d76",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

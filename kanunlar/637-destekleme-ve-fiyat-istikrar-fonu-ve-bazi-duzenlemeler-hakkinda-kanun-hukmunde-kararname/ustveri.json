@@ -1,0 +1,18 @@
+{
+  "law_number": "637",
+  "title": "DESTEKLEME VE FİYAT İSTİKRAR FONU VE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "637-destekleme-ve-fiyat-istikrar-fonu-ve-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "27958 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103362",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103362",
+  "source_type": "KHK",
+  "content_sha256": "dafeb5b8ab545994176fe3f1741cbed08eda56ea0508788ec35144005755130f",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

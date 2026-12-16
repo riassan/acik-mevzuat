@@ -1,0 +1,18 @@
+{
+  "law_number": "138",
+  "title": "OLAĞANÜSTÜ HAL KAPSAMINDA BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 138)",
+  "slug": "138-olaganustu-hal-kapsaminda-bazi-tedbirlerin-alinmasi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-138-120124",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2023-03-31",
+    "number": "32149"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/120124",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "120124",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "cbc12857b60acfdfce21dd4d6b8f0cb2fd7c888164090b57a1a7a656fc2ec6d6",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

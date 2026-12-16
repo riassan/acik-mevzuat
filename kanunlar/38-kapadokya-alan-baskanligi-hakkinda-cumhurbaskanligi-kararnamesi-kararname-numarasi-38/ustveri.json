@@ -1,0 +1,18 @@
+{
+  "law_number": "38",
+  "title": "KAPADOKYA ALAN BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 38)",
+  "slug": "38-kapadokya-alan-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-38",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2019-06-01",
+    "number": "30791"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114859",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114859",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "ceb1ddbdc6ccee3185bb00cd6f483486bc7dcc0d31501d5e120686bb1108f919",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

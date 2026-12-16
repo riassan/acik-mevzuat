@@ -1,0 +1,18 @@
+{
+  "law_number": "383",
+  "title": "ÖZEL ÇEVRE KORUMA KURUMU BAŞKANLIĞI KURULMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "383-ozel-cevre-koruma-kurumu-baskanligi-kurulmasina-dair-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1989-11-13",
+    "number": "20341"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103406",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103406",
+  "source_type": "KHK",
+  "content_sha256": "9178e3fe7e8451b4ed384595bff2a7a16f4cba832fe67b79db45d677ddb3625c",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

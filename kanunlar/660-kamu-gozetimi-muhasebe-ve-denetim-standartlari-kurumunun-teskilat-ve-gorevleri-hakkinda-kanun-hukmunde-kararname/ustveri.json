@@ -1,0 +1,18 @@
+{
+  "law_number": "660",
+  "title": "KAMU GÖZETİMİ,  MUHASEBE VE DENETİM STANDARTLARI KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "660-kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumunun-teskilat-ve-gorevleri-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "28103"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103295",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103295",
+  "source_type": "KHK",
+  "content_sha256": "c9cd5f8c1cb30df198be2cf3092e5c81a4689984193f985de65cf1ccae69aed3",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

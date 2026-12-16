@@ -1,0 +1,18 @@
+{
+  "law_number": "301",
+  "title": "2547 SAYILI YÜKSEKÖĞRETİM KANUNUNUN İKİ MADDESİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "301-2547-sayili-yuksekogretim-kanununun-iki-maddesinin-degistirilmesine-dair-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1987-12-21",
+    "number": "19671"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103427",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103427",
+  "source_type": "KHK",
+  "content_sha256": "254879a2432dcec0873c7e592c69216ed03f3a2df77427b0a8df868ba572c1f7",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

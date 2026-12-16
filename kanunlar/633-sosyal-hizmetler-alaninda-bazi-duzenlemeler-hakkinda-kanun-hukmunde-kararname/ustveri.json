@@ -1,0 +1,18 @@
+{
+  "law_number": "633",
+  "title": "SOSYAL HİZMETLER ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "633-sosyal-hizmetler-alaninda-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2011-06-08",
+    "number": "27958 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103356",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103356",
+  "source_type": "KHK",
+  "content_sha256": "55715df55238b2ddc55e327b260489976bd1a71a3445a09025d47cf28f83e3d1",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

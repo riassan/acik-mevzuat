@@ -1,0 +1,18 @@
+{
+  "law_number": "144",
+  "title": "DOĞAL GAZ TÜKETİMİNE İLİŞKİN SİSTEM KULLANIM BEDELLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 144)",
+  "slug": "144-dogal-gaz-tuketimine-iliskin-sistem-kullanim-bedelleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-144",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2023-05-01",
+    "number": "32177"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/121387",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "121387",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "63ac267f85a6ca7b1598dc4bac7bfc30270ff153550489255116ac68a1abf0c8",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

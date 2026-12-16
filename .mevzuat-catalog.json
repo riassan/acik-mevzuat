@@ -2,11 +2,517 @@
   "source": "https://mevzuat.adalet.gov.tr",
   "catalog_api": "https://bedesten.adalet.gov.tr/mevzuat/searchDocuments",
   "types": [
+    "CB_KARARNAME",
     "KANUN",
+    "KHK",
     "MULGA"
   ],
-  "documents_total": 1085,
+  "documents_total": 1204,
   "documents": [
+    {
+      "mevzuatId": "114832",
+      "mevzuatNo": "1",
+      "mevzuatAdi": "CUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 1)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30474",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114897",
+      "mevzuatNo": "10",
+      "mevzuatAdi": "RESMÎ GAZETE HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 10)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114856",
+      "mevzuatNo": "102",
+      "mevzuatAdi": "DEVLET YARDIMLARININ UYGULANMASI, KOORDİNASYONU, İZLENMESİ VE DEĞERLENDİRİLMESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 102)",
+      "resmiGazeteTarihi": "2022-06-09T10:46:58.117",
+      "resmiGazeteSayisi": "31861",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=102&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114899",
+      "mevzuatNo": "11",
+      "mevzuatAdi": "DEVLET ARŞİVLERİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 11)",
+      "resmiGazeteTarihi": "2018-07-16T00:00:00",
+      "resmiGazeteSayisi": "30480",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114837",
+      "mevzuatNo": "117",
+      "mevzuatAdi": "ULUDAĞ ALAN BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 117)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "32085",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=117&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114841",
+      "mevzuatNo": "12",
+      "mevzuatAdi": "MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 12)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30480",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114828",
+      "mevzuatNo": "120",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA YARGI ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 120)",
+      "resmiGazeteTarihi": "2023-02-11T00:00:00",
+      "resmiGazeteSayisi": "32101 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=120&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114830",
+      "mevzuatNo": "121",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA SAĞLIK ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 121)",
+      "resmiGazeteTarihi": "2023-02-13T00:00:00",
+      "resmiGazeteSayisi": "32103",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=121&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114826",
+      "mevzuatNo": "122",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA KAMU PERSONELİNE İLİŞKİN ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 122)",
+      "resmiGazeteTarihi": "2023-02-15T00:00:00",
+      "resmiGazeteSayisi": "32105",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=122&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114816",
+      "mevzuatNo": "123",
+      "mevzuatAdi": "BAZI KAMU KURUM VE KURULUŞLARINA KADRO İHDAS EDİLMESİ VE İHDAS EDİLEN KADROLARA EMSAL BELİRLENMESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 123)",
+      "resmiGazeteTarihi": "2023-02-15T00:00:00",
+      "resmiGazeteSayisi": "32105",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=123&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114819",
+      "mevzuatNo": "124",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA BANKALAR VE KONSOLİDE DENETİME TÂBİ KURULUŞLARCA YAPILACAK BAĞIŞ VE YARDIMLARA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 124)",
+      "resmiGazeteTarihi": "2023-02-17T00:00:00",
+      "resmiGazeteSayisi": "32107",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=124&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114810",
+      "mevzuatNo": "125",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA ÇALIŞMA VE SOSYAL GÜVENLİK ALANINA İLİŞKİN ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 125)",
+      "resmiGazeteTarihi": "2023-02-22T00:00:00",
+      "resmiGazeteSayisi": "32112",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=125&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "118130",
+      "mevzuatNo": "126",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA YERLEŞME VE YAPILAŞMAYA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 126)",
+      "resmiGazeteTarihi": "2023-02-24T00:00:00",
+      "resmiGazeteSayisi": "32114",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=126&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119745",
+      "mevzuatNo": "127",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA KAMU ALIMLARI, ALACAKLARI VE SOSYAL TESİSLERİNE İLİŞKİN BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 127)",
+      "resmiGazeteTarihi": "2023-03-03T00:00:00",
+      "resmiGazeteSayisi": "32121",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=127&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119748",
+      "mevzuatNo": "129",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA YÜKSEKÖĞRETİM ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 129)",
+      "resmiGazeteTarihi": "2023-03-03T00:00:00",
+      "resmiGazeteSayisi": "32121",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=129&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114862",
+      "mevzuatNo": "13",
+      "mevzuatAdi": "STRATEJİ VE BÜTÇE BAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 13)",
+      "resmiGazeteTarihi": "2018-07-24T00:00:00",
+      "resmiGazeteSayisi": "30388",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119747",
+      "mevzuatNo": "130",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA SOSYAL HİZMETLER ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 130)",
+      "resmiGazeteTarihi": "2023-03-03T00:00:00",
+      "resmiGazeteSayisi": "32121",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=130&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119746",
+      "mevzuatNo": "131",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA EĞİTİM ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 131)",
+      "resmiGazeteTarihi": "2023-03-03T00:00:00",
+      "resmiGazeteSayisi": "32121",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=131&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119773",
+      "mevzuatNo": "132",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 132)",
+      "resmiGazeteTarihi": "2023-03-10T00:00:00",
+      "resmiGazeteSayisi": "32128",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=132&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119772",
+      "mevzuatNo": "133",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA DEPREM SEBEBİYLE YERLEŞİM YERİNİ DEĞİŞTİREN KİŞİLERİN HAKLARININ KORUNMASINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 133)",
+      "resmiGazeteTarihi": "2023-03-10T00:00:00",
+      "resmiGazeteSayisi": "32128",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=133&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119779",
+      "mevzuatNo": "134",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA BÖLGESEL KALKINMA İLE YATIRIM TEŞVİKLERİNE İLİŞKİN ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 134)",
+      "resmiGazeteTarihi": "2023-03-12T00:00:00",
+      "resmiGazeteSayisi": "32130",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=134&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119778",
+      "mevzuatNo": "135",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA TARIM ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 135)",
+      "resmiGazeteTarihi": "2023-03-12T00:00:00",
+      "resmiGazeteSayisi": "32130",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=135&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "119777",
+      "mevzuatNo": "136",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA SANAYİ İŞYERLERİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 136)",
+      "resmiGazeteTarihi": "2023-03-12T00:00:00",
+      "resmiGazeteSayisi": "32130",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=136&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "120065",
+      "mevzuatNo": "137",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA ENERJİ TÜKETİM BEDELLERİNİN TERKİNİNE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 137)",
+      "resmiGazeteTarihi": "2023-03-21T00:00:00",
+      "resmiGazeteSayisi": "32139",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=137&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "120124",
+      "mevzuatNo": "138",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 138)",
+      "resmiGazeteTarihi": "2023-03-31T00:00:00",
+      "resmiGazeteSayisi": "32149",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=138&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114853",
+      "mevzuatNo": "14",
+      "mevzuatAdi": "İLETİŞİM BAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 14)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30488",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=14&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "120186",
+      "mevzuatNo": "140",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA ELEKTRONİK HABERLEŞME ALANI İLE SU YAPILARI DENETİM HİZMETLERİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 140)",
+      "resmiGazeteTarihi": "2023-04-06T00:00:00",
+      "resmiGazeteSayisi": "32155",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=140&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "120266",
+      "mevzuatNo": "142",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA AFET VE ACİL DURUM YÖNETİMİ ALANINDA ALINAN BAZI TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 142)",
+      "resmiGazeteTarihi": "2023-04-13T00:00:00",
+      "resmiGazeteSayisi": "32162",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=142&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "120515",
+      "mevzuatNo": "143",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA YENİLENEBİLİR ENERJİ KAYNAK ALANLARI YATIRIMLARINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 143)",
+      "resmiGazeteTarihi": "2023-04-20T00:00:00",
+      "resmiGazeteSayisi": "32169",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=143&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "121387",
+      "mevzuatNo": "144",
+      "mevzuatAdi": "DOĞAL GAZ TÜKETİMİNE İLİŞKİN SİSTEM KULLANIM BEDELLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 144)",
+      "resmiGazeteTarihi": "2023-05-01T00:00:00",
+      "resmiGazeteSayisi": "32177",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=144&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "121998",
+      "mevzuatNo": "146",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL KAPSAMINDA MÜLKİYETİ VAKIFLAR GENEL MÜDÜRLÜĞÜNE VE MAZBUT VAKIFLARA AİT TAŞINMAZLAR HAKKINDA ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 146)",
+      "resmiGazeteTarihi": "2023-05-06T00:00:00",
+      "resmiGazeteSayisi": "32182",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=146&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "128591",
+      "mevzuatNo": "148",
+      "mevzuatAdi": "TÜRKİYE OKUL SPORLARI FEDERASYONUNUN KAPATILMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 148)",
+      "resmiGazeteTarihi": "2023-06-09T00:00:00",
+      "resmiGazeteSayisi": "32216",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=148&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "224100",
+      "mevzuatNo": "159",
+      "mevzuatAdi": "BAZI KAMU KURUM VE KURULUŞLARINA KADRO İHDAS EDİLMESİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 159)",
+      "resmiGazeteTarihi": "2024-04-06T00:00:00",
+      "resmiGazeteSayisi": "32512",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=159&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "336973",
+      "mevzuatNo": "171",
+      "mevzuatAdi": "AİLE ENSTİTÜSÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 171)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "32763",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=171&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "336747",
+      "mevzuatNo": "172",
+      "mevzuatAdi": "NÜFUS POLİTİKALARI KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 172)",
+      "resmiGazeteTarihi": "2024-12-25T13:05:10.647",
+      "resmiGazeteSayisi": "32763",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=172&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "337169",
+      "mevzuatNo": "177",
+      "mevzuatAdi": "SİBER GÜVENLİK BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 177)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "32776",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=177&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114822",
+      "mevzuatNo": "2",
+      "mevzuatAdi": "GENEL KADRO VE USULÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 2)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30474",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114894",
+      "mevzuatNo": "23",
+      "mevzuatAdi": "TÜRKİYE UZAY AJANSI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 23)",
+      "resmiGazeteTarihi": "2018-12-13T11:41:14.927",
+      "resmiGazeteSayisi": "30624",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114878",
+      "mevzuatNo": "25",
+      "mevzuatAdi": "SÖZLEŞMELİ VE İŞ MEVZUATINA TABİ PERSONELE İLİŞKİN BAZI DÜZENLEMELER İLE BAKANLIKLARA BAĞLI, İLGİLİ, İLİŞKİLİ KURUM VE KURULUŞLAR İLE DİĞER KURUM VE KURULUŞLARIN TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPILMASINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 25)",
+      "resmiGazeteTarihi": "2018-12-28T00:00:00",
+      "resmiGazeteSayisi": "30639",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=25&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114813",
+      "mevzuatNo": "3",
+      "mevzuatAdi": "ÜST KADEME KAMU YÖNETİCİLERİNİN ATANMALARINA İLİŞKİN USÛL VE ESASLAR İLE KAMU KURUM VE KURULUŞLARINDA ATAMA USÛLLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30474",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114901",
+      "mevzuatNo": "34",
+      "mevzuatAdi": "TÜRKİYE ADALET AKADEMİSİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 34)",
+      "resmiGazeteTarihi": "2019-05-02T00:00:00",
+      "resmiGazeteSayisi": "30762",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114859",
+      "mevzuatNo": "38",
+      "mevzuatAdi": "KAPADOKYA ALAN BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 38)",
+      "resmiGazeteTarihi": "2019-06-01T00:00:00",
+      "resmiGazeteSayisi": "30791",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114803",
+      "mevzuatNo": "4",
+      "mevzuatAdi": "BAKANLIKLARA BAĞLI, İLGİLİ, İLİŞKİLİ KURUM VE KURULUŞLAR İLE DİĞER KURUM VE KURULUŞLARIN TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 4)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114904",
+      "mevzuatNo": "47",
+      "mevzuatAdi": "SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 47)",
+      "resmiGazeteTarihi": "2019-10-18T00:00:00",
+      "resmiGazeteSayisi": "30922",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114880",
+      "mevzuatNo": "49",
+      "mevzuatAdi": "COĞRAFİ BİLGİ SİSTEMLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 49)",
+      "resmiGazeteTarihi": "2019-11-07T13:32:49.493",
+      "resmiGazeteSayisi": "30941",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=49&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114871",
+      "mevzuatNo": "5",
+      "mevzuatAdi": "DEVLET DENETLEME KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 5)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114885",
+      "mevzuatNo": "6",
+      "mevzuatAdi": "MİLLÎ GÜVENLİK KURULU GENEL SEKRETERLİĞİNİN TEŞKİLAT VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 6)",
+      "resmiGazeteTarihi": "2018-07-15T11:46:38.603",
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114884",
+      "mevzuatNo": "62",
+      "mevzuatAdi": "TÜRKİYE CUMHURİYET MERKEZ BANKASI MECLİSİ ÜYELİĞİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 62)",
+      "resmiGazeteTarihi": "2020-05-17T00:00:00",
+      "resmiGazeteSayisi": "31130",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=62&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114887",
+      "mevzuatNo": "63",
+      "mevzuatAdi": "SUÇ MAĞDURLARININ DESTEKLENMESİNE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 63)",
+      "resmiGazeteTarihi": "2020-06-10T15:21:57.453",
+      "resmiGazeteSayisi": "31151",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=63&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114850",
+      "mevzuatNo": "68",
+      "mevzuatAdi": "SANAYİLEŞME İCRA KOMİTESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 68)",
+      "resmiGazeteTarihi": "2020-10-14T00:00:00",
+      "resmiGazeteSayisi": "31274",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=68&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114839",
+      "mevzuatNo": "7",
+      "mevzuatAdi": "SAVUNMA SANAYİİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 7)",
+      "resmiGazeteTarihi": "2018-07-15T00:00:00",
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114843",
+      "mevzuatNo": "77",
+      "mevzuatAdi": "EKONOMİ KOORDİNASYON KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 77)",
+      "resmiGazeteTarihi": "2021-06-30T00:00:00",
+      "resmiGazeteSayisi": "31527",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=77&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114889",
+      "mevzuatNo": "8",
+      "mevzuatAdi": "YÜKSEK ASKERİ ŞÛRANIN KURULUŞ VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 8)",
+      "resmiGazeteTarihi": "2018-07-15T00:00:00",
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114891",
+      "mevzuatNo": "9",
+      "mevzuatAdi": "MİLLETLERARASI ANDLAŞMALARIN ONAYLANMASINA İLİŞKİN USUL VE ESASLAR HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 9)",
+      "resmiGazeteTarihi": "2018-07-15T00:00:00",
+      "resmiGazeteSayisi": "30479",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114874",
+      "mevzuatNo": "93",
+      "mevzuatAdi": "SULAMA BİRLİKLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 93)",
+      "resmiGazeteTarihi": "2022-02-19T00:00:00",
+      "resmiGazeteSayisi": "31755",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=93&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
+    {
+      "mevzuatId": "114846",
+      "mevzuatNo": "95",
+      "mevzuatAdi": "NÜKLEER DÜZENLEME KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 95)",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "31772",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=95&MevzuatTur=19&MevzuatTertip=5",
+      "source_type": "CB_KARARNAME"
+    },
     {
       "mevzuatId": "105021",
       "mevzuatNo": "1005",
@@ -8259,6 +8765,573 @@
       "resmiGazeteSayisi": "580",
       "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=992&MevzuatTur=1&MevzuatTertip=3",
       "source_type": "KANUN"
+    },
+    {
+      "mevzuatId": "103303",
+      "mevzuatNo": "124",
+      "mevzuatAdi": "YÜKSEK ÖĞRETİM ÜST KURULUŞLARI İLE YÜKSEK ÖĞRETİM KURUMLARININ İDARİ TEŞKİLATI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1983-11-21T00:00:00",
+      "resmiGazeteSayisi": "18228",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=124&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103456",
+      "mevzuatNo": "198",
+      "mevzuatAdi": "EMNİYET GENEL MÜDÜRLÜĞÜ İÇİN KADRO İHDASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1984-05-08T00:00:00",
+      "resmiGazeteSayisi": "18395",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=198&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103470",
+      "mevzuatNo": "2",
+      "mevzuatAdi": "657 SAYILI DEVLET MEMURLARI KANUNU İLE BU KANUNUN 1327 SAYILI KANUNLA DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE VE BAZI MADDELERİNİN KALDIRILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1972-12-30T00:00:00",
+      "resmiGazeteSayisi": "14407",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103309",
+      "mevzuatNo": "233",
+      "mevzuatAdi": "KAMU İKTİSADİ TEŞEBBÜSLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "18435 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=233&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103454",
+      "mevzuatNo": "234",
+      "mevzuatAdi": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜNE DAİR BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1984-06-18T12:18:04.457",
+      "resmiGazeteSayisi": "18435 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=234&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103452",
+      "mevzuatNo": "241",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1984-06-29T00:00:00",
+      "resmiGazeteSayisi": "18446",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=241&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103450",
+      "mevzuatNo": "243",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1984-12-12T13:56:06.807",
+      "resmiGazeteSayisi": "18603",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=243&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103447",
+      "mevzuatNo": "258",
+      "mevzuatAdi": "MALİYE VE GÜMRÜK BAKANLIĞI PERSONELİNE ÖDENECEK EK ÜCRETE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1986-08-25T00:00:00",
+      "resmiGazeteSayisi": "19202",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=258&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103438",
+      "mevzuatNo": "269",
+      "mevzuatAdi": "241 SAYILI KANUN HÜKMÜNDE KARARNAME, 657 SAYILI DEVLET MEMURLARI KANUNU İLE 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU VE 6245 SAYILI HARCIRAH KANUNUNUN BAZI MADDELERİNDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-02-02T00:00:00",
+      "resmiGazeteSayisi": "19360",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=269&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103441",
+      "mevzuatNo": "270",
+      "mevzuatAdi": "YÜKSEK HAKİMLİK TAZMİNATI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-02-02T00:00:00",
+      "resmiGazeteSayisi": "19360",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=270&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103435",
+      "mevzuatNo": "281",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ VE KAMU KURUM VE KURULUŞLARI İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-06-17T00:00:00",
+      "resmiGazeteSayisi": "19490",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=281&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103431",
+      "mevzuatNo": "285",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL BÖLGE VALİLİĞİ İHDASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-07-14T00:00:00",
+      "resmiGazeteSayisi": "19517",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=285&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103429",
+      "mevzuatNo": "294",
+      "mevzuatAdi": "17/7/1963 TARİHLİ VE 278 SAYILI TÜRKİYE BİLİMSEL VE TEKNİK ARAŞTIRMA KURUMU KANUNUNUN BAZI MADDELERİNİN DEĞİŞTİRİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-11-11T00:00:00",
+      "resmiGazeteSayisi": "19631",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=294&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103427",
+      "mevzuatNo": "301",
+      "mevzuatAdi": "2547 SAYILI YÜKSEKÖĞRETİM KANUNUNUN İKİ MADDESİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-12-21T00:00:00",
+      "resmiGazeteSayisi": "19671",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=301&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103425",
+      "mevzuatNo": "306",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-12-31T00:00:00",
+      "resmiGazeteSayisi": "19681",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=306&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103444",
+      "mevzuatNo": "307",
+      "mevzuatAdi": "10/10/1984 TARİHLİ VE 3056 SAYILI KANUNUN BAZI MADDELERİ İLE 178 SAYILI KANUN HÜKMÜNDE KARARNAME VE 190 SAYILI KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1987-01-14T00:00:00",
+      "resmiGazeteSayisi": "19694",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=307&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103423",
+      "mevzuatNo": "311",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1988-02-29T00:00:00",
+      "resmiGazeteSayisi": "19740",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=311&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103421",
+      "mevzuatNo": "318",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1988-03-31T00:00:00",
+      "resmiGazeteSayisi": "19771 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=318&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103298",
+      "mevzuatNo": "320",
+      "mevzuatAdi": "MİLLİ PİYANGO HAKKINDA KANUN HÜKMÜNDE KARARNAME ",
+      "resmiGazeteTarihi": "1988-06-06T00:00:00",
+      "resmiGazeteSayisi": "19834",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=320&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103418",
+      "mevzuatNo": "322",
+      "mevzuatAdi": "TÜRKİYE RADYO VE TELEVİZYON KANUNUNUN BAZI MADDELERİNDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1988-05-09T00:00:00",
+      "resmiGazeteSayisi": "19809",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=322&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103415",
+      "mevzuatNo": "351",
+      "mevzuatAdi": "ÇEŞİTLİ KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1988-12-30T00:00:00",
+      "resmiGazeteSayisi": "20035 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=351&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103412",
+      "mevzuatNo": "366",
+      "mevzuatAdi": "657 SAYILI DEVLET MEMURLARI KANUNU, 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU VE 3466 SAYILI UZMAN JANDARMA KANUNUNDA YER ALAN AYLIK GÖSTERGE RAKAMLA- RININ DEĞİŞTİRİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1989-04-11T00:00:00",
+      "resmiGazeteSayisi": "20136",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=366&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103277",
+      "mevzuatNo": "375",
+      "mevzuatAdi": "657 SAYILI DEVLET MEMURLARI KANUNU, 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU, 2802 SAYILI HAKİMLER VE SAVCILAR KANUNU, 2914 SAYILI YÜKSEKÖĞRETİM PERSONEL KANUNU, 5434 SAYILI T.C. EMEKLİ SANDIĞI KANUNU İLE DİĞER BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI, DEVLET MEMURLARI VE DİĞER KAMU GÖREVLİLERİNE MEMURİYET TABAN AYLIĞI VE KIDEM AYLIĞI İLE EK TAZMİNAT ÖDENMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "20211 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=375&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103406",
+      "mevzuatNo": "383",
+      "mevzuatAdi": "ÖZEL ÇEVRE KORUMA KURUMU BAŞKANLIĞI KURULMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1989-11-13T00:00:00",
+      "resmiGazeteSayisi": "20341",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=383&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103409",
+      "mevzuatNo": "388",
+      "mevzuatAdi": "GÜNEYDOĞU ANADOLU PROJESİ BÖLGE KALKINMA İDARESİ TEŞKİLATININ KURULUŞ VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1989-11-06T00:00:00",
+      "resmiGazeteSayisi": "20334",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=388&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103291",
+      "mevzuatNo": "399",
+      "mevzuatAdi": "KAMU İKTİSADİ TEŞEBBÜSLERİ PERSONEL REJİMİNİN DÜZENLENMESİ VE 233 SAYILI KANUN HÜKMÜNDE KARARNAMENİN BAZI MADDELERİNİN YÜRÜRLÜKTEN KALDIRILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "20417 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=399&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103398",
+      "mevzuatNo": "417",
+      "mevzuatAdi": "BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1990-04-11T00:00:00",
+      "resmiGazeteSayisi": "20489",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=417&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103395",
+      "mevzuatNo": "420",
+      "mevzuatAdi": "ÇEŞİTLİ KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1990-04-13T00:00:00",
+      "resmiGazeteSayisi": "20491",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=420&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103393",
+      "mevzuatNo": "430",
+      "mevzuatAdi": "OLAĞANÜSTÜ HAL BÖLGE VALİLİĞİ VE OLAĞANÜSTÜ HALİN DEVAMI SÜRESİNCE ALINACAK İLAVE TEDBİRLER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1990-12-16T00:00:00",
+      "resmiGazeteSayisi": "20727",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=430&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103391",
+      "mevzuatNo": "471",
+      "mevzuatAdi": "190 SAYILI GENEL KADRO VE USULÜ HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1992-01-03T00:00:00",
+      "resmiGazeteSayisi": "21100",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=471&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103389",
+      "mevzuatNo": "483",
+      "mevzuatAdi": "SİLAHLI ÇETE MENSUBU OLMAYIP HERHANGİ BİR NEDENLE ÇETE İÇİNDE BULUNANLARDAN SUÇ İŞLEMEYENLER HAKKINDA TAKİBAT YAPILMAYACAĞINA İLİŞKİN KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1993-06-08T00:00:00",
+      "resmiGazeteSayisi": "21601",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=483&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103387",
+      "mevzuatNo": "504",
+      "mevzuatAdi": "YEDİ İLDE BÜYÜKŞEHİR BELEDİYESİ KURULMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1993-09-09T00:00:00",
+      "resmiGazeteSayisi": "21693",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=504&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103385",
+      "mevzuatNo": "527",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1994-05-20T00:00:00",
+      "resmiGazeteSayisi": "21939 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=527&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103384",
+      "mevzuatNo": "547",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1995-03-09T00:00:00",
+      "resmiGazeteSayisi": "22222",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=547&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103381",
+      "mevzuatNo": "550",
+      "mevzuatAdi": "SEKİZ İLÇE VE ÜÇ İL KURULMASI VE 190SAYILI KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1995-06-06T00:00:00",
+      "resmiGazeteSayisi": "22305",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=550&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103378",
+      "mevzuatNo": "570",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1997-04-03T00:00:00",
+      "resmiGazeteSayisi": "22953 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=570&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103375",
+      "mevzuatNo": "573",
+      "mevzuatAdi": "ÖZEL EĞİTİM HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1997-06-06T00:00:00",
+      "resmiGazeteSayisi": "23011 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=573&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103372",
+      "mevzuatNo": "576",
+      "mevzuatAdi": "DOĞAL AFETLERDE YAPILACAK YARDIMLARIN DÜZENLENMESİ İLE VERGİLERİN ÖDEME SÜRELERİNİN UZATILMASINA VE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1999-09-23T00:00:00",
+      "resmiGazeteSayisi": "23825",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=576&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103369",
+      "mevzuatNo": "582",
+      "mevzuatAdi": "AFETTEN DOĞAN ZARARLARIN GİDERİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1999-11-22T00:00:00",
+      "resmiGazeteSayisi": "23884 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=582&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103367",
+      "mevzuatNo": "584",
+      "mevzuatAdi": "BİR İL VE İKİ İLÇE KURULMASI VE 190 SAYILI KANUN HÜKMÜNDE, KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1999-12-09T00:00:00",
+      "resmiGazeteSayisi": "23901",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=584&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103365",
+      "mevzuatNo": "593",
+      "mevzuatAdi": "SAKARYA İLİNDE BÜYÜK ŞEHİR BELEDİYESİ KURULMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2000-03-06T00:00:00",
+      "resmiGazeteSayisi": "23985",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=593&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103363",
+      "mevzuatNo": "631",
+      "mevzuatAdi": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİNİN MALİ VE SOSYAL HAKLARINDA DÜZENLEMELER İLE BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "24461 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=631&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103356",
+      "mevzuatNo": "633",
+      "mevzuatAdi": "SOSYAL HİZMETLER ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-06-08T11:50:27.393",
+      "resmiGazeteSayisi": "27958 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=633&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103359",
+      "mevzuatNo": "635",
+      "mevzuatAdi": "SANAYİ VE TEKNOLOJİ BAKANLIĞININ ARAŞTIRMA, GELİŞTİRME, YENİLİKÇİLİK VE GİRİŞİMCİLİK FAALİYETLERİNİN KARŞILANMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "27958 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=635&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103362",
+      "mevzuatNo": "637",
+      "mevzuatAdi": "DESTEKLEME VE FİYAT İSTİKRAR FONU VE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "27958 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=637&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103282",
+      "mevzuatNo": "640",
+      "mevzuatAdi": "GÜMRÜK PERSONELİ İLE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-06-08T00:00:00",
+      "resmiGazeteSayisi": "27958 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=640&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103353",
+      "mevzuatNo": "641",
+      "mevzuatAdi": "KALKINMAYA İLİŞKİN BAZI KURULLAR HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-06-08T00:00:00",
+      "resmiGazeteSayisi": "27958 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=641&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103311",
+      "mevzuatNo": "642",
+      "mevzuatAdi": "DOĞU ANADOLU PROJESİ, DOĞU KARADENİZ PROJESİ VE KONYA OVASI PROJESİ BÖLGE KALKINMA İDARESİ BAŞKANLIKLARININ TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME   ",
+      "resmiGazeteTarihi": "2011-06-08T00:00:00",
+      "resmiGazeteSayisi": "27958 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=642&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103329",
+      "mevzuatNo": "649",
+      "mevzuatAdi": "AVRUPA BİRLİĞİ BAKANLIĞININ TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME İLE BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME ",
+      "resmiGazeteTarihi": "2011-08-17T00:00:00",
+      "resmiGazeteSayisi": "28028",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=649&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103306",
+      "mevzuatNo": "652",
+      "mevzuatAdi": "ÖZEL BARINMA HİZMETİ VEREN KURUMLAR VE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "28054",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=652&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103301",
+      "mevzuatNo": "655",
+      "mevzuatAdi": "ULAŞTIRMA VE ALTYAPI ALANINA İLİŞKİN BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "28102 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=655&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103315",
+      "mevzuatNo": "656",
+      "mevzuatAdi": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI İLE İLGİLİ BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-11-02T00:00:00",
+      "resmiGazeteSayisi": "28103",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=656&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103327",
+      "mevzuatNo": "658",
+      "mevzuatAdi": "TÜRKİYE SU ENSTİTÜSÜ HAKKINDA BAZI MALİ DÜZENLEMELERE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-11-02T00:00:00",
+      "resmiGazeteSayisi": "28103",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=658&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103289",
+      "mevzuatNo": "659",
+      "mevzuatAdi": "GENEL BÜTÇE KAPSAMINDAKİ KAMU İDARELERİ VE ÖZEL BÜTÇELİ İDARELERDE HUKUK HİZMETLERİNİN YÜRÜTÜLMESİNE İLİŞKİN KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "28103",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=659&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103295",
+      "mevzuatNo": "660",
+      "mevzuatAdi": "KAMU GÖZETİMİ,  MUHASEBE VE DENETİM STANDARTLARI KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME ",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "28103",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=660&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103285",
+      "mevzuatNo": "663",
+      "mevzuatAdi": "SAĞLIK ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-11-02T11:41:14.6",
+      "resmiGazeteSayisi": "28103 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=663&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103321",
+      "mevzuatNo": "664",
+      "mevzuatAdi": "ATATÜRK KÜLTÜR, DİL VE TARİH YÜKSEK KURUMU TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-11-02T11:37:28.39",
+      "resmiGazeteSayisi": "28103 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=664&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103325",
+      "mevzuatNo": "665",
+      "mevzuatAdi": "ÇALIŞMA VE SOSYAL GÜVENLİK BAKANLIĞININ TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN İLE BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2011-11-02T00:00:00",
+      "resmiGazeteSayisi": "28103",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=665&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103319",
+      "mevzuatNo": "698",
+      "mevzuatAdi": "477 SAYILI KANUN İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2018-07-04T00:00:00",
+      "resmiGazeteSayisi": "30468",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=698&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103317",
+      "mevzuatNo": "700",
+      "mevzuatAdi": "ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "2018-07-07T00:00:00",
+      "resmiGazeteSayisi": "30471 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=700&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103313",
+      "mevzuatNo": "703",
+      "mevzuatAdi": "ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": null,
+      "resmiGazeteSayisi": "30473 (Mükerrer)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=703&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103468",
+      "mevzuatNo": "8",
+      "mevzuatAdi": "657 SAYILI DEVLET MEMURLARI KANUNU İLE BU KANUNUN 1327 SAYILI KANUNLA DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1973-10-18T00:00:00",
+      "resmiGazeteSayisi": "14689",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
+    },
+    {
+      "mevzuatId": "103466",
+      "mevzuatNo": "9",
+      "mevzuatAdi": "657 SAYILI DEVLET MEMURLARI KANUNUNUN 1327 SAYILI KANUNLA VE 6,7,8 SAYILI KANUN HÜKMÜNDE KARARNAMELERLE DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "resmiGazeteTarihi": "1974-01-19T00:00:00",
+      "resmiGazeteSayisi": "14773",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9&MevzuatTur=4&MevzuatTertip=5",
+      "source_type": "KHK"
     },
     {
       "mevzuatId": "335332",

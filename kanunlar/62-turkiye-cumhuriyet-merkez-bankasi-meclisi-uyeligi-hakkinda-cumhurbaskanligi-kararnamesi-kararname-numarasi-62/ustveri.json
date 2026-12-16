@@ -1,0 +1,18 @@
+{
+  "law_number": "62",
+  "title": "TÜRKİYE CUMHURİYET MERKEZ BANKASI MECLİSİ ÜYELİĞİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 62)",
+  "slug": "62-turkiye-cumhuriyet-merkez-bankasi-meclisi-uyeligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-62",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2020-05-17",
+    "number": "31130"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114884",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114884",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "b1c11c23deb2a1afc5be548be2f72e41c12de4998b9466a8a8291ba539464391",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

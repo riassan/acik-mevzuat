@@ -1,0 +1,18 @@
+{
+  "law_number": "547",
+  "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "547-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasina-dair-kanun-hukmunde-k-103384",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1995-03-09",
+    "number": "22222"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103384",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103384",
+  "source_type": "KHK",
+  "content_sha256": "85e750b57c7372f55dfc14bf2efc7c970197df26581cf64f18c24669573715d7",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

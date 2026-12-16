@@ -1,0 +1,18 @@
+{
+  "law_number": "698",
+  "title": "477 SAYILI KANUN İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "698-477-sayili-kanun-ile-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2018-07-04",
+    "number": "30468"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103319",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103319",
+  "source_type": "KHK",
+  "content_sha256": "4e39508fce0951713794f135068270a9449f576bfbf0fbae432f7671f3fef43d",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "285",
+  "title": "OLAĞANÜSTÜ HAL BÖLGE VALİLİĞİ İHDASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "285-olaganustu-hal-bolge-valiligi-ihdasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1987-07-14",
+    "number": "19517"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103431",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103431",
+  "source_type": "KHK",
+  "content_sha256": "5b7a393df599687fa4edfc1be546eade9ea2e33b4511abde757c381b830ae196",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "14",
+  "title": "İLETİŞİM BAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 14)",
+  "slug": "14-iletisim-baskanligi-teskilati-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-14",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "30488"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114853",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114853",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "04b13a21604a40e2fa8770d67fc8011914377feecbb7566217ae26b7b5d4f06b",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

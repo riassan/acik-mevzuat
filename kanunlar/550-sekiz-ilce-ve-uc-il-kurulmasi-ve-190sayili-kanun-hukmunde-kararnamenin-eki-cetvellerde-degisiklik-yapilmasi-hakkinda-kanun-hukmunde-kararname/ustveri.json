@@ -1,0 +1,18 @@
+{
+  "law_number": "550",
+  "title": "SEKİZ İLÇE VE ÜÇ İL KURULMASI VE 190SAYILI KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "550-sekiz-ilce-ve-uc-il-kurulmasi-ve-190sayili-kanun-hukmunde-kararnamenin-eki-cetvellerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1995-06-06",
+    "number": "22305"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103381",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103381",
+  "source_type": "KHK",
+  "content_sha256": "6563f8376925831a3e151cbf5b82ae99f600fff33c26678395e3bbf3812f9667",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -2,9 +2,513 @@
   "source": "https://mevzuat.adalet.gov.tr",
   "catalog_api": "https://bedesten.adalet.gov.tr/mevzuat/searchDocuments",
   "content_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent",
-  "documents_total": 1085,
+  "documents_total": 1204,
   "fetch_failures": 0,
   "documents": [
+    {
+      "law_number": "1",
+      "title": "CUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 1)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/1-cumhurbaskanligi-teskilati-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-1",
+      "source_mevzuat_id": "114832",
+      "content_sha256": "056b002558200411988d289c30902ba7e897cdb6f2b01dbe762e3db26c31fb17",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "10",
+      "title": "RESMÎ GAZETE HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 10)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/10-resmi-gazete-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-10",
+      "source_mevzuat_id": "114897",
+      "content_sha256": "4ef1eb32267e1fc998edd1cc4d9e1f082f939692fa13f1fd341b4c525ca4d98e",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "102",
+      "title": "DEVLET YARDIMLARININ UYGULANMASI, KOORDİNASYONU, İZLENMESİ VE DEĞERLENDİRİLMESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 102)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/102-devlet-yardimlarinin-uygulanmasi-koordinasyonu-izlenmesi-ve-degerlendirilmesi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-102",
+      "source_mevzuat_id": "114856",
+      "content_sha256": "9c2e67b2737167aacc9d67f40d58c4e9f29b54d4d3a4754d0cbcf083db9b1df7",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "11",
+      "title": "DEVLET ARŞİVLERİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 11)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/11-devlet-arsivleri-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-11",
+      "source_mevzuat_id": "114899",
+      "content_sha256": "8ed2ca3ac1ebe8880c19ca77ec9872af8aead41bfd8b44f0b251927edc740496",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "117",
+      "title": "ULUDAĞ ALAN BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 117)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/117-uludag-alan-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-117",
+      "source_mevzuat_id": "114837",
+      "content_sha256": "b0f4e3cf3869e056dc6e65509def9fa381916bf513a36d878462867a8b61de7b",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "12",
+      "title": "MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 12)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/12-milli-saraylar-idaresi-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-12",
+      "source_mevzuat_id": "114841",
+      "content_sha256": "c519166d822910ba2ad4be7597386f6c3b9fc563462bb6233e4604f1105b1131",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "120",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA YARGI ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 120)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/120-olaganustu-hal-kapsaminda-yargi-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-120-114828",
+      "source_mevzuat_id": "114828",
+      "content_sha256": "9e36ce2b1e6518fd8566d79953ab169fb7e6d12adcdde960a37c392ec91ccd4d",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "121",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA SAĞLIK ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 121)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/121-olaganustu-hal-kapsaminda-saglik-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-121-114830",
+      "source_mevzuat_id": "114830",
+      "content_sha256": "ea1e8f48aaaa2f8dfe530bce5f7ce35bc5377088e719476cc6236a96ee7d7cbb",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "122",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA KAMU PERSONELİNE İLİŞKİN ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 122)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/122-olaganustu-hal-kapsaminda-kamu-personeline-iliskin-alinan-tedbirlere-dair-cumhurbaskanligi-kararnamesi-kararname-numarasi-122-114826",
+      "source_mevzuat_id": "114826",
+      "content_sha256": "50d07594e9e3131258b5f1896ccad72204f5718a60ab57abe43d8e61e1446bfa",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "123",
+      "title": "BAZI KAMU KURUM VE KURULUŞLARINA KADRO İHDAS EDİLMESİ VE İHDAS EDİLEN KADROLARA EMSAL BELİRLENMESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 123)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/123-bazi-kamu-kurum-ve-kuruluslarina-kadro-ihdas-edilmesi-ve-ihdas-edilen-kadrolara-emsal-belirlenmesi-hakkinda-cumhurbaskanligi-kararname-114816",
+      "source_mevzuat_id": "114816",
+      "content_sha256": "02176b5e20443cb7b618f99028f8b35ff3791b0d49115237d9ac895d422b9d76",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "124",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA BANKALAR VE KONSOLİDE DENETİME TÂBİ KURULUŞLARCA YAPILACAK BAĞIŞ VE YARDIMLARA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 124)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/124-olaganustu-hal-kapsaminda-bankalar-ve-konsolide-denetime-tabi-kuruluslarca-yapilacak-bagis-ve-yardimlara-iliskin-cumhurbaskanligi-kara-114819",
+      "source_mevzuat_id": "114819",
+      "content_sha256": "aaeba56ff52b545ab4e32b2e5cfa3cb14f40d3ea94f9759980bc7316ac6fa960",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "125",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA ÇALIŞMA VE SOSYAL GÜVENLİK ALANINA İLİŞKİN ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 125)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/125-olaganustu-hal-kapsaminda-calisma-ve-sosyal-guvenlik-alanina-iliskin-alinan-tedbirlere-dair-cumhurbaskanligi-kararnamesi-kararname-num-114810",
+      "source_mevzuat_id": "114810",
+      "content_sha256": "a2bcd80754d700b2637c50bda86cf8570f5cdd6ae8e068e6b396c2da3ed9ecfe",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "126",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA YERLEŞME VE YAPILAŞMAYA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 126)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/126-olaganustu-hal-kapsaminda-yerlesme-ve-yapilasmaya-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-126-118130",
+      "source_mevzuat_id": "118130",
+      "content_sha256": "f7060f3d83f17cd60ab505cf9838f82a7faad5460a8e6b77212d451cdf517540",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "127",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA KAMU ALIMLARI, ALACAKLARI VE SOSYAL TESİSLERİNE İLİŞKİN BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 127)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/127-olaganustu-hal-kapsaminda-kamu-alimlari-alacaklari-ve-sosyal-tesislerine-iliskin-bazi-tedbirlerin-alinmasi-hakkinda-cumhurbaskanligi-k-119745",
+      "source_mevzuat_id": "119745",
+      "content_sha256": "0c86625b8a031337b52e56601b20b2046ea2b175e4e0bafa3623fca3cc645551",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "129",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA YÜKSEKÖĞRETİM ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 129)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/129-olaganustu-hal-kapsaminda-yuksekogretim-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-129-119748",
+      "source_mevzuat_id": "119748",
+      "content_sha256": "91ab85cc16bf7ededc9066034f7a6121eee8c3d429cbe057d780e507bdc28b37",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "13",
+      "title": "STRATEJİ VE BÜTÇE BAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 13)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/13-strateji-ve-butce-baskanligi-teskilati-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-13",
+      "source_mevzuat_id": "114862",
+      "content_sha256": "f74296311b7a6d2344337ef1e65bfe2e15e1084c8092148a97984322c8ee8a3a",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "130",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA SOSYAL HİZMETLER ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 130)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/130-olaganustu-hal-kapsaminda-sosyal-hizmetler-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-130-119747",
+      "source_mevzuat_id": "119747",
+      "content_sha256": "53a465344b486a496177c9a4a7d5467b5a74fd8d21ea9896296ea90f3873a3e2",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "131",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA EĞİTİM ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 131)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/131-olaganustu-hal-kapsaminda-egitim-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-131-119746",
+      "source_mevzuat_id": "119746",
+      "content_sha256": "51533b78e93a17c4cae55de2e43fba5289cea8ccf29004e6f8294a706644f738",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "132",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 132)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/132-olaganustu-hal-kapsaminda-bazi-tedbirlerin-alinmasi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-132-119773",
+      "source_mevzuat_id": "119773",
+      "content_sha256": "3ffbdbe644f4b8f92cb5294de04179c8cfefdc4ac5624f697d0ade29dd362bae",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "133",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA DEPREM SEBEBİYLE YERLEŞİM YERİNİ DEĞİŞTİREN KİŞİLERİN HAKLARININ KORUNMASINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 133)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/133-olaganustu-hal-kapsaminda-deprem-sebebiyle-yerlesim-yerini-degistiren-kisilerin-haklarinin-korunmasina-dair-cumhurbaskanligi-kararname-119772",
+      "source_mevzuat_id": "119772",
+      "content_sha256": "cf857a60905fb78dd30ae07683ffe6f735cb6191796433aa64b8d130378e05ff",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "134",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA BÖLGESEL KALKINMA İLE YATIRIM TEŞVİKLERİNE İLİŞKİN ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 134)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/134-olaganustu-hal-kapsaminda-bolgesel-kalkinma-ile-yatirim-tesviklerine-iliskin-alinan-tedbirlere-dair-cumhurbaskanligi-kararnamesi-karar-119779",
+      "source_mevzuat_id": "119779",
+      "content_sha256": "38abc57e5d0fcdd0d94b04b689aca15aa34048d087fda0cc5423319e775884bd",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "135",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA TARIM ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 135)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/135-olaganustu-hal-kapsaminda-tarim-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-135-119778",
+      "source_mevzuat_id": "119778",
+      "content_sha256": "1f04893910caedfa6c41f3d7f0f23b4e0ee9b0805c553850a3355e360a61d349",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "136",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA SANAYİ İŞYERLERİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 136)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/136-olaganustu-hal-kapsaminda-sanayi-isyerlerine-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-136-119777",
+      "source_mevzuat_id": "119777",
+      "content_sha256": "51bf51ea55c69e970c07d9ffec84bd0452399d507c9b8ac7182d34cf303258ff",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "137",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA ENERJİ TÜKETİM BEDELLERİNİN TERKİNİNE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 137)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/137-olaganustu-hal-kapsaminda-enerji-tuketim-bedellerinin-terkinine-dair-cumhurbaskanligi-kararnamesi-kararname-numarasi-137-120065",
+      "source_mevzuat_id": "120065",
+      "content_sha256": "0ce077890ecd4a9d93c6520352dcaad1553e5620c6e4769125a49b3a9bda9936",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "138",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA BAZI TEDBİRLERİN ALINMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 138)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/138-olaganustu-hal-kapsaminda-bazi-tedbirlerin-alinmasi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-138-120124",
+      "source_mevzuat_id": "120124",
+      "content_sha256": "cbc12857b60acfdfce21dd4d6b8f0cb2fd7c888164090b57a1a7a656fc2ec6d6",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "14",
+      "title": "İLETİŞİM BAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 14)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/14-iletisim-baskanligi-teskilati-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-14",
+      "source_mevzuat_id": "114853",
+      "content_sha256": "04b13a21604a40e2fa8770d67fc8011914377feecbb7566217ae26b7b5d4f06b",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "140",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA ELEKTRONİK HABERLEŞME ALANI İLE SU YAPILARI DENETİM HİZMETLERİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 140)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/140-olaganustu-hal-kapsaminda-elektronik-haberlesme-alani-ile-su-yapilari-denetim-hizmetlerine-iliskin-cumhurbaskanligi-kararnamesi-kararn-120186",
+      "source_mevzuat_id": "120186",
+      "content_sha256": "bb060875da2ac255cb6331d4a53da3171597186ab56d3207505619123a4a4d7d",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "142",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA AFET VE ACİL DURUM YÖNETİMİ ALANINDA ALINAN BAZI TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 142)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/142-olaganustu-hal-kapsaminda-afet-ve-acil-durum-yonetimi-alaninda-alinan-bazi-tedbirlere-dair-cumhurbaskanligi-kararnamesi-kararname-numa-120266",
+      "source_mevzuat_id": "120266",
+      "content_sha256": "99a7b5d95b1c04be4d8766ddf70e0a12d65adf02a0c384877b9a54b7041d2afc",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "143",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA YENİLENEBİLİR ENERJİ KAYNAK ALANLARI YATIRIMLARINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 143)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/143-olaganustu-hal-kapsaminda-yenilenebilir-enerji-kaynak-alanlari-yatirimlarina-dair-cumhurbaskanligi-kararnamesi-kararname-numarasi-143-120515",
+      "source_mevzuat_id": "120515",
+      "content_sha256": "bbc77641bca6a66e9d9e0632312a0e68a03826de950bb3e8ed9df784fd6128ca",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "144",
+      "title": "DOĞAL GAZ TÜKETİMİNE İLİŞKİN SİSTEM KULLANIM BEDELLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 144)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/144-dogal-gaz-tuketimine-iliskin-sistem-kullanim-bedelleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-144",
+      "source_mevzuat_id": "121387",
+      "content_sha256": "63ac267f85a6ca7b1598dc4bac7bfc30270ff153550489255116ac68a1abf0c8",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "146",
+      "title": "OLAĞANÜSTÜ HAL KAPSAMINDA MÜLKİYETİ VAKIFLAR GENEL MÜDÜRLÜĞÜNE VE MAZBUT VAKIFLARA AİT TAŞINMAZLAR HAKKINDA ALINAN TEDBİRLERE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 146)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/146-olaganustu-hal-kapsaminda-mulkiyeti-vakiflar-genel-mudurlugune-ve-mazbut-vakiflara-ait-tasinmazlar-hakkinda-alinan-tedbirlere-dair-cum-121998",
+      "source_mevzuat_id": "121998",
+      "content_sha256": "b0fbfcfad2d3479d8afab91c39a2c9b9aaea72f82aac0c9e00b5777387aa138c",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "148",
+      "title": "TÜRKİYE OKUL SPORLARI FEDERASYONUNUN KAPATILMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 148)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/148-turkiye-okul-sporlari-federasyonunun-kapatilmasi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-148",
+      "source_mevzuat_id": "128591",
+      "content_sha256": "38070f9f5901c65b2a01cf08849e3487b503cdca5770287baa65f15a6fd48445",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "159",
+      "title": "BAZI KAMU KURUM VE KURULUŞLARINA KADRO İHDAS EDİLMESİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 159)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/159-bazi-kamu-kurum-ve-kuruluslarina-kadro-ihdas-edilmesine-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-159",
+      "source_mevzuat_id": "224100",
+      "content_sha256": "5d9fdde91c84f34d3110adadba0b5477ee972a9f69c408537b6880b67d943c1f",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "171",
+      "title": "AİLE ENSTİTÜSÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 171)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/171-aile-enstitusu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-171",
+      "source_mevzuat_id": "336973",
+      "content_sha256": "8bb6f81fe4e60ff47cad33bb847a23316f63830b82d0a3e9e2b540c6d7f1b2ca",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "172",
+      "title": "NÜFUS POLİTİKALARI KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 172)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/172-nufus-politikalari-kurulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-172",
+      "source_mevzuat_id": "336747",
+      "content_sha256": "25584a2b9bb857349c0bc42fafae6b47cb10be7d5adbd0f75fd469c4f91d7ff4",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "177",
+      "title": "SİBER GÜVENLİK BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 177)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/177-siber-guvenlik-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-177",
+      "source_mevzuat_id": "337169",
+      "content_sha256": "3c179085a1271fc70e655fd250ea04b36a4cee55a2e2b6162ff33991e26e9da4",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "2",
+      "title": "GENEL KADRO VE USULÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 2)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/2-genel-kadro-ve-usulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-2",
+      "source_mevzuat_id": "114822",
+      "content_sha256": "9dc817a7e53853eaa7d36075f08dc947f77a012a55887021cc42925ffb783ef1",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "23",
+      "title": "TÜRKİYE UZAY AJANSI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 23)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/23-turkiye-uzay-ajansi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-23",
+      "source_mevzuat_id": "114894",
+      "content_sha256": "4deab1381df04b4ebafe4dd3c339b5b26d95cb54b1db57f7da10ce6e3c7d38d3",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "25",
+      "title": "SÖZLEŞMELİ VE İŞ MEVZUATINA TABİ PERSONELE İLİŞKİN BAZI DÜZENLEMELER İLE BAKANLIKLARA BAĞLI, İLGİLİ, İLİŞKİLİ KURUM VE KURULUŞLAR İLE DİĞER KURUM VE KURULUŞLARIN TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPILMASINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 25)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/25-sozlesmeli-ve-is-mevzuatina-tabi-personele-iliskin-bazi-duzenlemeler-ile-bakanliklara-bagli-ilgili-iliskili-kurum-ve-kuruluslar-ile-dig-114878",
+      "source_mevzuat_id": "114878",
+      "content_sha256": "f9248ba40c3e1a68aab2c6057b944bf2bc987afa3185a06a0d37e650a0b5be9c",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "3",
+      "title": "ÜST KADEME KAMU YÖNETİCİLERİNİN ATANMALARINA İLİŞKİN USÛL VE ESASLAR İLE KAMU KURUM VE KURULUŞLARINDA ATAMA USÛLLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/3-ust-kademe-kamu-yoneticilerinin-atanmalarina-iliskin-usul-ve-esaslar-ile-kamu-kurum-ve-kuruluslarinda-atama-usulleri-hakkinda-cumhurbask-114813",
+      "source_mevzuat_id": "114813",
+      "content_sha256": "1abfde36263cbe77b5c07184df3a276fc36d8849fb4d2414a4fa7c19901f4603",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "34",
+      "title": "TÜRKİYE ADALET AKADEMİSİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 34)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/34-turkiye-adalet-akademisi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-34-114901",
+      "source_mevzuat_id": "114901",
+      "content_sha256": "86a7212ea4364d3c5ddedb6949a00eedc0ca7d5dd9aec5fe0328dea9bdebd283",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "38",
+      "title": "KAPADOKYA ALAN BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 38)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/38-kapadokya-alan-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-38",
+      "source_mevzuat_id": "114859",
+      "content_sha256": "ceb1ddbdc6ccee3185bb00cd6f483486bc7dcc0d31501d5e120686bb1108f919",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "4",
+      "title": "BAKANLIKLARA BAĞLI, İLGİLİ, İLİŞKİLİ KURUM VE KURULUŞLAR İLE DİĞER KURUM VE KURULUŞLARIN TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 4)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/4-bakanliklara-bagli-ilgili-iliskili-kurum-ve-kuruluslar-ile-diger-kurum-ve-kuruluslarin-teskilati-hakkinda-cumhurbaskanligi-kararnamesi-k-114803",
+      "source_mevzuat_id": "114803",
+      "content_sha256": "9affa6a30f376d3cb3338afb2debf56f0e200a0d34856bafdf8dff0216a9a6f4",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "47",
+      "title": "SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 47)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/47-sigortacilik-ve-ozel-emeklilik-duzenleme-ve-denetleme-kurumunun-teskilat-ve-gorevleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-n-114904",
+      "source_mevzuat_id": "114904",
+      "content_sha256": "8d15e25f4de819c21d80dce7a278fbdb879293c7eafbe8b61ab0d68daf77f9c4",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "49",
+      "title": "COĞRAFİ BİLGİ SİSTEMLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 49)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/49-cografi-bilgi-sistemleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-49",
+      "source_mevzuat_id": "114880",
+      "content_sha256": "d0deb86126ecde1f80481407c607adb00dfd3b84b2f4306cd92739f9210db3f1",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "5",
+      "title": "DEVLET DENETLEME KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 5)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/5-devlet-denetleme-kurulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-5",
+      "source_mevzuat_id": "114871",
+      "content_sha256": "a82d2ccc2ed770f2d765fb05c41b5de3c11c11960489c8b99c6c3417958dc038",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "6",
+      "title": "MİLLÎ GÜVENLİK KURULU GENEL SEKRETERLİĞİNİN TEŞKİLAT VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 6)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/6-milli-guvenlik-kurulu-genel-sekreterliginin-teskilat-ve-gorevleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-6",
+      "source_mevzuat_id": "114885",
+      "content_sha256": "a60bd8d311cc9c3860aa303b604714e64b086e340a5d8d865444b181b5e0ad10",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "62",
+      "title": "TÜRKİYE CUMHURİYET MERKEZ BANKASI MECLİSİ ÜYELİĞİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 62)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/62-turkiye-cumhuriyet-merkez-bankasi-meclisi-uyeligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-62",
+      "source_mevzuat_id": "114884",
+      "content_sha256": "b1c11c23deb2a1afc5be548be2f72e41c12de4998b9466a8a8291ba539464391",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "63",
+      "title": "SUÇ MAĞDURLARININ DESTEKLENMESİNE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 63)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/63-suc-magdurlarinin-desteklenmesine-dair-cumhurbaskanligi-kararnamesi-kararname-numarasi-63",
+      "source_mevzuat_id": "114887",
+      "content_sha256": "a7ec817042bd9e19a4a2e05947f19f92ed6c317da3108529e99382b91f54cbd1",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "68",
+      "title": "SANAYİLEŞME İCRA KOMİTESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 68)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/68-sanayilesme-icra-komitesi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-68",
+      "source_mevzuat_id": "114850",
+      "content_sha256": "dc399eb30904c56068b75eff5faf31274c52349adbe6640b68fcc1afb65fcf04",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "7",
+      "title": "SAVUNMA SANAYİİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 7)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/7-savunma-sanayii-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-7",
+      "source_mevzuat_id": "114839",
+      "content_sha256": "403b4fe427bada3a2134817b29caeca735b81e597043f09d6af976176be0111e",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "77",
+      "title": "EKONOMİ KOORDİNASYON KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 77)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/77-ekonomi-koordinasyon-kurulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-77",
+      "source_mevzuat_id": "114843",
+      "content_sha256": "058184f7ceaa5dd486490484ba18753f0b3ee646b1d7541a32a4b1925728c482",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "8",
+      "title": "YÜKSEK ASKERİ ŞÛRANIN KURULUŞ VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 8)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/8-yuksek-askeri-suranin-kurulus-ve-gorevleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-8",
+      "source_mevzuat_id": "114889",
+      "content_sha256": "dd070145f912085242e889b057d99cd0b2b77d6b80786b5f2d61bac3a1c7a117",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "9",
+      "title": "MİLLETLERARASI ANDLAŞMALARIN ONAYLANMASINA İLİŞKİN USUL VE ESASLAR HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 9)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/9-milletlerarasi-andlasmalarin-onaylanmasina-iliskin-usul-ve-esaslar-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-9",
+      "source_mevzuat_id": "114891",
+      "content_sha256": "914ea9c3aca2081aeeb20177e4f691e6f67cbf87a0fec6629ec860ecab9fd3a9",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "93",
+      "title": "SULAMA BİRLİKLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 93)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/93-sulama-birlikleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-93",
+      "source_mevzuat_id": "114874",
+      "content_sha256": "8769bc0fc877e0d08661f6a7c5abc0f7f2bc6786d2e4fccee9cf21197f250ede",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "95",
+      "title": "NÜKLEER DÜZENLEME KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 95)",
+      "type": "CB_KARARNAME",
+      "path": "kanunlar/95-nukleer-duzenleme-kurumunun-teskilat-ve-gorevleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-95",
+      "source_mevzuat_id": "114846",
+      "content_sha256": "315efe08bfd21f9ac736b1f459377a434198d9bd985928bcc04378bbeabe09ba",
+      "fetch_status": "ok"
+    },
     {
       "law_number": "1005",
       "title": "İSTİKLAL MADALYASI VERİLMİŞ BULUNANLARA VATANİ HİZMET TERTİBİNDEN ŞEREF AYLIĞI BAĞLANMASI HAKKINDA KANUN",
@@ -8256,6 +8760,573 @@
       "path": "kanunlar/992-seriri-ve-gidai-taharriyat-ve-tahlilat-yapilan-ve-masli-teamuller-aranilan-umuma-mahsus-bakteriyoloji-ve-kimya-laboratuvarlari-kanunu",
       "source_mevzuat_id": "105394",
       "content_sha256": "725adffc11f73628633fef8db350015a242921ba56c4873361a5cf51c061a008",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "124",
+      "title": "YÜKSEK ÖĞRETİM ÜST KURULUŞLARI İLE YÜKSEK ÖĞRETİM KURUMLARININ İDARİ TEŞKİLATI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/124-yuksek-ogretim-ust-kuruluslari-ile-yuksek-ogretim-kurumlarinin-idari-teskilati-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103303",
+      "content_sha256": "6ceb5c26f54236f5a6917d5ea11643378cbd7cc9721d5cefc52db30ee7e43376",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "198",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ İÇİN KADRO İHDASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/198-emniyet-genel-mudurlugu-icin-kadro-ihdasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103456",
+      "content_sha256": "7319fe176d324e6c34ea45c6064f72403c512bb0b3aa109395d9601c7415e264",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "2",
+      "title": "657 SAYILI DEVLET MEMURLARI KANUNU İLE BU KANUNUN 1327 SAYILI KANUNLA DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE VE BAZI MADDELERİNİN KALDIRILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/2-657-sayili-devlet-memurlari-kanunu-ile-bu-kanunun-1327-sayili-kanunla-degisik-bazi-maddelerinin-degistirilmesine-ve-bazi-maddelerinin-ka-103470",
+      "source_mevzuat_id": "103470",
+      "content_sha256": "c748c4547b53398bb65f17d9dbe9cd0feaa40324408e105290bcbdb794b9893f",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "233",
+      "title": "KAMU İKTİSADİ TEŞEBBÜSLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/233-kamu-iktisadi-tesebbusleri-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103309",
+      "content_sha256": "90a161d30ce8fba0fb23e29bb855ea40885d14c3135b68f8a37fd632635f48de",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "234",
+      "title": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜNE DAİR BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/234-darphane-ve-damga-matbaasi-genel-mudurlugune-dair-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103454",
+      "content_sha256": "b34e690ceda7a811c1dbb3fbd463ff515ffef56e6f134494d30d67be378fb61b",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "241",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/241-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103452",
+      "content_sha256": "fbdbfbd750db866090b0fff4923b233d828aebe5e1f185677c26e105fab89e25",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "243",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/243-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103450",
+      "content_sha256": "bb8efda713cbb79e285ba99244c9c5b067046cf34350e73f5d8dfdf0e41996e0",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "258",
+      "title": "MALİYE VE GÜMRÜK BAKANLIĞI PERSONELİNE ÖDENECEK EK ÜCRETE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/258-maliye-ve-gumruk-bakanligi-personeline-odenecek-ek-ucrete-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103447",
+      "content_sha256": "0a655065ea081cd039ff2478361530ee8613b40abbcc96a640bc7b6173db27d1",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "269",
+      "title": "241 SAYILI KANUN HÜKMÜNDE KARARNAME, 657 SAYILI DEVLET MEMURLARI KANUNU İLE 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU VE 6245 SAYILI HARCIRAH KANUNUNUN BAZI MADDELERİNDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/269-241-sayili-kanun-hukmunde-kararname-657-sayili-devlet-memurlari-kanunu-ile-926-sayili-turk-silahli-kuvvetleri-personel-kanunu-ve-6245-103438",
+      "source_mevzuat_id": "103438",
+      "content_sha256": "aa2fa363e93fb45e867499e2e305ae2f1fb7fda5ac7918b293b37bdfb27a82c2",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "270",
+      "title": "YÜKSEK HAKİMLİK TAZMİNATI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/270-yuksek-hakimlik-tazminati-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103441",
+      "content_sha256": "60ac0d6e78b6309e16f37d47e145047cb86c447c32f94cc9e3beb75303264565",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "281",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ VE KAMU KURUM VE KURULUŞLARI İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/281-memurlar-ve-diger-kamu-gorevlileri-ve-kamu-kurum-ve-kuruluslari-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kanun-hukmund-103435",
+      "source_mevzuat_id": "103435",
+      "content_sha256": "ffefd5dc7af0c9ae4ca38536c5f0c694705ab08b82ec7c62dd4d81d790898018",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "285",
+      "title": "OLAĞANÜSTÜ HAL BÖLGE VALİLİĞİ İHDASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/285-olaganustu-hal-bolge-valiligi-ihdasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103431",
+      "content_sha256": "5b7a393df599687fa4edfc1be546eade9ea2e33b4511abde757c381b830ae196",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "294",
+      "title": "17/7/1963 TARİHLİ VE 278 SAYILI TÜRKİYE BİLİMSEL VE TEKNİK ARAŞTIRMA KURUMU KANUNUNUN BAZI MADDELERİNİN DEĞİŞTİRİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/294-17-7-1963-tarihli-ve-278-sayili-turkiye-bilimsel-ve-teknik-arastirma-kurumu-kanununun-bazi-maddelerinin-degistirilmesi-hakkinda-kanun-103429",
+      "source_mevzuat_id": "103429",
+      "content_sha256": "7d8508613282a037bff897134b4c5a8ed6966f41c9fafe126a512e9777993bf6",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "301",
+      "title": "2547 SAYILI YÜKSEKÖĞRETİM KANUNUNUN İKİ MADDESİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/301-2547-sayili-yuksekogretim-kanununun-iki-maddesinin-degistirilmesine-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103427",
+      "content_sha256": "254879a2432dcec0873c7e592c69216ed03f3a2df77427b0a8df868ba572c1f7",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "306",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/306-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103425",
+      "content_sha256": "bf825e921eccf7c1beadc7d17e52153d9313e2baa0e911b7243fff3ea8d9cdfc",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "307",
+      "title": "10/10/1984 TARİHLİ VE 3056 SAYILI KANUNUN BAZI MADDELERİ İLE 178 SAYILI KANUN HÜKMÜNDE KARARNAME VE 190 SAYILI KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/307-10-10-1984-tarihli-ve-3056-sayili-kanunun-bazi-maddeleri-ile-178-sayili-kanun-hukmunde-kararname-ve-190-sayili-kanun-hukmunde-kararnam-103444",
+      "source_mevzuat_id": "103444",
+      "content_sha256": "4a067f2c7d56fea9e286f5a56592dca1971a20f977d08ddb02c7f25ea43bfd47",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "311",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/311-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103423",
+      "content_sha256": "391aeab656513c6406f45d6418b19177f2f7bda37c1adaacf0629a8e67dfef1b",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "318",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/318-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103421",
+      "content_sha256": "bfd5e2de043b98c7e2023951734882529a0451492396126e4d01ad372ab2bb14",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "320",
+      "title": "MİLLİ PİYANGO HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/320-milli-piyango-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103298",
+      "content_sha256": "822f382bb1852e02e785e6dc277b4b79315a7c087cca7d05e814b320bfd0e110",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "322",
+      "title": "TÜRKİYE RADYO VE TELEVİZYON KANUNUNUN BAZI MADDELERİNDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/322-turkiye-radyo-ve-televizyon-kanununun-bazi-maddelerinde-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103418",
+      "content_sha256": "c367a814aaa0b39dffc0e724b8ee468ac63ae82a4b6435642dcc03badce1c685",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "351",
+      "title": "ÇEŞİTLİ KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/351-cesitli-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103415",
+      "content_sha256": "da1ad769a13a24e55e0b3a449478cd3c6985dafc69b15e7ab5b00739f0bb6ee8",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "366",
+      "title": "657 SAYILI DEVLET MEMURLARI KANUNU, 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU VE 3466 SAYILI UZMAN JANDARMA KANUNUNDA YER ALAN AYLIK GÖSTERGE RAKAMLA- RININ DEĞİŞTİRİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/366-657-sayili-devlet-memurlari-kanunu-926-sayili-turk-silahli-kuvvetleri-personel-kanunu-ve-3466-sayili-uzman-jandarma-kanununda-yer-alan-103412",
+      "source_mevzuat_id": "103412",
+      "content_sha256": "1b3cd5a4c1539bf5e6ed5bfb7984b88b6670f69e162fb34a7b5ee495a3937d4f",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "375",
+      "title": "657 SAYILI DEVLET MEMURLARI KANUNU, 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU, 2802 SAYILI HAKİMLER VE SAVCILAR KANUNU, 2914 SAYILI YÜKSEKÖĞRETİM PERSONEL KANUNU, 5434 SAYILI T.C. EMEKLİ SANDIĞI KANUNU İLE DİĞER BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI, DEVLET MEMURLARI VE DİĞER KAMU GÖREVLİLERİNE MEMURİYET TABAN AYLIĞI VE KIDEM AYLIĞI İLE EK TAZMİNAT ÖDENMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/375-657-sayili-devlet-memurlari-kanunu-926-sayili-turk-silahli-kuvvetleri-personel-kanunu-2802-sayili-hakimler-ve-savcilar-kanunu-2914-say-103277",
+      "source_mevzuat_id": "103277",
+      "content_sha256": "67e7c955f4ff2ae70f082c8ec79a629a64dd5e65d108b3dab371da70b1d286fc",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "383",
+      "title": "ÖZEL ÇEVRE KORUMA KURUMU BAŞKANLIĞI KURULMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/383-ozel-cevre-koruma-kurumu-baskanligi-kurulmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103406",
+      "content_sha256": "9178e3fe7e8451b4ed384595bff2a7a16f4cba832fe67b79db45d677ddb3625c",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "388",
+      "title": "GÜNEYDOĞU ANADOLU PROJESİ BÖLGE KALKINMA İDARESİ TEŞKİLATININ KURULUŞ VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/388-guneydogu-anadolu-projesi-bolge-kalkinma-idaresi-teskilatinin-kurulus-ve-gorevleri-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103409",
+      "content_sha256": "12ba66e8e19ef33b8c82e65c70634f25485985c4aee9fef5aade5af59a7a443a",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "399",
+      "title": "KAMU İKTİSADİ TEŞEBBÜSLERİ PERSONEL REJİMİNİN DÜZENLENMESİ VE 233 SAYILI KANUN HÜKMÜNDE KARARNAMENİN BAZI MADDELERİNİN YÜRÜRLÜKTEN KALDIRILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/399-kamu-iktisadi-tesebbusleri-personel-rejiminin-duzenlenmesi-ve-233-sayili-kanun-hukmunde-kararnamenin-bazi-maddelerinin-yururlukten-kal-103291",
+      "source_mevzuat_id": "103291",
+      "content_sha256": "13d0e657698b7eb5952aad75d4aabdc842649edd0eb32b266bad4662ee040245",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "417",
+      "title": "BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/417-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103398",
+      "content_sha256": "5254b636b69a4d6a4b015b2c9e6d9d4dd38234613428f27a8d8e5ed05b4ce7a5",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "420",
+      "title": "ÇEŞİTLİ KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/420-cesitli-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103395",
+      "content_sha256": "3616f47bee7b42fbc303dbe53c1bf4f5c66e057544226aef583236952df41660",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "430",
+      "title": "OLAĞANÜSTÜ HAL BÖLGE VALİLİĞİ VE OLAĞANÜSTÜ HALİN DEVAMI SÜRESİNCE ALINACAK İLAVE TEDBİRLER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/430-olaganustu-hal-bolge-valiligi-ve-olaganustu-halin-devami-suresince-alinacak-ilave-tedbirler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103393",
+      "content_sha256": "75e49c56a846250c051952426d945c6f021729a93713a3b231d70212f02c53e4",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "471",
+      "title": "190 SAYILI GENEL KADRO VE USULÜ HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/471-190-sayili-genel-kadro-ve-usulu-hakkinda-kanun-hukmunde-kararnamenin-eki-cetvellerde-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103391",
+      "content_sha256": "287e97d56182172c716cdfceb880b5d09875d4be397cd4ff8527148e1b595c76",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "483",
+      "title": "SİLAHLI ÇETE MENSUBU OLMAYIP HERHANGİ BİR NEDENLE ÇETE İÇİNDE BULUNANLARDAN SUÇ İŞLEMEYENLER HAKKINDA TAKİBAT YAPILMAYACAĞINA İLİŞKİN KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/483-silahli-cete-mensubu-olmayip-herhangi-bir-nedenle-cete-icinde-bulunanlardan-suc-islemeyenler-hakkinda-takibat-yapilmayacagina-iliskin-103389",
+      "source_mevzuat_id": "103389",
+      "content_sha256": "28f4e631f817f395e492cb8d58c37e522e2374dffaef03c3770e9ae0efa4364b",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "504",
+      "title": "YEDİ İLDE BÜYÜKŞEHİR BELEDİYESİ KURULMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/504-yedi-ilde-buyuksehir-belediyesi-kurulmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103387",
+      "content_sha256": "ac60993b3148cd640c56d17863748e63f96dea0ea86c1a02fe46d4282e8c91da",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "527",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/527-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasina-dair-kanun-hukmunde-k-103385",
+      "source_mevzuat_id": "103385",
+      "content_sha256": "35c241cd61467b517286d573dd75a1cddc913d8d864481d7b76d737d252a267d",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "547",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/547-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasina-dair-kanun-hukmunde-k-103384",
+      "source_mevzuat_id": "103384",
+      "content_sha256": "85e750b57c7372f55dfc14bf2efc7c970197df26581cf64f18c24669573715d7",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "550",
+      "title": "SEKİZ İLÇE VE ÜÇ İL KURULMASI VE 190SAYILI KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/550-sekiz-ilce-ve-uc-il-kurulmasi-ve-190sayili-kanun-hukmunde-kararnamenin-eki-cetvellerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103381",
+      "content_sha256": "6563f8376925831a3e151cbf5b82ae99f600fff33c26678395e3bbf3812f9667",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "570",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/570-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasina-dair-kanun-hukmunde-k-103378",
+      "source_mevzuat_id": "103378",
+      "content_sha256": "eeae6f132e7b0c2c928e80df9b79fb6f1a5e51345a7ba9d8a8891ab8abee3e57",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "573",
+      "title": "ÖZEL EĞİTİM HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/573-ozel-egitim-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103375",
+      "content_sha256": "a6f61cf1b91c50d65fa3cb09d2d6108588fa3d4d635823a79dd106f6c88b38fd",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "576",
+      "title": "DOĞAL AFETLERDE YAPILACAK YARDIMLARIN DÜZENLENMESİ İLE VERGİLERİN ÖDEME SÜRELERİNİN UZATILMASINA VE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/576-dogal-afetlerde-yapilacak-yardimlarin-duzenlenmesi-ile-vergilerin-odeme-surelerinin-uzatilmasina-ve-bazi-kanunlarda-degisiklik-yapilma-103372",
+      "source_mevzuat_id": "103372",
+      "content_sha256": "bdc601bfcad80ee2afb40be8c9a33313003581cfdb79987079175619c5ee3046",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "582",
+      "title": "AFETTEN DOĞAN ZARARLARIN GİDERİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/582-afetten-dogan-zararlarin-giderilmesi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103369",
+      "content_sha256": "cbbb706660a4d321e5ab8b110be4751c6668dd50cad809a41764fc5977e272f9",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "584",
+      "title": "BİR İL VE İKİ İLÇE KURULMASI VE 190 SAYILI KANUN HÜKMÜNDE, KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/584-bir-il-ve-iki-ilce-kurulmasi-ve-190-sayili-kanun-hukmunde-kararnamenin-eki-cetvellerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103367",
+      "content_sha256": "e53a405b7de7a8921e0b82cbcea77199e72e04388e161dbaf0443eab66d202f1",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "593",
+      "title": "SAKARYA İLİNDE BÜYÜK ŞEHİR BELEDİYESİ KURULMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/593-sakarya-ilinde-buyuk-sehir-belediyesi-kurulmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103365",
+      "content_sha256": "5295eed98dd3ad0e41d8db48b160d87a5cbd8d54069fa91cfccca4d7ea8d119d",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "631",
+      "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİNİN MALİ VE SOSYAL HAKLARINDA DÜZENLEMELER İLE BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/631-memurlar-ve-diger-kamu-gorevlilerinin-mali-ve-sosyal-haklarinda-duzenlemeler-ile-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisikli-103363",
+      "source_mevzuat_id": "103363",
+      "content_sha256": "fdd44bf4f152a3900fa68a797045332ef871cda1567143c07db075892bf38e5e",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "633",
+      "title": "SOSYAL HİZMETLER ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/633-sosyal-hizmetler-alaninda-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103356",
+      "content_sha256": "55715df55238b2ddc55e327b260489976bd1a71a3445a09025d47cf28f83e3d1",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "635",
+      "title": "SANAYİ VE TEKNOLOJİ BAKANLIĞININ ARAŞTIRMA, GELİŞTİRME, YENİLİKÇİLİK VE GİRİŞİMCİLİK FAALİYETLERİNİN KARŞILANMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/635-sanayi-ve-teknoloji-bakanliginin-arastirma-gelistirme-yenilikcilik-ve-girisimcilik-faaliyetlerinin-karsilanmasi-hakkinda-kanun-hukmund-103359",
+      "source_mevzuat_id": "103359",
+      "content_sha256": "269762d5a4a0f172c4abfebb856fd419b7a7b82def6ed77851e7bbe1062a21cb",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "637",
+      "title": "DESTEKLEME VE FİYAT İSTİKRAR FONU VE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/637-destekleme-ve-fiyat-istikrar-fonu-ve-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103362",
+      "content_sha256": "dafeb5b8ab545994176fe3f1741cbed08eda56ea0508788ec35144005755130f",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "640",
+      "title": "GÜMRÜK PERSONELİ İLE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/640-gumruk-personeli-ile-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103282",
+      "content_sha256": "a38b20a416380b88245d5109a44234900faf96c733b7d6194a44194321b07e4d",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "641",
+      "title": "KALKINMAYA İLİŞKİN BAZI KURULLAR HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/641-kalkinmaya-iliskin-bazi-kurullar-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103353",
+      "content_sha256": "a4d3688793ddb8486a5625c068a5da825a5a0beb4f2248a0601876bc055df85a",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "642",
+      "title": "DOĞU ANADOLU PROJESİ, DOĞU KARADENİZ PROJESİ VE KONYA OVASI PROJESİ BÖLGE KALKINMA İDARESİ BAŞKANLIKLARININ TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/642-dogu-anadolu-projesi-dogu-karadeniz-projesi-ve-konya-ovasi-projesi-bolge-kalkinma-idaresi-baskanliklarinin-teskilat-ve-gorevleri-hakki-103311",
+      "source_mevzuat_id": "103311",
+      "content_sha256": "480c0db23b13121738785b39fe62865c1809f2a3261f123d671ed868523f9535",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "649",
+      "title": "AVRUPA BİRLİĞİ BAKANLIĞININ TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME İLE BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/649-avrupa-birligi-bakanliginin-teskilat-ve-gorevleri-hakkinda-kanun-hukmunde-kararname-ile-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-de-103329",
+      "source_mevzuat_id": "103329",
+      "content_sha256": "b56ddfd82c5ea3260e022bae84ca65a38aa08b9a86d322e80a482e42f5812325",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "652",
+      "title": "ÖZEL BARINMA HİZMETİ VEREN KURUMLAR VE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/652-ozel-barinma-hizmeti-veren-kurumlar-ve-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103306",
+      "content_sha256": "093a7987b051c981fcdd8dede89b296ba46b0f1f6d339996bb602b3bb53c7e82",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "655",
+      "title": "ULAŞTIRMA VE ALTYAPI ALANINA İLİŞKİN BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/655-ulastirma-ve-altyapi-alanina-iliskin-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103301",
+      "content_sha256": "9c9ce35866396edca6a5112b44ba94f423d75614b4cafb07d5a9b761cbdade2c",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "656",
+      "title": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI İLE İLGİLİ BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/656-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-ile-ilgili-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103315",
+      "content_sha256": "12b6e22472513e2b07314984c47615ce1145499f3387f88b6dfd2ac8832b36d8",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "658",
+      "title": "TÜRKİYE SU ENSTİTÜSÜ HAKKINDA BAZI MALİ DÜZENLEMELERE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/658-turkiye-su-enstitusu-hakkinda-bazi-mali-duzenlemelere-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103327",
+      "content_sha256": "4ed028cbac34ba17c3ec8cf399f4e73d1b14a14bac76d113a5ac19c81fb2dbc0",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "659",
+      "title": "GENEL BÜTÇE KAPSAMINDAKİ KAMU İDARELERİ VE ÖZEL BÜTÇELİ İDARELERDE HUKUK HİZMETLERİNİN YÜRÜTÜLMESİNE İLİŞKİN KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/659-genel-butce-kapsamindaki-kamu-idareleri-ve-ozel-butceli-idarelerde-hukuk-hizmetlerinin-yurutulmesine-iliskin-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103289",
+      "content_sha256": "26a03a0faa53c088319f801c99878a676f1131bf92aac40d5222a2b7bc41d0ee",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "660",
+      "title": "KAMU GÖZETİMİ,  MUHASEBE VE DENETİM STANDARTLARI KURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/660-kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumunun-teskilat-ve-gorevleri-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103295",
+      "content_sha256": "c9cd5f8c1cb30df198be2cf3092e5c81a4689984193f985de65cf1ccae69aed3",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "663",
+      "title": "SAĞLIK ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/663-saglik-alaninda-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103285",
+      "content_sha256": "c1de84797c4b879e49c8d76b0ae7a63c2a0dd98d6a36c7b5ea1dcc95481f7798",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "664",
+      "title": "ATATÜRK KÜLTÜR, DİL VE TARİH YÜKSEK KURUMU TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/664-ataturk-kultur-dil-ve-tarih-yuksek-kurumu-teskilat-ve-gorevleri-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103321",
+      "content_sha256": "3be27e9e278ddb3e04f2be41192d96df1cfa8fe9b97f74650819c16323eb5df4",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "665",
+      "title": "ÇALIŞMA VE SOSYAL GÜVENLİK BAKANLIĞININ TEŞKİLAT VE GÖREVLERİ HAKKINDA KANUN İLE BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/665-calisma-ve-sosyal-guvenlik-bakanliginin-teskilat-ve-gorevleri-hakkinda-kanun-ile-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisikli-103325",
+      "source_mevzuat_id": "103325",
+      "content_sha256": "8556d3066297071682c972007f7fb24645c8e222d024439d97425fb4f50b1886",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "698",
+      "title": "477 SAYILI KANUN İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/698-477-sayili-kanun-ile-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103319",
+      "content_sha256": "4e39508fce0951713794f135068270a9449f576bfbf0fbae432f7671f3fef43d",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "700",
+      "title": "ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/700-anayasada-yapilan-degisikliklere-uyum-saglanmasi-amaciyla-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasi-hakkinda-ka-103317",
+      "source_mevzuat_id": "103317",
+      "content_sha256": "45c9fe9bf4d096b350a8000bee969dae811337cc464bffe215bf1691a8246dbd",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "703",
+      "title": "ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/703-anayasada-yapilan-degisikliklere-uyum-saglanmasi-amaciyla-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasi-hakkinda-ka-103313",
+      "source_mevzuat_id": "103313",
+      "content_sha256": "f5148ad521e48e28856bc2f6152bb86500be999d9df4a9347a8701b3ff1612bc",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "8",
+      "title": "657 SAYILI DEVLET MEMURLARI KANUNU İLE BU KANUNUN 1327 SAYILI KANUNLA DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/8-657-sayili-devlet-memurlari-kanunu-ile-bu-kanunun-1327-sayili-kanunla-degisik-bazi-maddelerinin-degistirilmesine-dair-kanun-hukmunde-kararname",
+      "source_mevzuat_id": "103468",
+      "content_sha256": "952bb7a1ce60eca80441914df1e2c36655e0f008bf1700e19a987c190238e53b",
+      "fetch_status": "ok"
+    },
+    {
+      "law_number": "9",
+      "title": "657 SAYILI DEVLET MEMURLARI KANUNUNUN 1327 SAYILI KANUNLA VE 6,7,8 SAYILI KANUN HÜKMÜNDE KARARNAMELERLE DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+      "type": "KHK",
+      "path": "kanunlar/9-657-sayili-devlet-memurlari-kanununun-1327-sayili-kanunla-ve-6-7-8-sayili-kanun-hukmunde-kararnamelerle-degisik-bazi-maddelerinin-degist-103466",
+      "source_mevzuat_id": "103466",
+      "content_sha256": "c81e3607050223ab95dae709c985b62a2d3ef02287de049592830edfca95e3dd",
       "fetch_status": "ok"
     },
     {

@@ -1,0 +1,18 @@
+{
+  "law_number": "8",
+  "title": "657 SAYILI DEVLET MEMURLARI KANUNU İLE BU KANUNUN 1327 SAYILI KANUNLA DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "8-657-sayili-devlet-memurlari-kanunu-ile-bu-kanunun-1327-sayili-kanunla-degisik-bazi-maddelerinin-degistirilmesine-dair-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1973-10-18",
+    "number": "14689"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103468",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103468",
+  "source_type": "KHK",
+  "content_sha256": "952bb7a1ce60eca80441914df1e2c36655e0f008bf1700e19a987c190238e53b",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

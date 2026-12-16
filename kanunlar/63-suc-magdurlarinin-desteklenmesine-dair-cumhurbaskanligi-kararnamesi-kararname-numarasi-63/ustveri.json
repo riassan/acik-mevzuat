@@ -1,0 +1,18 @@
+{
+  "law_number": "63",
+  "title": "SUÇ MAĞDURLARININ DESTEKLENMESİNE DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 63)",
+  "slug": "63-suc-magdurlarinin-desteklenmesine-dair-cumhurbaskanligi-kararnamesi-kararname-numarasi-63",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2020-06-10",
+    "number": "31151"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114887",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114887",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "a7ec817042bd9e19a4a2e05947f19f92ed6c317da3108529e99382b91f54cbd1",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

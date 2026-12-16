@@ -1,0 +1,18 @@
+{
+  "law_number": "656",
+  "title": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI İLE İLGİLİ BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "656-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-ile-ilgili-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2011-11-02",
+    "number": "28103"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103315",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103315",
+  "source_type": "KHK",
+  "content_sha256": "12b6e22472513e2b07314984c47615ce1145499f3387f88b6dfd2ac8832b36d8",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

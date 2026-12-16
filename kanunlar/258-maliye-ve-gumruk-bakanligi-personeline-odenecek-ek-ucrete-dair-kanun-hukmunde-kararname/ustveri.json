@@ -1,0 +1,18 @@
+{
+  "law_number": "258",
+  "title": "MALİYE VE GÜMRÜK BAKANLIĞI PERSONELİNE ÖDENECEK EK ÜCRETE DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "258-maliye-ve-gumruk-bakanligi-personeline-odenecek-ek-ucrete-dair-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1986-08-25",
+    "number": "19202"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103447",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103447",
+  "source_type": "KHK",
+  "content_sha256": "0a655065ea081cd039ff2478361530ee8613b40abbcc96a640bc7b6173db27d1",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

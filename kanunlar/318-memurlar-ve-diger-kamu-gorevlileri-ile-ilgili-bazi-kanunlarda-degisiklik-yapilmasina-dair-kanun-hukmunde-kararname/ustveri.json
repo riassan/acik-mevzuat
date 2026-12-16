@@ -1,0 +1,18 @@
+{
+  "law_number": "318",
+  "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "318-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1988-03-31",
+    "number": "19771 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103421",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103421",
+  "source_type": "KHK",
+  "content_sha256": "bfd5e2de043b98c7e2023951734882529a0451492396126e4d01ad372ab2bb14",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

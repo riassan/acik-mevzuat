@@ -1,0 +1,18 @@
+{
+  "law_number": "270",
+  "title": "YÜKSEK HAKİMLİK TAZMİNATI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "270-yuksek-hakimlik-tazminati-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1987-02-02",
+    "number": "19360"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103441",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103441",
+  "source_type": "KHK",
+  "content_sha256": "60ac0d6e78b6309e16f37d47e145047cb86c447c32f94cc9e3beb75303264565",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

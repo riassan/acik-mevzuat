@@ -1,0 +1,18 @@
+{
+  "law_number": "584",
+  "title": "BİR İL VE İKİ İLÇE KURULMASI VE 190 SAYILI KANUN HÜKMÜNDE, KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "584-bir-il-ve-iki-ilce-kurulmasi-ve-190-sayili-kanun-hukmunde-kararnamenin-eki-cetvellerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1999-12-09",
+    "number": "23901"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103367",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103367",
+  "source_type": "KHK",
+  "content_sha256": "e53a405b7de7a8921e0b82cbcea77199e72e04388e161dbaf0443eab66d202f1",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

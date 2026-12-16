@@ -1,0 +1,18 @@
+{
+  "law_number": "573",
+  "title": "ÖZEL EĞİTİM HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "573-ozel-egitim-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1997-06-06",
+    "number": "23011 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103375",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103375",
+  "source_type": "KHK",
+  "content_sha256": "a6f61cf1b91c50d65fa3cb09d2d6108588fa3d4d635823a79dd106f6c88b38fd",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "126",
+  "title": "OLAĞANÜSTÜ HAL KAPSAMINDA YERLEŞME VE YAPILAŞMAYA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 126)",
+  "slug": "126-olaganustu-hal-kapsaminda-yerlesme-ve-yapilasmaya-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-126-118130",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2023-02-24",
+    "number": "32114"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/118130",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "118130",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "f7060f3d83f17cd60ab505cf9838f82a7faad5460a8e6b77212d451cdf517540",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

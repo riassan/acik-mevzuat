@@ -1,0 +1,18 @@
+{
+  "law_number": "320",
+  "title": "MİLLİ PİYANGO HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "320-milli-piyango-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1988-06-06",
+    "number": "19834"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103298",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103298",
+  "source_type": "KHK",
+  "content_sha256": "822f382bb1852e02e785e6dc277b4b79315a7c087cca7d05e814b320bfd0e110",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "234",
+  "title": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜNE DAİR BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "234-darphane-ve-damga-matbaasi-genel-mudurlugune-dair-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1984-06-18",
+    "number": "18435 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103454",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103454",
+  "source_type": "KHK",
+  "content_sha256": "b34e690ceda7a811c1dbb3fbd463ff515ffef56e6f134494d30d67be378fb61b",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

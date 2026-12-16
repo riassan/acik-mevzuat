@@ -1,0 +1,18 @@
+{
+  "law_number": "582",
+  "title": "AFETTEN DOĞAN ZARARLARIN GİDERİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "582-afetten-dogan-zararlarin-giderilmesi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1999-11-22",
+    "number": "23884 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103369",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103369",
+  "source_type": "KHK",
+  "content_sha256": "cbbb706660a4d321e5ab8b110be4751c6668dd50cad809a41764fc5977e272f9",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

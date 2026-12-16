@@ -1,0 +1,18 @@
+{
+  "law_number": "124",
+  "title": "YÜKSEK ÖĞRETİM ÜST KURULUŞLARI İLE YÜKSEK ÖĞRETİM KURUMLARININ İDARİ TEŞKİLATI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "124-yuksek-ogretim-ust-kuruluslari-ile-yuksek-ogretim-kurumlarinin-idari-teskilati-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1983-11-21",
+    "number": "18228"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103303",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103303",
+  "source_type": "KHK",
+  "content_sha256": "6ceb5c26f54236f5a6917d5ea11643378cbd7cc9721d5cefc52db30ee7e43376",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

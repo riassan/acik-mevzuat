@@ -1,0 +1,18 @@
+{
+  "law_number": "68",
+  "title": "SANAYİLEŞME İCRA KOMİTESİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 68)",
+  "slug": "68-sanayilesme-icra-komitesi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-68",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2020-10-14",
+    "number": "31274"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114850",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114850",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "dc399eb30904c56068b75eff5faf31274c52349adbe6640b68fcc1afb65fcf04",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

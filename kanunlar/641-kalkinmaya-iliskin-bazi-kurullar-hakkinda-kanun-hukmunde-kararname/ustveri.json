@@ -1,0 +1,18 @@
+{
+  "law_number": "641",
+  "title": "KALKINMAYA İLİŞKİN BAZI KURULLAR HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "641-kalkinmaya-iliskin-bazi-kurullar-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2011-06-08",
+    "number": "27958 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103353",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103353",
+  "source_type": "KHK",
+  "content_sha256": "a4d3688793ddb8486a5625c068a5da825a5a0beb4f2248a0601876bc055df85a",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

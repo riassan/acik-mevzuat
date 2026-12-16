@@ -1,0 +1,18 @@
+{
+  "law_number": "8",
+  "title": "YÜKSEK ASKERİ ŞÛRANIN KURULUŞ VE GÖREVLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 8)",
+  "slug": "8-yuksek-askeri-suranin-kurulus-ve-gorevleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-8",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2018-07-15",
+    "number": "30479"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114889",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114889",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "dd070145f912085242e889b057d99cd0b2b77d6b80786b5f2d61bac3a1c7a117",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

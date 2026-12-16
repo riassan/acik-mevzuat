@@ -1,0 +1,18 @@
+{
+  "law_number": "171",
+  "title": "AİLE ENSTİTÜSÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 171)",
+  "slug": "171-aile-enstitusu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-171",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "32763"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/336973",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "336973",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "8bb6f81fe4e60ff47cad33bb847a23316f63830b82d0a3e9e2b540c6d7f1b2ca",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

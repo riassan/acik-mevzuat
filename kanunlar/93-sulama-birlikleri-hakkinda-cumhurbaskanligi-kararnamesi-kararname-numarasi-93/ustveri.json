@@ -1,0 +1,18 @@
+{
+  "law_number": "93",
+  "title": "SULAMA BİRLİKLERİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 93)",
+  "slug": "93-sulama-birlikleri-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-93",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2022-02-19",
+    "number": "31755"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114874",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114874",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "8769bc0fc877e0d08661f6a7c5abc0f7f2bc6786d2e4fccee9cf21197f250ede",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "420",
+  "title": "ÇEŞİTLİ KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "420-cesitli-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1990-04-13",
+    "number": "20491"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103395",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103395",
+  "source_type": "KHK",
+  "content_sha256": "3616f47bee7b42fbc303dbe53c1bf4f5c66e057544226aef583236952df41660",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

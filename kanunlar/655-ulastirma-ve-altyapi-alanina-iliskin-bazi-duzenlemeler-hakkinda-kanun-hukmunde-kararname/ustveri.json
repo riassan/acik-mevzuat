@@ -1,0 +1,18 @@
+{
+  "law_number": "655",
+  "title": "ULAŞTIRMA VE ALTYAPI ALANINA İLİŞKİN BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "655-ulastirma-ve-altyapi-alanina-iliskin-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "28102 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103301",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103301",
+  "source_type": "KHK",
+  "content_sha256": "9c9ce35866396edca6a5112b44ba94f423d75614b4cafb07d5a9b761cbdade2c",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

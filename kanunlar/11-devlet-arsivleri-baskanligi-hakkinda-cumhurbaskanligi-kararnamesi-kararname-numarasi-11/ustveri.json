@@ -1,0 +1,18 @@
+{
+  "law_number": "11",
+  "title": "DEVLET ARŞİVLERİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 11)",
+  "slug": "11-devlet-arsivleri-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-11",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2018-07-16",
+    "number": "30480"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114899",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114899",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "8ed2ca3ac1ebe8880c19ca77ec9872af8aead41bfd8b44f0b251927edc740496",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

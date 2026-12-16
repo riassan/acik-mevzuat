@@ -1,0 +1,18 @@
+{
+  "law_number": "172",
+  "title": "NÜFUS POLİTİKALARI KURULU HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 172)",
+  "slug": "172-nufus-politikalari-kurulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-172",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2024-12-25",
+    "number": "32763"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/336747",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "336747",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "25584a2b9bb857349c0bc42fafae6b47cb10be7d5adbd0f75fd469c4f91d7ff4",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

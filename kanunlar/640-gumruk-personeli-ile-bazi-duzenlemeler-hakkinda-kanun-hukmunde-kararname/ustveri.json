@@ -1,0 +1,18 @@
+{
+  "law_number": "640",
+  "title": "GÜMRÜK PERSONELİ İLE BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "640-gumruk-personeli-ile-bazi-duzenlemeler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2011-06-08",
+    "number": "27958 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103282",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103282",
+  "source_type": "KHK",
+  "content_sha256": "a38b20a416380b88245d5109a44234900faf96c733b7d6194a44194321b07e4d",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

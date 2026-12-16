@@ -1,0 +1,18 @@
+{
+  "law_number": "177",
+  "title": "SİBER GÜVENLİK BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 177)",
+  "slug": "177-siber-guvenlik-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-177",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "32776"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/337169",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "337169",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "3c179085a1271fc70e655fd250ea04b36a4cee55a2e2b6162ff33991e26e9da4",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

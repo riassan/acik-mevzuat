@@ -1,0 +1,18 @@
+{
+  "law_number": "417",
+  "title": "BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+  "slug": "417-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasina-dair-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1990-04-11",
+    "number": "20489"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103398",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103398",
+  "source_type": "KHK",
+  "content_sha256": "5254b636b69a4d6a4b015b2c9e6d9d4dd38234613428f27a8d8e5ed05b4ce7a5",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

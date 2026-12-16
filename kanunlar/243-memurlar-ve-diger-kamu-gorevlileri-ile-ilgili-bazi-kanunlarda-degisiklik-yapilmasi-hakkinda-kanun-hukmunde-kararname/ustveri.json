@@ -1,0 +1,18 @@
+{
+  "law_number": "243",
+  "title": "MEMURLAR VE DİĞER KAMU GÖREVLİLERİ İLE İLGİLİ BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "243-memurlar-ve-diger-kamu-gorevlileri-ile-ilgili-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1984-12-12",
+    "number": "18603"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103450",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103450",
+  "source_type": "KHK",
+  "content_sha256": "bb8efda713cbb79e285ba99244c9c5b067046cf34350e73f5d8dfdf0e41996e0",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

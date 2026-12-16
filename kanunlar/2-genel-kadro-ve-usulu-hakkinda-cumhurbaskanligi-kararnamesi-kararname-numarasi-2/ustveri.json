@@ -1,0 +1,18 @@
+{
+  "law_number": "2",
+  "title": "GENEL KADRO VE USULÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 2)",
+  "slug": "2-genel-kadro-ve-usulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-2",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "30474"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114822",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114822",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "9dc817a7e53853eaa7d36075f08dc947f77a012a55887021cc42925ffb783ef1",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

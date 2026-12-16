@@ -1,0 +1,18 @@
+{
+  "law_number": "117",
+  "title": "ULUDAĞ ALAN BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 117)",
+  "slug": "117-uludag-alan-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-117",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "32085"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114837",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114837",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "b0f4e3cf3869e056dc6e65509def9fa381916bf513a36d878462867a8b61de7b",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "120",
+  "title": "OLAĞANÜSTÜ HAL KAPSAMINDA YARGI ALANINDA ALINAN TEDBİRLERE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 120)",
+  "slug": "120-olaganustu-hal-kapsaminda-yargi-alaninda-alinan-tedbirlere-iliskin-cumhurbaskanligi-kararnamesi-kararname-numarasi-120-114828",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2023-02-11",
+    "number": "32101 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114828",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114828",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "9e36ce2b1e6518fd8566d79953ab169fb7e6d12adcdde960a37c392ec91ccd4d",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

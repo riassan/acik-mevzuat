@@ -1,0 +1,18 @@
+{
+  "law_number": "430",
+  "title": "OLAĞANÜSTÜ HAL BÖLGE VALİLİĞİ VE OLAĞANÜSTÜ HALİN DEVAMI SÜRESİNCE ALINACAK İLAVE TEDBİRLER HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "430-olaganustu-hal-bolge-valiligi-ve-olaganustu-halin-devami-suresince-alinacak-ilave-tedbirler-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "1990-12-16",
+    "number": "20727"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103393",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103393",
+  "source_type": "KHK",
+  "content_sha256": "75e49c56a846250c051952426d945c6f021729a93713a3b231d70212f02c53e4",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

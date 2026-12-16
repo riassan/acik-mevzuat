@@ -1,0 +1,18 @@
+{
+  "law_number": "700",
+  "title": "ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "700-anayasada-yapilan-degisikliklere-uyum-saglanmasi-amaciyla-bazi-kanun-ve-kanun-hukmunde-kararnamelerde-degisiklik-yapilmasi-hakkinda-ka-103317",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2018-07-07",
+    "number": "30471 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103317",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103317",
+  "source_type": "KHK",
+  "content_sha256": "45c9fe9bf4d096b350a8000bee969dae811337cc464bffe215bf1691a8246dbd",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

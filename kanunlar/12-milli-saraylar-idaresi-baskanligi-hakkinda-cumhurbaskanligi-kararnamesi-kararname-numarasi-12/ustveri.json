@@ -1,0 +1,18 @@
+{
+  "law_number": "12",
+  "title": "MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 12)",
+  "slug": "12-milli-saraylar-idaresi-baskanligi-hakkinda-cumhurbaskanligi-kararnamesi-kararname-numarasi-12",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "30480"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/114841",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "114841",
+  "source_type": "CB_KARARNAME",
+  "content_sha256": "c519166d822910ba2ad4be7597386f6c3b9fc563462bb6233e4604f1105b1131",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

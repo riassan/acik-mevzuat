@@ -1,0 +1,18 @@
+{
+  "law_number": "233",
+  "title": "KAMU İKTİSADİ TEŞEBBÜSLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "233-kamu-iktisadi-tesebbusleri-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": null,
+    "number": "18435 (Mükerrer)"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103309",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103309",
+  "source_type": "KHK",
+  "content_sha256": "90a161d30ce8fba0fb23e29bb855ea40885d14c3135b68f8a37fd632635f48de",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}

@@ -1,0 +1,18 @@
+{
+  "law_number": "593",
+  "title": "SAKARYA İLİNDE BÜYÜK ŞEHİR BELEDİYESİ KURULMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+  "slug": "593-sakarya-ilinde-buyuk-sehir-belediyesi-kurulmasi-hakkinda-kanun-hukmunde-kararname",
+  "accepted_date": null,
+  "effective_status": "in_force",
+  "official_gazette": {
+    "date": "2000-03-06",
+    "number": "23985"
+  },
+  "source_url": "https://mevzuat.adalet.gov.tr/mevzuat/103365",
+  "language": "tr",
+  "tags": [],
+  "source_mevzuat_id": "103365",
+  "source_type": "KHK",
+  "content_sha256": "5295eed98dd3ad0e41d8db48b160d87a5cbd8d54069fa91cfccca4d7ea8d119d",
+  "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
+}
