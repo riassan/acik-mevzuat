@@ -125,6 +125,44 @@ Anayasa Mahkemesinin 24/7/2019 tarihli ve E.:2018/73; K.:2019/65 sayılı Karar�
         self.assertIn("(2) Kaçak sanık hakkında kovuşturma yapılabilir.", cleaned)
         self.assertNotIn("Zorlama amaçlı elkoyma", cleaned)
 
+    def test_cmk231_format_and_dangling_bent(self):
+        raw = (
+            "MADDE 15- 5271 sayılı Kanunun 231 inci maddesinin beş ilâ ondördüncü fıkraları değiştirilmiştir.\n"
+            "“(5)\n"
+            "Sanığa yüklenen suçtan dolayı yapılan yargılama sonunda...\n"
+            "(6)\n"
+            "Hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; a)\n"
+            "Sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması, b)\n"
+            "Mahkemece yeniden suç işlemeyeceği kanaatine varılması, c)\n"
+            "Zararın giderilmesi, gerekir."
+        )
+        cleaned = tu.format_hist_article_text(raw)
+        self.assertIn("“(5) Sanığa yüklenen", cleaned)
+        self.assertIn("(6) Hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için;\na) Sanığın", cleaned)
+        self.assertIn("\nb) Mahkemece", cleaned)
+        self.assertIn("\nc) Zararın giderilmesi, gerekir.", cleaned)
+
+    def test_teselsul_shift_prefers_pre_shift_fikra(self):
+        orig = (
+            "MADDE 247. - (1) Tanım.\n"
+            "(2) Kaçak sanık hakkında kovuşturma yapılabilir.\n"
+            "(3) Duruşma yapılan hâllerde kaçak sanığın müdafii yoksa barodan avukat istenir."
+        )
+        amend = (
+            "MADDE 31- 247 nci maddeye aşağıdaki ikinci fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.\n"
+            "(2) Tebligata uymayan şüpheli hakkında ilan yapılır."
+        )
+        txt, src = tu._pick_prior_text_for_aym(
+            [("5271 İlk Metin (04/12/2004)", orig), ("5353 sayılı Kanun m. 31 (25/05/2005)", amend)],
+            orig,
+            "2004-12-04",
+            "5271",
+            "3",
+        )
+        self.assertIn("Kaçak sanık hakkında kovuşturma yapılabilir", txt)
+        self.assertNotIn("Duruşma yapılan hâllerde", txt)
+        self.assertIn("teselsül öncesi f.2 → f.3", src)
+
 
 if __name__ == "__main__":
     unittest.main()

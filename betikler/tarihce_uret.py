@@ -290,26 +290,33 @@ def split_articles(paras: list[str], stop_at_tables: bool = False) -> dict[str, 
 
 
 def format_hist_article_text(txt: str | None) -> str | None:
-    """Word HTML/PDF'den gelen kırık satır sonlarını düzgün paragraflara birleştirir ve
-    madde sonunda kalan sonraki madde başlığı kırıntılarını temizler."""
+    """Word HTML/PDF'den gelen kırık satır sonlarını düzgün paragraflara birleştirir,
+    tek başına kalan fıkra/bent işaretlerini toparlar ve madde sonunda kalan sonraki
+    madde başlığı kırıntılarını temizler."""
     if not txt:
         return txt
     raw_lines = [re.sub(r"\s+", " ", clean_ws(ln)) for ln in str(txt).splitlines()]
     raw_lines = [ln for ln in raw_lines if ln]
     if not raw_lines:
         return None
-    # Paragraf başı sayılabilecek satırlar
+    # Paragraf başı sayılabilecek satırlar (tek başına kalan “(5), (6), a), 1. dahil)
     para_start_re = re.compile(
-        r"^(?:(?:EK\s+|GE[ÇC][İI]C[İI]\s+|M[ÜU]KERRER\s+)?MADDE\b|\(?\"?\s*\(\d+\)|“\(\d+\)|\(\d+\)|[a-zçğıöşü]\)\s|\d+\.\s)",
+        r"^(?:(?:EK\s+|GE[ÇC][İI]C[İI]\s+|M[ÜU]KERRER\s+)?MADDE\b|[“\"]?\(\d+(?:/[a-zçğıöşü]+)?\)(?:\s|$)|[“\"]?[a-zçğıöşü]\)(?:\s|$)|\d+[.)](?:\s|$))",
         re.I,
     )
+    standalone_prefix_re = re.compile(
+        r"^(?:MADDE|Madde|EK|Ek|GEÇİCİ|Geçici|MÜKERRER|Mükerrer|[“\"]?\(\d+(?:/[a-zçğıöşü]+)?\)|[“\"]?[a-zçğıöşü]\)|\d+[.)])$"
+    )
+    lone_quote_re = re.compile(r"^[“\"]$")
     paras: list[str] = []
     for ln in raw_lines:
         if not paras:
             paras.append(ln)
-        elif re.match(r"^(?:MADDE|Madde|EK|Ek|GEÇİCİ|Geçici|MÜKERRER|Mükerrer)$", paras[-1]):
-            # "MADDE" + "31- ..." birleşsin
-            paras[-1] = paras[-1] + " " + ln
+        elif lone_quote_re.match(paras[-1]):
+            paras[-1] = paras[-1] + ln
+        elif standalone_prefix_re.match(paras[-1]):
+            prev_p = re.sub(r"^([“\"])\s+([a-zçğıöşü]\)|\(\d+)", r"\1\2", paras[-1])
+            paras[-1] = prev_p + " " + ln
         elif para_start_re.match(ln):
             paras.append(ln)
         elif re.search(r"[.;:!?…”\"')]\s*$", paras[-1]) and len(ln) <= 95 and not re.match(r"^[a-zçğıöşü]", ln):
@@ -317,6 +324,36 @@ def format_hist_article_text(txt: str | None) -> str | None:
             paras.append(ln)
         else:
             paras[-1] = paras[-1] + " " + ln
+
+    # Satır/paragraf sonunda asılı kalmış "a)", "b)", "c)", "1)" işaretlerini sonraki paragrafın başına taşı
+    dangling_re = re.compile(r"^(.*?[;:,.\s])([a-zçğıöşü]\)|\d+[.)])$")
+    next_has_marker_re = re.compile(r"^(?:[a-zçğıöşü]\)|\d+[.)]|[“\"]?\(\d+(?:/[a-zçğıöşü]+)?\)|MADDE\b)", re.I)
+    fixed_paras: list[str] = []
+    i = 0
+    while i < len(paras):
+        cur_p = re.sub(r"^([“\"])\s+([a-zçğıöşü]\)|\(\d+)", r"\1\2", paras[i])
+        if i + 1 < len(paras):
+            m_d = dangling_re.match(cur_p)
+            nxt_p = paras[i + 1]
+            if m_d and not next_has_marker_re.match(nxt_p):
+                head_txt = m_d.group(1).rstrip()
+                marker = m_d.group(2)
+                if head_txt and not re.match(r'^[“"]?\(\d+(?:/[a-zçğıöşü]+)?\)$', head_txt):
+                    fixed_paras.append(head_txt)
+                    paras[i + 1] = f"{marker} {nxt_p}"
+                    i += 1
+                    continue
+                if head_txt:
+                    fixed_paras.append(f"{head_txt} {marker} {nxt_p}")
+                    i += 2
+                    continue
+                paras[i + 1] = f"{marker} {nxt_p}"
+                i += 1
+                continue
+        fixed_paras.append(cur_p)
+        i += 1
+    paras = fixed_paras
+
     # Sonda kalmış sonraki madde/bölüm başlığı kırıntılarını temizle
     while len(paras) >= 2:
         last = paras[-1]
@@ -1100,26 +1137,36 @@ def _pick_prior_text_for_aym(
     law_no: str,
     fikra: str | None,
 ) -> tuple[str | None, str | None]:
-    """AYM iptalinden önceki en uygun TBMM metnini ve kaynağını seçer (teselsül uyumlu)."""
+    """AYM iptalinden önceki en uygun TBMM metnini ve kaynağını seçer (kronolojik teselsül uyumlu)."""
     if not prior_snaps:
         return None, None
     fk = str(fikra).strip() if fikra else ""
     if fk:
-        # 1. En güncel snapshot'tan geriye doğru doğrudan (fk) fıkrasını ara
+        shift = 0
         for src_lbl, snap_txt in reversed(prior_snaps):
-            cand = extract_fikra(snap_txt, fk)
+            eff_fk = str(int(fk) - shift) if fk.isdigit() and int(fk) - shift >= 1 else fk
+            cand = extract_fikra(snap_txt, eff_fk)
             if cand:
-                return cand, src_lbl
-        # 2. Önceki değişikliklerden biri 'teselsül' yaptıysa orijinal metinde fk-1 fıkrasını dene
-        has_teselsul = any("teselsül" in norm_tr(txt) for _, txt in prior_snaps)
-        if has_teselsul and orig_txt and fk.isdigit() and int(fk) > 1:
-            shifted = str(int(fk) - 1)
-            cand_s = extract_fikra(orig_txt, shifted)
-            if cand_s:
-                orig_lbl = f"{law_no} İlk Metin ({iso_to_tr(orig_date)})" if orig_date else f"{law_no} İlk Metin"
-                return cand_s, f"{orig_lbl} (teselsül öncesi f.{shifted} → f.{fk})"
-    # 3. Fıkra yoksa veya doğrudan ayrıştırılamadıysa en güncel snapshot yerine ilk tam madde metnini tercih et
-    #    (kısmi "Ek" fıkralar asıl maddeyi gizlemesin)
+                if shift == 0:
+                    return cand, src_lbl
+                return cand, f"{src_lbl} (teselsül öncesi f.{eff_fk} → f.{fk})"
+            norm_s = ascii_fold(snap_txt)
+            if fk.isdigit() and "teselsul" in norm_s:
+                if "eklen" in norm_s:
+                    added_nums = {
+                        int(m_f.group(1))
+                        for m_f in re.finditer(r'(?:^|\n)\s*[“"]?\((\d+)\)', snap_txt)
+                    }
+                    try:
+                        eff_int = int(eff_fk)
+                    except ValueError:
+                        eff_int = int(fk)
+                    smaller = [num for num in added_nums if num < eff_int]
+                    shift += len(smaller) if smaller else 1
+                elif "kaldir" in norm_s or "cikar" in norm_s:
+                    shift -= 1
+    # Fıkra yoksa veya doğrudan ayrıştırılamadıysa en güncel snapshot yerine ilk tam madde metnini tercih et
+    # (kısmi "Ek" fıkralar asıl maddeyi gizlemesin)
     last_src, last_txt = prior_snaps[-1]
     if orig_txt and last_txt != orig_txt and len(last_txt) < len(orig_txt) * 0.6 and "eklenmiştir" in norm_tr(last_txt):
         orig_lbl = f"{law_no} İlk Metin ({iso_to_tr(orig_date)})" if orig_date else f"{law_no} İlk Metin"
@@ -1353,14 +1400,16 @@ def rebuild_tarihce_index() -> dict[str, Any]:
     entries: dict[str, Any] = {}
     for p in sorted(LAWS_DIR.glob("*/tarihce.json")):
         try:
-            d = json.loads(p.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
+            raw_bytes = p.read_bytes()
+            d = json.loads(raw_bytes.decode("utf-8"))
+        except (OSError, json.JSONDecodeError, UnicodeDecodeError):
             continue
         tbmm = d.get("tbmm") or {}
         ozet = d.get("ozet") or {}
         entries[p.parent.name] = {
             "law_number": d.get("law_number"),
             "sha256": d.get("source_sha256"),
+            "tarihce_sha256": hashlib.sha256(raw_bytes).hexdigest()[:16],
             "tbmm_guid": tbmm.get("guid"),
             "detay_url": tbmm.get("detay_url"),
             "degisen_madde": ozet.get("degisen_madde", 0),
