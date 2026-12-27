@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated_at": "2026-12-27T16:27:08Z",
+  "updated_at": "2026-12-27T16:28:46Z",
   "count": 56,
   "laws": {
     "1136-avukatlik-kanunu": {
@@ -205,7 +205,7 @@
     },
     "4760-ozel-tuketim-vergisi-kanunu": {
       "law_number": "4760",
-      "sha256": "2d327bd54fe3e12ca09620c0ba5d38e7d7b3f5d965eb076861206bd7d7894fc6",
+      "sha256": "8562cfa1efa8e034487773c9526fbf09cca6717880f82f94f4ce7d61457a4281",
       "tbmm_guid": "F72877BD-9005-037B-E050-007F01005610",
       "detay_url": "https://mevzuat.tbmm.gov.tr/Kanun/KanunDetay?YasamaKanunId=f72877bd-9005-037b-e050-007f01005610&kanunNumarasi=4760&kaynak=Normal#step-9",
       "degisen_madde": 13,
@@ -285,10 +285,10 @@
     },
     "5510-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu": {
       "law_number": "5510",
-      "sha256": "9e34c005e11a5a4cd5d00c655909054aa640ea21e43dede19b1ccd5eda90bfde",
+      "sha256": "5d94c8bfb60b65e4079f1b90c5b50db7cad8a3cf6acd5b1e1f65e6d62b11c0bf",
       "tbmm_guid": "F72877BD-EC1B-037B-E050-007F01005610",
       "detay_url": "https://mevzuat.tbmm.gov.tr/Kanun/KanunDetay?YasamaKanunId=f72877bd-ec1b-037b-e050-007f01005610&kanunNumarasi=5510&kaynak=Normal#step-9",
-      "degisen_madde": 201,
+      "degisen_madde": 203,
       "aym_sayisi": 10
     },
     "5684-sigortacilik-kanunu": {
@@ -349,7 +349,7 @@
     },
     "6102-turk-ticaret-kanunu": {
       "law_number": "6102",
-      "sha256": "823e07f54e7efe8fbf6a6b953012e469f97c9edeed84872f13f62dc4fe6cb797",
+      "sha256": "13329da2db8bf519e7ad907c6d43d573f1a9240f669f6df878bd37a6adee9931",
       "tbmm_guid": "F72877BE-1E9F-037B-E050-007F01005610",
       "detay_url": "https://mevzuat.tbmm.gov.tr/Kanun/KanunDetay?YasamaKanunId=f72877be-1e9f-037b-e050-007f01005610&kanunNumarasi=6102&kaynak=Normal#step-9",
       "degisen_madde": 103,

@@ -574,6 +574,7 @@ def find_amending_article_text(
     target_law_no: str,
     target_key: str,
     kaynak_madde: str | None = None,
+    target_title: str = "",
 ) -> tuple[str | None, str | None]:
     """Değişiklik kanunundan hedef (law_no, target_key) maddesini değiştiren hükmü bulur.
 
@@ -593,22 +594,31 @@ def find_amending_article_text(
         elif tp == "mukerrer":
             art_pat = re.compile(rf"m[üu]kerrer\s+(?:madde\s*)?{re.escape(tn)}\b", re.I)
         else:
-            art_pat = re.compile(rf"(?<!\d){re.escape(tn)}\s*(?:nci|ncı|üncü|uncu|ncı|nce|\.|inci|ıncı)?\s*maddes", re.I)
+            art_pat = re.compile(rf"(?<!\d){re.escape(tn)}\s*(?:nci|ncı|üncü|uncu|ncı|nce|\.|inci|ıncı)?\s*madde(?:s|y|n|i|\b)", re.I)
     else:
         art_pat = None
 
     law_pat = re.compile(rf"(?<!\d){re.escape(str(target_law_no))}\s*say[ıi]l[ıi]", re.I)
+    t_fold = ascii_fold(target_title or "").strip()
+    title_pat = re.compile(re.escape(t_fold[:-1] if t_fold.endswith("kanunu") else t_fold), re.I) if len(t_fold) >= 10 else None
 
-    # 1. Try explicit kaynak_madde first, validating that it mentions BOTH target_law_no AND target_key
+    def _mentions_law(txt: str) -> bool:
+        if law_pat.search(txt):
+            return True
+        if title_pat and title_pat.search(ascii_fold(txt)):
+            return True
+        return False
+
+    # 1. Try explicit kaynak_madde first, validating that it mentions target law AND target article
     if kaynak_madde:
         km = canonical_key(f"Madde {kaynak_madde}", loose=True) or str(kaynak_madde).lower()
         cand = amending_arts.get(km)
-        if cand and law_pat.search(cand) and (not art_pat or art_pat.search(cand)):
+        if cand and _mentions_law(cand) and (not art_pat or art_pat.search(cand)):
             return km, cand
 
-    # 2. Scan all articles of amending law for both target_law_no AND target_key
+    # 2. Scan all articles of amending law for both target law AND target_key
     for km, txt in amending_arts.items():
-        if law_pat.search(txt) and art_pat and art_pat.search(txt):
+        if _mentions_law(txt) and art_pat and art_pat.search(txt):
             return km, txt
 
     return None, None
@@ -1200,6 +1210,7 @@ def build_history_for_law(law_dir: Path, fetcher: TarihceFetcher) -> dict[str, A
                             law_no,
                             key,
                             ev.get("kaynak_madde"),
+                            target_title=title,
                         )
                         if matched_txt:
                             ev_out["kaynak_madde"] = matched_km or ev_out["kaynak_madde"]
