@@ -1,0 +1,79 @@
+name: Tarihçe ve AYM iptal senkronizasyonu
+
+on:
+  schedule:
+    - cron: "15 4 * * 0"
+  workflow_dispatch:
+    inputs:
+      max_laws:
+        description: "Tek çalıştırmada işlenecek en fazla kanun sayısı"
+        required: false
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mevzuat-tarihce-sync
+  cancel-in-progress: true
+
+jobs:
+  tarihce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Repoyu al
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Python kur
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Bağımlılıkları kur
+        run: pip install -r requirements.txt
+
+      - name: Unit testler
+        run: python -m unittest discover -s tests -v
+
+      - name: TBMM ve AYM tarihçe üretimi (artırımlı)
+        shell: bash
+        run: |
+          MAX_LAWS="${{ github.event.inputs.max_laws || '60' }}"
+          python -u betikler/tarihce_uret.py \
+            --mode incremental \
+            --max-laws "$MAX_LAWS" \
+            --delay 0.35 \
+            --cache-dir /tmp/acik-mevzuat-tarihce-cache
+
+      - name: Metadata doğrulaması
+        run: python betikler/dogrula.py
+
+      - name: Değişiklik kontrolü
+        id: changes
+        shell: bash
+        run: |
+          if [ -z "$(git status --porcelain -- 'kanunlar/*/tarihce.json' tarihce-indeks.json)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Tarihçe dosyaları zaten güncel."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git status --short -- 'kanunlar/*/tarihce.json' tarihce-indeks.json | head -n 100
+          fi
+
+      - name: Tarihçe dosyalarını main dalına işle
+        if: steps.changes.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          DATE="$(date -u +%F)"
+          git config user.name "acik-mevzuat-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- 'kanunlar/*/tarihce.json' tarihce-indeks.json
+          git commit -m "chore(data): TBMM/AYM tarihçe senkronizasyonu $DATE"
+          git pull --rebase origin main
+          git push origin main
