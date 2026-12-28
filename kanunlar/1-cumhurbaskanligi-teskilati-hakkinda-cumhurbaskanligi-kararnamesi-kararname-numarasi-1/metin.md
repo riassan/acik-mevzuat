@@ -608,43 +608,45 @@ Atama ve görevlendirmeler
 [12]
 
 MADDE 12 -
-(1) Genel Sekreter, Cumhurbaşkanlığı Özel Kalem Müdürü,
-Başdanışmanlar, Danışmanlar ve Genel Müdürler Cumhurbaşkanı tarafından; diğer
-personel ise Genel Sekreter tarafından atanır veya görevlendirilir.
-(Ek
-cümle:RG-10/1/2019-30651-CK-27/4 md.)
-Koruma Hizmetleri Genel Müdürlüğü
-personeli, Genel Sekreterliğin talebi üzerine Emniyet, Jandarma veya Sahil
-Güvenlik Hizmetleri sınıflarına mensup olanlar arasından İçişleri Bakanlığınca
+(1) Genel Sekreter, Cumhurbaşkanlığı Özel
+Kalem Müdürü, Başdanışmanlar, Danışmanlar ve Genel Müdürler Cumhurbaşkanı
+tarafından; diğer personel ise Genel Sekreter tarafından atanır veya
 görevlendirilir.
+(Ek cümle:RG-10/1/2019-30651-CK-27/4 md.)
+Koruma
+Hizmetleri Genel Müdürlüğü personeli, Genel Sekreterliğin talebi üzerine
+Emniyet, Jandarma veya Sahil Güvenlik Hizmetleri sınıflarına mensup olanlar
+arasından İçişleri Bakanlığınca görevlendirilir.
 [13]
 
-(2) Birinci fıkrada belirtilen
-personelden Cumhurbaşkanı tarafından atananlar, dış ülkelerde veya uluslararası
-kuruluşlar nezdinde, büyükelçi gibi akredite edilmeksizin, özel bir misyonla
-görevlendirilebilir. Bu şekilde görevlendirileceklere Cumhurbaşkanının onayı
-ile büyükelçi unvanı verilebilir.
-(Değişik cümle:RG-10/1/2019-30651-CK-27/4
-md.)
+(2) Birinci fıkrada
+belirtilen personelden Cumhurbaşkanı tarafından atananlar, dış ülkelerde veya
+uluslararası kuruluşlar nezdinde, büyükelçi gibi akredite edilmeksizin, özel
+bir misyonla görevlendirilebilir. Bu şekilde görevlendirileceklere
+Cumhurbaşkanının onayı ile büyükelçi unvanı verilebilir.
+(Değişik
+cümle:RG-10/1/2019-30651-CK-27/4 md.)
 [14]
 
 Büyükelçilik unvanı
 Cumhurbaşkanınca geri alınmadığı müddetçe devam eder.
 
-(3) Üniversite öğretim elemanları, 4/11/1981 tarihli ve 2547
-sayılı Yükseköğretim Kanununun 38 inci maddesine göre görevlendirilebilir.
+(3) Üniversite öğretim elemanları, 4/11/1981 tarihli
+ve 2547 sayılı Yükseköğretim Kanununun 38 inci maddesine göre
+görevlendirilebilir.
 
 (4)
-(İptal birinci cümle: Anayasa
-Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
+(İptal birinci
+cümle: Anayasa Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180
+sayılı Kararı ile.)
 
-(Mülga ikinci cümle:RG-21/4/2021-31461-CK-73/2 md.) (İptal üçüncü cümle:
-Anayasa Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı
-Kararı ile.)
+(Mülga ikinci cümle:RG-21/4/2021-31461-CK-73/2
+md.) (İptal üçüncü cümle: Anayasa Mahkemesinin 26/10/2023 tarihli ve
+E.:2018/118; K.:2023/180 sayılı Kararı ile.)
 
 (5)
-(İptal fıkra: Anayasa Mahkemesinin 26/10/2023 tarihli
-ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
+(İptal fıkra: Anayasa Mahkemesinin
+26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
 
 Personelin statüsü
 [15]
@@ -664,21 +666,22 @@ d) Sözleşmeli personel,
 
 görev yapar.
 
-(2) Kadrolu personel, istisnai memuriyet statüsünde 14/7/1965
-tarihli ve 657 sayılı Devlet Memurları Kanununa tâbi Genel Sekreterlik
+(2) Kadrolu personel, istisnai memuriyet
+statüsünde 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanununa tâbi Genel
+Sekreterlik
 
-kadrolarına
-naklen veya açıktan atanan personeldir. (…)
+kadrolarına naklen veya açıktan atanan personeldir. (…)
 [16]
-,
-herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı alanlar
-kadrolu olarak atanamazlar.
-(İptal cümle: Anayasa Mahkemesinin 26/10/2023
-tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
+, herhangi bir sosyal güvenlik
+kurumundan emeklilik veya yaşlılık aylığı alanlar kadrolu olarak atanamazlar.
+(İptal
+cümle: Anayasa Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180
+sayılı Kararı ile.)
 
-(3) Kamu kurum ve kuruluşlarında, mevzuatın verdiği yetkiye
-dayanılarak kurulan banka ve kuruluşlarda, bunların sermayelerinin yarısından
-fazlasına katılması suretiyle kurulan kuruluşlarda çalışanlar (…)
+(3) Kamu kurum ve kuruluşlarında, mevzuatın
+verdiği yetkiye dayanılarak kurulan banka ve kuruluşlarda, bunların
+sermayelerinin yarısından fazlasına katılması suretiyle kurulan kuruluşlarda çalışanlar
+(…)
 [17]
 
 hizmetlerine ihtiyaç duyulması sebebiyle ve üç yıl süreyle Genel Sekreterliğin
@@ -701,30 +704,29 @@ hakları ve yardımları kısıntıya uğratılamaz; bu Kararnamede yer verilen
 hükümler saklı kalmak şartıyla, kendi kurum ve kuruluş çalışanlarının bağlı
 olduğu mevzuata tâbidir.
 
-(4) Kadroya bağlı olmayan süreli personel, kadroları ve
-kadroya bağlı bütün özlük hak ve işlemleri kendi kurum veya kuruluşlarında
-olan, personel
+(4) Kadroya bağlı olmayan süreli personel,
+kadroları ve kadroya bağlı bütün özlük hak ve işlemleri kendi kurum veya
+kuruluşlarında olan, personel
 
-Genel Sekreterlikteki hizmetlerini bir kadroya bağlı
-olmaksızın yürüten personeldir.
+Genel Sekreterlikteki hizmetlerini bir
+kadroya bağlı olmaksızın yürüten personeldir.
 
-(5) Doktor, mühendis ve mimarlar ile diğer sağlık personeli
-ve teknik personel Genel Sekreterlikte
+(5) Doktor, mühendis ve mimarlar ile diğer sağlık
+personeli ve teknik personel Genel Sekreterlikte
+haftanın belirli günlerinde veya günün belirli saatlerinde kısmî
+zamanlı olarak çalıştırılabilir.
 
-haftanın belirli günlerinde veya günün belirli saatlerinde kısmî zamanlı olarak
-çalıştırılabilir.
-
-(6) Genel Sekreterlik birinci fıkrada belirtilen istihdam
-şekilleriyle bağlı olmaksızın, gerekli gördüğü konularda araştırma, inceleme ve
-çalışma yaptırmak amacıyla kamu kurum ve kuruluşlarında çalışan uzman
-personelden oluşan komisyonlar, danışma kurulları ve çalışma grupları kurmaya
-yetkilidir. Serbest veya özel sektörde çalışan uzman kişilere de bu
+(6) Genel Sekreterlik birinci fıkrada belirtilen
+istihdam şekilleriyle bağlı olmaksızın, gerekli gördüğü konularda araştırma,
+inceleme ve çalışma yaptırmak amacıyla kamu kurum ve kuruluşlarında çalışan
+uzman personelden oluşan komisyonlar, danışma kurulları ve çalışma grupları
+kurmaya yetkilidir. Serbest veya özel sektörde çalışan uzman kişilere de bu
 komisyonlarda görev verilebilir. Komisyonlarda görevlendirilenler çalışmaları
 ile ilgili gizli bilgileri açıklayamazlar.
 
 (7)
-(İptal fıkra: Anayasa Mahkemesinin 26/10/2023 tarihli
-ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
+(İptal fıkra: Anayasa Mahkemesinin
+26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
 
 Sözleşmeli personele ilişkin hükümler
 [19]
@@ -732,20 +734,21 @@ Sözleşmeli personele ilişkin hükümler
 MADDE 14 -
 (1) Genel Sekreterlikte, (…)
 [20]
-
-sözleşmeli personel çalıştırılabilir. Sözleşmeli personel hakkında, bu
-Kararnamede düzenlenmeyen ve sözleşmede yer almayan hususlarda sözleşmeli
-personel çalıştırılmasına ilişkin mevzuat hükümleri uygulanır.
+sözleşmeli personel
+çalıştırılabilir. Sözleşmeli personel hakkında, bu Kararnamede düzenlenmeyen ve
+sözleşmede yer almayan hususlarda sözleşmeli personel çalıştırılmasına ilişkin mevzuat
+hükümleri uygulanır.
 
 (2) Sözleşme yapmaya Genel Sekreter yetkilidir.
 
 (3)
-(İptal fıkra: Anayasa
-Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
+(İptal fıkra:
+Anayasa Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı
+Kararı ile.)
 
 (4)
-(İptal fıkra: Anayasa Mahkemesinin
-26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
+(İptal fıkra: Anayasa Mahkemesinin 26/10/2023 tarihli ve
+E.:2018/118; K.:2023/180 sayılı Kararı ile.)
 
 Hizmetine ihtiyaç kalmayan sözleşmeli personel
 
@@ -761,18 +764,18 @@ Personele ilişkin diğer işlemler
 MADDE 15 -
 (1) Genel
 Sekreterlikte görevli personelin mali ve sosyal hak ve yardımları
-, izinleri, bilgi sistemi ve özlük
-dosyası ile disiplin suç ve cezaları hakkında
+, izinleri, bilgi sistemi
+ve özlük dosyası ile disiplin suç ve cezaları hakkında
 
-657 sayılı Kanun ve ilgili
-diğer mevzuat uygulanır.
+657 sayılı Kanun
+ve ilgili diğer mevzuat uygulanır.
 [21]
 
 (2) Süreli personelden (…)
 [22]
-
-diğer kamu kurum ve kuruluşları personelinin terfileri de başkaca bir işleme
-gerek duyulmadan kendi kurumunca süresinde yapılır.
+diğer kamu kurum ve kuruluşları
+personelinin terfileri de başkaca bir işleme gerek duyulmadan kendi kurumunca
+süresinde yapılır.
 
 Yöneticilerin
 sorumlulukları ve yetki devri
@@ -841,7 +844,8 @@ hastalık ve yurtdışına çıkma gibi sebeplerle geçici olarak görevinden ay
 hallerinde, Cumhurbaşkanının görevlendirdiği yardımcısı Cumhurbaşkanına vekâlet
 eder ve Cumhurbaşkanına ait yetkileri kullanır.
 
-Cumhurbaşkanı Yardımcıları Özel Kalem Müdürlükleri
+Cumhurbaşkanı Yardımcıları Özel Kalem
+Müdürlükleri
 
 MADDE 19
 - (1) Cumhurbaşkanı Yardımcıları
@@ -1231,31 +1235,28 @@ Kurulu
 MADDE 29- (Başlığı ile
 Birlikte Değişik:RG-28/3/2025-32855-CK-183/4 md.)
 
-(1) Sağlık
-Politikaları Kurulunun görev ve yetkileri şunlardır:
+(1) Sağlık Politikaları
+Kurulunun görev ve yetkileri şunlardır:
 
-a) Sağlık
-sisteminin geliştirilmesi amacıyla politika önerileri geliştirmek,
+a) Sağlık sisteminin
+geliştirilmesi amacıyla politika önerileri geliştirmek,
 
-b) Önleyici
-sağlık hizmetlerinin artırılarak sağlık hizmeti veren kuruluşların yüklerinin
+b) Önleyici sağlık
+hizmetlerinin artırılarak sağlık hizmeti veren kuruluşların yüklerinin
 azaltılması ve etkinliklerinin artırılmasına yönelik araştırmalar yapmak ve
 önerilerde bulunmak,
 
-c) Tıbbi
-teknolojiler ve ilaç sanayinin yerlileştirilmesi için politika önerileri
-oluşturmak,
+c) Tıbbi teknolojiler ve
+ilaç sanayinin yerlileştirilmesi için politika önerileri oluşturmak,
 
-ç) Sağlık
-hizmetleri ve teknolojilerinde uluslararası gelişmeleri takip ederek sonuçları
-raporlamak,
+ç) Sağlık hizmetleri ve
+teknolojilerinde uluslararası gelişmeleri takip ederek sonuçları raporlamak,
 
-d) Toplumda
-artan hastalıkların önlenmesi ve azaltılmasına yönelik politika önerileri
-oluşturmak,
+d) Toplumda artan
+hastalıkların önlenmesi ve azaltılmasına yönelik politika önerileri oluşturmak,
 
-e)
-Bağımlılıkla mücadele konusunda politika önerileri ve stratejiler geliştirmek.
+e) Bağımlılıkla mücadele
+konusunda politika önerileri ve stratejiler geliştirmek.
 
 Sosyal ve Gençlik Politikaları
 Kurulu
@@ -1315,9 +1316,9 @@ MADDE 30/A- (Ek:RG-28/3/2025-32855-CK-183/6 md.)
 (1) Tarım ve Gıda Politikaları Kurulunun görev ve yetkileri
 şunlardır:
 
-a) Gıda sağlığı ve güvenliği konusunda araştırmalar yapmak,
-risk analizi yaparak gıda sağlığının korunması için politika önerileri
-geliştirmek,
+a)
+Gıda sağlığı ve güvenliği konusunda araştırmalar yapmak, risk analizi yaparak
+gıda sağlığının korunması için politika önerileri geliştirmek,
 
 b) Bitkisel ve hayvansal ürün arzının, ürün
 kalitesinin artırılmasına yönelik politika önerileri geliştirmek,
@@ -1422,10 +1423,9 @@ MADDE 33-
 (1) Kurullar, alanlarında doğrudan
 Cumhurbaşkanı ile çalışır ve Cumhurbaşkanının talimatlarını yerine getirir.
 
-(2)
-Kurullar, görev alanına giren konularda bakanlıklar, kamu kurum ve kuruluşları,
-kamu iktisadi teşebbüsleri ve kamu kurumu niteliğindeki kuruluşlar ile yakın
-işbirliği içinde bulunur.
+(2) Kurullar, görev alanına giren konularda bakanlıklar, kamu
+kurum ve kuruluşları, kamu iktisadi teşebbüsleri ve kamu kurumu niteliğindeki
+kuruluşlar ile yakın işbirliği içinde bulunur.
 
 (3)
 (İptal fıkra: Anayasa Mahkemesinin 26/10/2023 tarihli
@@ -1475,14 +1475,12 @@ giderleri için her yıl Cumhurbaşkanlığı bütçesine yeterli ödenek konulu
 (İptal fıkra: Anayasa
 Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile.)
 
-Bilgi
-toplama ve sır saklama yükümlülüğü
+Bilgi toplama ve sır saklama yükümlülüğü
 
-MADDE
-36
+MADDE 36
 –
-(İptal: Anayasa
-Mahkemesinin 26/10/2023 tarihli ve E.:2018/118; K.:2023/180 sayılı Kararı ile)
+(İptal: Anayasa Mahkemesinin 26/10/2023 tarihli ve E.:2018/118;
+K.:2023/180 sayılı Kararı ile)
 
 BEŞİNCİ KISIM
 
@@ -5248,7 +5246,8 @@ hizmetlerini yürütmek,
 j) Bakan tarafından
 verilen diğer görevleri yapmak.
 
-Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü
+Çölleşme
+ve Erozyonla Mücadele Genel Müdürlüğü
 
 MADDE
 108/A
@@ -5256,47 +5255,47 @@ MADDE
 (Ek:RG-29/10/2021-31643-C.K-85/6
 md.)
 
-(1) Çölleşme
-ve Erozyonla Mücadele Genel Müdürlüğünün görev ve yetkileri şunlardır:
+(1) Çölleşme ve Erozyonla
+Mücadele Genel Müdürlüğünün görev ve yetkileri şunlardır:
 
-a) Toprağın
-korunması, tabii kaynakların geliştirilmesi ve iklim değişikliği ile mücadele
-amacıyla; havza bütünlüğü esas alınarak çölleşme ve erozyonla mücadele, çığ,
-heyelan ve sel kontrolü ile entegre havza ıslahı plan ve projelerini yapmak,
-yaptırmak, bu plan ve projelerin gerektirdiği etüt ve proje işlerini yürütmek,
-projeleri uygulamak, uygulanmasını izlemek, kurumlara proje desteği sağlamak,
-bu iş ve işlemlerle ilgili politika ve stratejilerin belirlenmesi amacıyla
-ilgili kurum ve kuruluşlar arasında işbirliği ve koordinasyon sağlamak,
+a) Toprağın korunması,
+tabii kaynakların geliştirilmesi ve iklim değişikliği ile mücadele amacıyla;
+havza bütünlüğü esas alınarak çölleşme ve erozyonla mücadele, çığ, heyelan ve
+sel kontrolü ile entegre havza ıslahı plan ve projelerini yapmak, yaptırmak, bu
+plan ve projelerin gerektirdiği etüt ve proje işlerini yürütmek, projeleri
+uygulamak, uygulanmasını izlemek, kurumlara proje desteği sağlamak, bu iş ve
+işlemlerle ilgili politika ve stratejilerin belirlenmesi amacıyla ilgili kurum
+ve kuruluşlar arasında işbirliği ve koordinasyon sağlamak,
 
-b) Çölleşme
-ve erozyonla mücadele amacıyla su havzalarının geliştirilmesine yönelik ulusal
-ve bölgesel düzeyde planlama yapmak, politika ve stratejiler belirlemek,
+b) Çölleşme ve erozyonla
+mücadele amacıyla su havzalarının geliştirilmesine yönelik ulusal ve bölgesel
+düzeyde planlama yapmak, politika ve stratejiler belirlemek,
 
-c) Çölleşme,
-erozyon ve iklim değişikliği ile mücadele kapsamında; ağaçlandırma ve ormanla
-ilgili görevleri yürüten kurumlarla koordinasyon sağlanarak gerekli hallerde
-orman sınırları dışında özel ağaçlandırma dahil her tür çalışmayı
-yapmak/yaptırmak, bu maksatla dış mekânlarda kullanılan ağaç veya bitki
-türlerinin üretimine yönelik fidanlık kurmak/kurdurmak ve bu amaçlar
-doğrultusunda yatırım yapacak olan gerçek veya tüzel kişileri desteklemek,
+c) Çölleşme, erozyon ve
+iklim değişikliği ile mücadele kapsamında; ağaçlandırma ve ormanla ilgili
+görevleri yürüten kurumlarla koordinasyon sağlanarak gerekli hallerde orman
+sınırları dışında özel ağaçlandırma dahil her tür çalışmayı yapmak/yaptırmak,
+bu maksatla dış mekânlarda kullanılan ağaç veya bitki türlerinin üretimine
+yönelik fidanlık kurmak/kurdurmak ve bu amaçlar doğrultusunda yatırım yapacak
+olan gerçek veya tüzel kişileri desteklemek,
 
-ç)
-Üniversiteler ve Ar-Ge kuruluşlarıyla birlikte araştırma ve geliştirme
-faaliyetleri yürütmek, izleme ve değerlendirme sistemleri kurmak, eğitim, yayın
-ve tanıtım faaliyetlerinde bulunmak,
+ç) Üniversiteler ve Ar-Ge
+kuruluşlarıyla birlikte araştırma ve geliştirme faaliyetleri yürütmek, izleme
+ve değerlendirme sistemleri kurmak, eğitim, yayın ve tanıtım faaliyetlerinde
+bulunmak,
 
-d) Görev
-alanına giren konularda etüt, araştırma, iş tanımı, analiz ve birim fiyat
-tespiti yapmak, yaptırmak, onaylamak, uygulama esaslarını tespit etmek,
+d) Görev alanına giren
+konularda etüt, araştırma, iş tanımı, analiz ve birim fiyat tespiti yapmak,
+yaptırmak, onaylamak, uygulama esaslarını tespit etmek,
 
-e) Çölleşme
-ve erozyonla mücadele ile iklim ve çevre amaçlı kullanıma uygun uydu gönderimi
-veya uydu verilerinin teminine ilişkin iş ve işlemleri yürütmek,
+e) Çölleşme ve erozyonla
+mücadele ile iklim ve çevre amaçlı kullanıma uygun uydu gönderimi veya uydu
+verilerinin teminine ilişkin iş ve işlemleri yürütmek,
 
-f) Görev
-alanına giren konularda ülkemizin taraf olduğu uluslararası sözleşmeler ile
-kararların ulusal düzeyde uygulanmasını izlemek ve değerlendirmek, ilgili kurum
-ve kuruluşlar arasında koordinasyonu sağlamak,
+f) Görev alanına giren
+konularda ülkemizin taraf olduğu uluslararası sözleşmeler ile kararların ulusal
+düzeyde uygulanmasını izlemek ve değerlendirmek, ilgili kurum ve kuruluşlar
+arasında koordinasyonu sağlamak,
 
 g) Bakan tarafından
 verilen diğer görevleri yapmak.
@@ -8670,7 +8669,8 @@ Bakanlığı; merkez ve yurtdışı teşkilatından oluşur.
 
 Hizmet birimleri
 
-MADDE 168- (Değişik:RG-16/5/2019-30776-CK-37/1 md.)
+MADDE 168- (Değişik:RG-16/5/2019-30776-CK-37/1
+md.)
 
 (1) Bakanlığın hizmet birimleri şunlardır:
 [87]
@@ -8693,17 +8693,21 @@ e)
 
 Bilgi Teknolojileri Genel Müdürlüğü,
 
-f) Teftiş Kurulu Başkanlığı,
+f) Teftiş Kurulu
+Başkanlığı,
 
 g)
 Strateji Geliştirme Başkanlığı,
 
-ğ) Enerji Verimliliği ve Çevre Dairesi Başkanlığı,
+ğ) Enerji Verimliliği ve Çevre Dairesi
+Başkanlığı,
 
 h)
-(Ek:RG-17/1/2020-31011-CK-56/1 md.)
+(Ek:RG-17/1/2020-31011-CK-56/1
+md.)
 
-Tabii Kaynaklar Dairesi Başkanlığı,
+Tabii
+Kaynaklar Dairesi Başkanlığı,
 
 ı)
 (Mülga:RG-31/10/2026-33416-CK-201/3 md.)
@@ -10500,15 +10504,13 @@ Finansal piyasalara ilişkin yurtiçi ve yurtdışı gelişmeleri izlemek,
 değerlendirmek, finansal sektörü geliştirici ve finansal istikrarı güçlendirici
 çalışmalar yapmak,
 
-k)
-Bakanlıkların ve kamu kurum ve kuruluşlarının ekonomi
+k) Bakanlıkların ve kamu kurum ve kuruluşlarının ekonomi
 
 politikalarını
 ilgilendiren faaliyetlerine katılım sağlamak,
 
-l)
-Uluslararası kuruluşlarla iletişim içerisinde çalışarak ileriye dönük
-stratejiler geliştirme amacıyla çalışmalar yapmak ve topluma perspektif
+l) Uluslararası kuruluşlarla iletişim içerisinde çalışarak ileriye
+dönük stratejiler geliştirme amacıyla çalışmalar yapmak ve topluma perspektif
 sağlayan politika önerilerini katılımcı bir yaklaşımla belirleyerek özel kesim
 için orta ve uzun dönemde belirsizlikleri giderici genel bir yönlendirme
 görevini yerine getirmek,
@@ -12717,11 +12719,9 @@ ilişkin işlemleri yürütmek ve bunlara dair usul ve esasları belirlemek,
 f)
 Bakan tarafından verilen diğer görevleri yapmak.
 
-112
-Acil Çağrı ve Koordinasyon Genel Müdürlüğü
+112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü
 
-MADDE
-258/A
+MADDE 258/A
 -
 (Ek:RG-31/10/2026-33416-CK-201/7
 md.)
@@ -12729,58 +12729,59 @@ md.)
 (1)
 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğünün görev ve yetkileri şunlardır:
 
-a) Ülke
-genelinde kamu düzeni ve güvenliği, kişi ve toplum sağlığı ve güvenliği, afet
-ve olağanüstü haller, doğaya yönelik ani tehditler ve mala yönelik zararları
-içeren durumlara ilişkin acil çağrıların alınması, değerlendirilmesi, acil
-yardım hizmeti veren kamu kurum ve kuruluşlarının sahaya yönlendirilmesi ve bu
-kapsamda kurumlar arası koordinasyonun etkin, kesintisiz ve hızlı şekilde
+a)
+Ülke genelinde kamu düzeni ve güvenliği, kişi ve toplum sağlığı ve güvenliği,
+afet ve olağanüstü haller, doğaya yönelik ani tehditler ve mala yönelik
+zararları içeren durumlara ilişkin acil çağrıların alınması, değerlendirilmesi,
+acil yardım hizmeti veren kamu kurum ve kuruluşlarının sahaya yönlendirilmesi
+ve bu kapsamda kurumlar arası koordinasyonun etkin, kesintisiz ve hızlı şekilde
 yürütülmesini sağlamak,
 
-b) Acil
-çağrı ve koordinasyon hizmetine ilişkin standart, usul ve esasları belirlemek,
-belirlenen usul ve esasların uygulanmasını takip etmek, ilgili kurumlarla bilgi
-alışverişinde bulunmak,
+b)
+Acil çağrı ve koordinasyon hizmetine ilişkin standart, usul ve esasları
+belirlemek, belirlenen usul ve esasların uygulanmasını takip etmek, ilgili
+kurumlarla bilgi alışverişinde bulunmak,
 
-c) Ülke
-genelinde acil çağrı ve koordinasyon hizmetinin kalite standartlarını korumak
-için düzenli değerlendirmeler gerçekleştirmek, tespit edilen aksaklıklara
-ilişkin acil yardım hizmeti veren kamu kurum ve kuruluşlarını bilgilendirmek ve
-aksaklıkların giderilmesine yönelik işlemlerin takibini yapmak,
+c)
+Ülke genelinde acil çağrı ve koordinasyon hizmetinin kalite standartlarını
+korumak için düzenli değerlendirmeler gerçekleştirmek, tespit edilen
+aksaklıklara ilişkin acil yardım hizmeti veren kamu kurum ve kuruluşlarını
+bilgilendirmek ve aksaklıkların giderilmesine yönelik işlemlerin takibini
+yapmak,
 
-ç) 112
-Acil Çağrı ve Koordinasyon Genel Müdürlüğünde ve İl 112 Acil Çağrı ve
+ç)
+112 Acil Çağrı ve Koordinasyon Genel Müdürlüğünde ve İl 112 Acil Çağrı ve
 Koordinasyon Müdürlüklerinde görev yapan personele hazırlayıcı ve hizmet içi
 eğitim vermek,
 
-d) Acil
-çağrı ve koordinasyon hizmetinin verilmesinde yaşanacak olası aksaklıkları
+d)
+Acil çağrı ve koordinasyon hizmetinin verilmesinde yaşanacak olası aksaklıkları
 gidermek veya en aza indirmek için gerekli önleyici tedbirleri almak, acil
 çağrı ve koordinasyon hizmetine yönelik tatbikat organizasyonlarını düzenlemek
 ve düzenletmek; ulusal ve uluslararası tatbikatlara katılmak,
 
-e) Acil
-çağrı ve koordinasyon hizmetlerine ilişkin ulusal operasyon merkezlerini,
+e)
+Acil çağrı ve koordinasyon hizmetlerine ilişkin ulusal operasyon merkezlerini,
 santral ve iletişim sistemlerini, yapay zekâ destekli karar sistemlerini, büyük
 veri analizi altyapılarını, siber güvenlik ve iş sürekliliği veya felaket
 kurtarma merkezlerini kurmak ve tüm sistemlerin eşgüdüm halinde çalışmasını
 sağlamak,
 
-f) Acil
-çağrı ve koordinasyon hizmetlerine yönelik ulusal ve uluslararası projeleri
-hazırlamak, bu projelere katılımı sağlamak ve süreçlerin koordinasyonuna
-ilişkin iş ve işlemleri yürütmek,
+f)
+Acil çağrı ve koordinasyon hizmetlerine yönelik ulusal ve uluslararası
+projeleri hazırlamak, bu projelere katılımı sağlamak ve süreçlerin
+koordinasyonuna ilişkin iş ve işlemleri yürütmek,
 
-g) Acil
-çağrı ve koordinasyon hizmetlerine ilişkin istatistikleri toplamak, analiz
+g)
+Acil çağrı ve koordinasyon hizmetlerine ilişkin istatistikleri toplamak, analiz
 etmek, değerlendirmek ve görev alanına giren konularda raporlar hazırlamak ve
 yayınlamak,
 
-ğ) Bakan
-tarafından verilen diğer görevleri yapmak.
+ğ)
+Bakan tarafından verilen diğer görevleri yapmak.
 
-(2) İl
-112 Acil Çağrı ve Koordinasyon Müdürlükleri ile acil yardım hizmeti sunan
+(2)
+İl 112 Acil Çağrı ve Koordinasyon Müdürlükleri ile acil yardım hizmeti sunan
 ilgili kamu kurum ve kuruluşları, koordinasyon gerektiren faaliyetlerini 112
 Acil Çağrı ve Koordinasyon Genel Müdürlüğü ile eşgüdüm ve işbirliği içerisinde
 yürütür. İlgili kamu kurum ve kuruluşları; acil çağrı ve koordinasyon
@@ -14699,14 +14700,13 @@ md.)
 Cemevi Başkanlığının görev ve yetkileri şunlardır:
 
 a)
-Cemevlerinin ve ihtiyaçlarının belirlenmesine yönelik çalışmalar
-yapmak, cemevlerindeki hizmetlerin etkin ve verimli yürütülmesini koordine
-etmek,
+Cemevlerinin ve ihtiyaçlarının
+belirlenmesine yönelik çalışmalar yapmak, cemevlerindeki hizmetlerin etkin ve
+verimli yürütülmesini koordine etmek,
 
-b)
-Cemevlerinin Başkanlıkça belirlenen hizmetlerinin gördürülmesi için yerel
-yönetimlere veya yatırım izleme ve koordinasyon başkanlıklarına ödenek aktarımına
-ilişkin iş ve işlemleri yürütmek,
+b) Cemevlerinin Başkanlıkça belirlenen hizmetlerinin gördürülmesi için
+yerel yönetimlere veya yatırım izleme ve koordinasyon başkanlıklarına ödenek
+aktarımına ilişkin iş ve işlemleri yürütmek,
 
 c) Alevi-Bektaşilik
 hakkında tüm yönleriyle, sosyal ve beşerî bilimler bütünlüğü içinde bilimsel
@@ -14719,9 +14719,8 @@ desteklemek,
 faaliyetleri desteklemek amacıyla üniversiteler ve ilgili kurum ve kuruluşlarla
 işbirliği yapmak,
 
-d)
-Alevi-Bektaşiliği yurtiçinde ve yurtdışında bilimsel yönüyle araştırmak,
-derlemek ve bu amaçla yapılan çalışmaları desteklemek,
+d) Alevi-Bektaşiliği yurtiçinde ve yurtdışında bilimsel yönüyle
+araştırmak, derlemek ve bu amaçla yapılan çalışmaları desteklemek,
 
 e) Görev alanı kapsamında
 ulusal ve uluslararası kurum ve kuruluşların bilimsel çalışmalarını ve bu
@@ -19217,82 +19216,69 @@ bulunmak,
 ı) Bakan
 tarafından verilen diğer görevleri yapmak.
 
-Kalkınma
-Ajansları Genel Müdürlüğü
+Kalkınma Ajansları Genel Müdürlüğü
 
-MADDE
-394 – (Değişik:RG-14/4/2020-31099-CK-59/15 md.)
+MADDE 394 – (Değişik:RG-14/4/2020-31099-CK-59/15 md.)
 
-(1)
-Kalkınma Ajansları Genel
+(1) Kalkınma Ajansları Genel
 
-Müdürlüğünün görev ve yetkileri şunlardır:
+Müdürlüğünün görev ve
+yetkileri şunlardır:
 
-a)
-Kalkınma planı, orta vadeli program ve yıllık programlar ile diğer ulusal ve
-sektörel politika belgelerine bölgesel gelişme bakımından katkı sağlamak,
+a) Kalkınma planı, orta vadeli program ve yıllık programlar ile
+diğer ulusal ve sektörel politika belgelerine bölgesel gelişme bakımından katkı
+sağlamak,
 
-b)
-Bölgesel gelişme ulusal stratejisi, bölge planları ve stratejilerinin hazırlık
-çalışmalarını yapmak veya yaptırmak, bu belgelerin sektörel ve tematik
-politikalarla uyum ve tamamlayıcılığını sağlayacak tedbirler geliştirmek,
+b) Bölgesel gelişme ulusal stratejisi, bölge planları ve
+stratejilerinin hazırlık çalışmalarını yapmak veya yaptırmak, bu belgelerin
+sektörel ve tematik politikalarla uyum ve tamamlayıcılığını sağlayacak
+tedbirler geliştirmek,
 
-c)
-Kalkınma ajanslarının genel koordinasyonunu sağlamak ve bunlarla ilgili iş ve
-işlemleri yürütmek, çalışmalarını izlemek ve denetlemek,
+c) Kalkınma ajanslarının genel koordinasyonunu sağlamak ve
+bunlarla ilgili iş ve işlemleri yürütmek, çalışmalarını izlemek ve denetlemek,
 
-ç) Bölge
-kalkınma idaresi başkanlıklarının genel koordinasyonunu sağlamak, çalışmalarını
-izlemek ve değerlendirmek; yıllık çalışma programlarını onaylamak, bölge
-kalkınma idaresi başkanlıklarınca kamu yatırım programına teklif edilecek
-projelere uygun görüş vermek; bölge kalkınma idaresi başkanlıklarının eylem
-planları ile diğer plan ve programlarına, cari ve sermaye transferi
-ödeneklerinin kullandırılması, izlenmesi ve denetimi ile bu bendin
+ç) Bölge kalkınma idaresi başkanlıklarının genel koordinasyonunu
+sağlamak, çalışmalarını izlemek ve değerlendirmek; yıllık çalışma programlarını
+onaylamak, bölge kalkınma idaresi başkanlıklarınca kamu yatırım programına
+teklif edilecek projelere uygun görüş vermek; bölge kalkınma idaresi
+başkanlıklarının eylem planları ile diğer plan ve programlarına, cari ve
+sermaye transferi ödeneklerinin kullandırılması, izlenmesi ve denetimi ile bu bendin
 uygulanmasına dair usul ve esasları belirlemek.
 
-d)
-Ulusal ve bölgesel düzeyde, mekânsal gelişme stratejileriyle kalkınma
-politikaları arasında bütünlük sağlamaya yönelik çalışmaları yönlendirmek,
+d) Ulusal ve bölgesel düzeyde, mekânsal gelişme stratejileriyle
+kalkınma politikaları arasında bütünlük sağlamaya yönelik çalışmaları
+yönlendirmek,
 
-e)
-Bölgesel gelişme amaçlı entegre veya tematik destek programları ve projeler
-geliştirmek, uygulamak ve bunların uygulanmasına ilişkin usul ve esasları
-belirlemek,
+e) Bölgesel gelişme amaçlı entegre veya tematik destek programları
+ve projeler geliştirmek, uygulamak ve bunların uygulanmasına ilişkin usul ve
+esasları belirlemek,
 
-f)
-Bölgesel gelişmeye yönelik uygulamalar ile ulusal politikaların bölgesel
-gelişmeye etkilerini izlemek ve değerlendirmek,
+f) Bölgesel gelişmeye yönelik uygulamalar ile ulusal politikaların
+bölgesel gelişmeye etkilerini izlemek ve değerlendirmek,
 
-g)
-Bölgelerin kalkınmasının hızlandırılması amacıyla ilgili kurum ve kuruluşların
-proje ve faaliyetlerinin uyum ve bütünlük içinde yürütülmesini sağlamak,
-çalışmaları izlemek ve denetlemek,
+g) Bölgelerin kalkınmasının hızlandırılması amacıyla ilgili kurum
+ve kuruluşların proje ve faaliyetlerinin uyum ve bütünlük içinde yürütülmesini
+sağlamak, çalışmaları izlemek ve denetlemek,
 
-ğ)
-Bölge, il ve ilçe bazında araştırma ve planlama çalışmaları yapmak veya
-yaptırmak,
+ğ) Bölge, il ve ilçe bazında araştırma ve planlama çalışmaları
+yapmak veya yaptırmak,
 
-h)
-Bölgesel gelişmede kurumsal yapılara ve yönetişim mekanizmalarının
-geliştirilmesine dair çalışmalar yapmak,
+h) Bölgesel gelişmede kurumsal yapılara ve yönetişim
+mekanizmalarının geliştirilmesine dair çalışmalar yapmak,
 
-ı)
-Bölgesel gelişme politikaları kapsamında kentleşme, kırsal kalkınma, yatırım
-ortamının iyileştirilmesi ve bölgesel nitelikli işletme politikaları
-konularında çalışmalar yapmak,
+ı) Bölgesel gelişme politikaları kapsamında kentleşme, kırsal
+kalkınma, yatırım ortamının iyileştirilmesi ve bölgesel nitelikli işletme
+politikaları konularında çalışmalar yapmak,
 
-i)
-Kalkınmada öncelikli yöreleri ve ihtiyaçlarını tespit etmeye, bu yörelerin
-özellikleri dikkate alınarak daha hızlı bir gelişme sağlanmasına yönelik
-çalışmalar yapmak,
+i) Kalkınmada öncelikli yöreleri ve ihtiyaçlarını tespit etmeye,
+bu yörelerin özellikleri dikkate alınarak daha hızlı bir gelişme sağlanmasına
+yönelik çalışmalar yapmak,
 
-j)
-Bölgesel gelişme alanında uluslararası kuruluşlar ve diğer ülkeler nezdinde
-komisyon, komite ve çalışma gruplarına katılmak, uluslararası kuruluşlarla
-temas ve müzakerelere iştirak etmek,
+j) Bölgesel gelişme alanında uluslararası kuruluşlar ve diğer
+ülkeler nezdinde komisyon, komite ve çalışma gruplarına katılmak, uluslararası
+kuruluşlarla temas ve müzakerelere iştirak etmek,
 
-k) Bakan
-tarafından verilen diğer görevleri yapmak.
+k) Bakan tarafından verilen diğer görevleri yapmak.
 
 Avrupa Birliği ve Dış
 İlişkiler Genel Müdürlüğü
@@ -19730,21 +19716,20 @@ MADDE
 Anayasa Mahkemesinin 27/12/2023 tarihli ve E.: 2020/52; K.:
 2023/223 sayılı Kararı ile)
 
-GEÇİCİ
-MADDE 1
+GEÇİCİ MADDE 1
 -
 (Ek:RG-25/12/2025-33118-CK-191/9
 md.)
 
-(1) Mevzuatta
-Milli Teknoloji Genel Müdürlüğüne yapılan atıflar Millî Teknoloji ve Yapay Zekâ
-Genel Müdürlüğüne yapılmış sayılır.
+(1) Mevzuatta Milli
+Teknoloji Genel Müdürlüğüne yapılan atıflar Millî Teknoloji ve Yapay Zekâ Genel
+Müdürlüğüne yapılmış sayılır.
 
-(2) Milli
-Teknoloji Genel Müdürü kadrosunda ve mülga Milli Teknoloji Genel Müdürlüğünde
-Genel Müdür Yardımcısı kadrolarında bulunanlar sırasıyla Millî Teknoloji ve
-Yapay Zekâ Genel Müdürü kadrosuna ve Millî Teknoloji ve Yapay Zekâ Genel
-Müdürlüğünde Genel Müdür Yardımcısı kadrolarına atanmış sayılır.
+(2) Milli Teknoloji Genel
+Müdürü kadrosunda ve mülga Milli Teknoloji Genel Müdürlüğünde Genel Müdür
+Yardımcısı kadrolarında bulunanlar sırasıyla Millî Teknoloji ve Yapay Zekâ
+Genel Müdürü kadrosuna ve Millî Teknoloji ve Yapay Zekâ Genel Müdürlüğünde
+Genel Müdür Yardımcısı kadrolarına atanmış sayılır.
 
 ONBEŞİNCİ BÖLÜM
 
@@ -19752,30 +19737,25 @@ Tarım ve Orman Bakanlığı
 
 Görev
 
-MADDE
-410 -
-(1) Tarım ve
-Orman Bakanlığının görev ve yetkileri şunlardır:
+MADDE 410 -
+(1) Tarım ve Orman Bakanlığının görev ve yetkileri şunlardır:
 
-a)
-Bitkisel ve hayvansal üretim ile su ürünleri üretiminin geliştirilmesi, tarım
-sektörünün geliştirilmesi ve tarım politikalarının oluşturulmasına yönelik
-araştırmalar yapmak,
+a) Bitkisel ve hayvansal üretim ile su ürünleri üretiminin
+geliştirilmesi, tarım sektörünün geliştirilmesi ve tarım politikalarının
+oluşturulmasına yönelik araştırmalar yapmak,
 
-b) Gıda
-üretimi, güvenliği ve güvenirliği, kırsal kalkınma, toprak, su kaynakları ve
-biyoçeşitliliğin korunması ile verimli kullanılmasını sağlamak,
+b) Gıda üretimi, güvenliği ve güvenirliği, kırsal kalkınma,
+toprak, su kaynakları ve biyoçeşitliliğin korunması ile verimli kullanılmasını
+sağlamak,
 
-c)
-Çiftçinin örgütlenmesi ve bilinçlendirilmesi, tarımsal desteklemelerin etkin
-bir şekilde yönetilmesi, tarımsal piyasaların düzenlenmesi gibi ana faaliyet
-konularının gerçekleştirilmesine yönelik çalışmalar yapmak; tarım ve
-hayvancılığa yönelik genel politikaların belirlenmesi amacıyla çalışmalar
-yapmak, uygulanmasını izlemek ve denetlemek,
+c) Çiftçinin örgütlenmesi ve bilinçlendirilmesi, tarımsal
+desteklemelerin etkin bir şekilde yönetilmesi, tarımsal piyasaların
+düzenlenmesi gibi ana faaliyet konularının gerçekleştirilmesine yönelik
+çalışmalar yapmak; tarım ve hayvancılığa yönelik genel politikaların
+belirlenmesi amacıyla çalışmalar yapmak, uygulanmasını izlemek ve denetlemek,
 
-ç)
-Ormanların korunması, geliştirilmesi, işletilmesi, ıslahı ve bakımı, (…)
-ağaçlandırma ve ormanla ilgili mera ıslahı konularında politikalar
+ç) Ormanların korunması, geliştirilmesi, işletilmesi, ıslahı ve
+bakımı, (…) ağaçlandırma ve ormanla ilgili mera ıslahı konularında politikalar
 oluşturulması amacıyla çalışmalar yapmak,
 [192]
 
@@ -19802,40 +19782,30 @@ verilen diğer görevleri yapmak.
 
 Teşkilat
 
-MADDE
-411-
-(1) Tarım ve
-Orman Bakanlığı; merkez, taşra ve yurtdışı teşkilatından oluşur.
+MADDE 411-
+(1) Tarım ve Orman Bakanlığı; merkez, taşra ve yurtdışı
+teşkilatından oluşur.
 
-Hizmet
-birimleri
+Hizmet birimleri
 
-MADDE
-412 -
-(1) Bakanlığın
-hizmet birimleri şunlardır:
+MADDE 412 -
+(1) Bakanlığın hizmet birimleri şunlardır:
 
 [193]
 
 [194]
 
-a) Gıda
-ve Kontrol Genel Müdürlüğü,
+a) Gıda ve Kontrol Genel Müdürlüğü,
 
-b)
-Bitkisel Üretim Genel Müdürlüğü,
+b) Bitkisel Üretim Genel Müdürlüğü,
 
-c)
-Hayvancılık Genel Müdürlüğü,
+c) Hayvancılık Genel Müdürlüğü,
 
-ç)
-Balıkçılık ve Su Ürünleri Genel Müdürlüğü,
+ç) Balıkçılık ve Su Ürünleri Genel Müdürlüğü,
 
-d) Tarım
-Reformu Genel Müdürlüğü,
+d) Tarım Reformu Genel Müdürlüğü,
 
-e)
-Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü,
+e) Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü,
 
 f)
 (Mülga:RG-29/10/2021-31643-C.K-85/10
@@ -19845,8 +19815,7 @@ g)
 (Mülga:RG-28/12/2024-32766-CK-175/2
 md.)
 
-ğ) Su
-Yönetimi Genel Müdürlüğü,
+ğ) Su Yönetimi Genel Müdürlüğü,
 
 h) Avrupa Birliği ve Dış
 İlişkiler Genel Müdürlüğü,
@@ -19864,11 +19833,9 @@ j)
 md.)
 Bilgi Teknolojileri Genel Müdürlüğü,
 
-k)
-Rehberlik ve Teftiş Başkanlığı,
+k) Rehberlik ve Teftiş Başkanlığı,
 
-l)
-Strateji Geliştirme Başkanlığı,
+l) Strateji Geliştirme Başkanlığı,
 
 m) Tütün ve Alkol Dairesi
 Başkanlığı,
@@ -19876,8 +19843,7 @@ Başkanlığı,
 n) Şeker Dairesi
 Başkanlığı,
 
-o)
-Destek Hizmetleri Dairesi Başkanlığı,
+o) Destek Hizmetleri Dairesi Başkanlığı,
 
 ö) Eğitim ve Yayın
 Dairesi Başkanlığı,
@@ -19887,111 +19853,92 @@ p)
 (Mülga:RG-29/10/2021-31643-C.K-85/10 md.)
 
 r)
-(Mülga
-:RG-10/1/2019-30651-CK-27/67 md.) (Yeniden
+(Mülga :RG-10/1/2019-30651-CK-27/67 md.) (Yeniden
 düzenleme:RG-16/10/2025-33049-CK-189/30 md.)
 Acil Durumlar ve Savunma
 Planlaması Dairesi Başkanlığı,
 
-s) Basın
-ve Halkla İlişkiler Müşavirliği,
+s) Basın ve Halkla İlişkiler Müşavirliği,
 
-ş) Özel
-Kalem Müdürlüğü.
+ş) Özel Kalem Müdürlüğü.
 
-Gıda
-ve Kontrol Genel Müdürlüğü
+Gıda ve Kontrol Genel Müdürlüğü
 
-MADDE
-413
-- (1) Gıda ve
-Kontrol Genel Müdürlüğünün
+MADDE 413
+- (1) Gıda ve Kontrol Genel Müdürlüğünün
 
-görev ve yetkileri şunlardır:
+görev ve
+yetkileri şunlardır:
 
-a)
-Güvenilir gıda ve yem arzını sağlamak, bu amaçla politikaların oluşturulması
-amacıyla çalışmalar yapmak ve uygulamayı denetlemek,
+a) Güvenilir gıda ve yem arzını sağlamak, bu amaçla politikaların
+oluşturulması amacıyla çalışmalar yapmak ve uygulamayı denetlemek,
 
-b) Gıda,
-gıda katkı maddeleri ve gıda ile temasta bulunan madde ve malzemelerin üretim,
-işleme ve pazarlama ile ilgili süreçlerin her aşamasındaki izlenebilirliğine
-yönelik esasları belirlemek,
+b) Gıda, gıda katkı maddeleri ve gıda ile temasta bulunan madde ve
+malzemelerin üretim, işleme ve pazarlama ile ilgili süreçlerin her aşamasındaki
+izlenebilirliğine yönelik esasları belirlemek,
 
-c) Gıda,
-gıda katkı maddeleri ve gıda ile temasta bulunan madde ve malzemeleri üreten
-işyerlerinin niteliklerini ve bunlara ilişkin izin ve kayıt esaslarını
-belirlemek, bunların izin ve kayıt işlemlerini yapmak, bu işyerlerini gıda
-siciline kaydetmek, üretim ve satış yerlerinin kontrol ve denetimlerini yapmak
-veya yaptırmak,
+c) Gıda, gıda katkı maddeleri ve gıda ile temasta bulunan madde ve
+malzemeleri üreten işyerlerinin niteliklerini ve bunlara ilişkin izin ve kayıt
+esaslarını belirlemek, bunların izin ve kayıt işlemlerini yapmak, bu
+işyerlerini gıda siciline kaydetmek, üretim ve satış yerlerinin kontrol ve
+denetimlerini yapmak veya yaptırmak,
 
-ç) Gıda,
-gıda katkı maddeleri ve yemler ile gıdayla temasta bulunan madde ve
-malzemelerin giriş ve çıkış gümrük kapılarını, ilgili kurumların görüşlerini
-alarak tespit ve ilan etmek (…),
+ç) Gıda, gıda katkı maddeleri ve yemler ile gıdayla temasta
+bulunan madde ve malzemelerin giriş ve çıkış gümrük kapılarını, ilgili
+kurumların görüşlerini alarak tespit ve ilan etmek (…),
 [195]
 
-d) Yem
-ve yem katkı maddelerinin tescili, satışı ve denetimi ile ilgili esasları
-belirlemek ve denetlemek,
+d) Yem ve yem katkı maddelerinin tescili, satışı ve denetimi ile
+ilgili esasları belirlemek ve denetlemek,
 
-e) Yem
-ve yem katkı maddelerinin üretimini ve satışını yapan işletmelerin onay verme
-esaslarını belirlemek ve onay verme işlemlerini yapmak,
+e) Yem ve yem katkı maddelerinin üretimini ve satışını yapan
+işletmelerin onay verme esaslarını belirlemek ve onay verme işlemlerini yapmak,
 
 f)
 (Mülga:RG-18/7/2025-32959-CK-187/2 md.)
 
-g) Bitki, hayvansal ve bitkisel ürünler ile gıda ve yemin
-dış ticareti ile ilgili sağlık şartlarını belirlemek, sınır kontrol noktalarını
-ve bunların çalışma esaslarını belirlemek ve yürütmek,
+g) Bitki, hayvansal ve bitkisel ürünler ile
+gıda ve yemin dış ticareti ile ilgili sağlık şartlarını belirlemek, sınır
+kontrol noktalarını ve bunların çalışma esaslarını belirlemek ve yürütmek,
 
 [196]
 
-ğ)
-Bitki, (…)
+ğ) Bitki, (…)
 [197]
 
 gıda ve yem güvenirliğini gözeterek tüketiciyi ve halk sağlığını korumak
 amacıyla tedbirler almak,
 
 h)
-(Mülga:RG-18/7/2025-32959-CK-187/2
-md.)
+(Mülga:RG-18/7/2025-32959-CK-187/2 md.)
 
-ı) Bitki
-sağlığı ile gıda ve yem konusunda faaliyet gösteren laboratuvarların
-belgelendirilmesine yönelik esasları belirlemek ve bunları denetlemek,
+ı) Bitki sağlığı ile gıda ve yem konusunda faaliyet gösteren
+laboratuvarların belgelendirilmesine yönelik esasları belirlemek ve bunları
+denetlemek,
 
 [198]
 
-i)
-Hayvansal ürünlerin işlenmesi ve pazarlanmasına ilişkin kontrol ve takip
-işlemlerini yapmak ve buna ilişkin esasları belirlemek,
+i) Hayvansal ürünlerin işlenmesi ve pazarlanmasına ilişkin kontrol
+ve takip işlemlerini yapmak ve buna ilişkin esasları belirlemek,
 
 j)
-(Mülga:RG-18/7/2025-32959-CK-187/2
-md.)
+(Mülga:RG-18/7/2025-32959-CK-187/2 md.)
 
 k)
-(Mülga:RG-18/7/2025-32959-CK-187/2
-md.)
+(Mülga:RG-18/7/2025-32959-CK-187/2 md.)
 
 1)
-(Mülga:RG-18/7/2025-32959-CK-187/2
-md.)
+(Mülga:RG-18/7/2025-32959-CK-187/2 md.)
 
-m) Bitki
-sağlığını korumak, bitki hastalıkları ve zararlıları ile mücadele etmek ve buna
-ilişkin esasları belirlemek,
+m) Bitki sağlığını korumak, bitki hastalıkları ve zararlıları ile
+mücadele etmek ve buna ilişkin esasları belirlemek,
 
-n) Bitki
-pasaport sistemini kurmak, bitki ve bitkisel ürün hareketlerini kontrol etmek,
-bitkisel korumada kullanılan ürünlerin norm ve özellikleri ile onay verilmesine
-ilişkin esasları belirlemek, onay verme ve kontrol işlemlerini yapmak,
+n) Bitki pasaport sistemini kurmak, bitki ve bitkisel ürün
+hareketlerini kontrol etmek, bitkisel korumada kullanılan ürünlerin norm ve
+özellikleri ile onay verilmesine ilişkin esasları belirlemek, onay verme ve
+kontrol işlemlerini yapmak,
 
-o) Bitki
-(…)
+o) Bitki (…)
 [199]
 
 sağlığı ile gıda ve yem güvenirliğini sağlamak amacıyla risk yönetimi
@@ -19999,369 +19946,310 @@ esaslarını belirlemek, risk değerlendirmesi yapmak ve risk iletişimini
 sağlamak,
 
 ö)
-(Mülga:RG-18/7/2025-32959-CK-187/2
-md.)
+(Mülga:RG-18/7/2025-32959-CK-187/2 md.)
 
-p) Bakan
-tarafından verilen diğer görevleri yapmak.
+p) Bakan tarafından verilen diğer görevleri yapmak.
 
-Bitkisel
-Üretim Genel Müdürlüğü
+Bitkisel Üretim Genel Müdürlüğü
 
-MADDE
-414 -
-(1) Bitkisel
-Üretim Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 414 -
+(1) Bitkisel Üretim Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 
-a)
-Bitkisel ürünlerde üretimi, verimliliği ve çeşitliliği artırmak,
+a) Bitkisel ürünlerde üretimi, verimliliği ve çeşitliliği
+artırmak,
 
-b)
-Bitkisel üretimde kullanılan girdilerin ve üretim teknolojilerinin kullanımının
-uygunluğunu ve standartlarını belirlemek ve denetlemek,
+b) Bitkisel üretimde kullanılan girdilerin ve üretim
+teknolojilerinin kullanımının uygunluğunu ve standartlarını belirlemek ve
+denetlemek,
 
-c) Bitkisel üretimi, tarım ve sanayi sektörü ile
-entegrasyonunu sağlayacak şekilde yönlendirmek,
+c) Bitkisel üretimi, tarım ve sanayi sektörü
+ile entegrasyonunu sağlayacak şekilde yönlendirmek,
 
-ç) İnsan
-sağlığını ve ekolojik dengeyi gözeterek yeni üretim şekilleri belirlemek,
-bunları desteklemek, yaygınlaştırmak ve görev alanına giren faaliyetler sonucu
-ortaya çıkabilecek kirliliğin önlenmesine yönelik ilgili kurumlarla koordinasyonu
-sağlamak,
+ç) İnsan sağlığını ve ekolojik dengeyi gözeterek yeni üretim
+şekilleri belirlemek, bunları desteklemek, yaygınlaştırmak ve görev alanına
+giren faaliyetler sonucu ortaya çıkabilecek kirliliğin önlenmesine yönelik
+ilgili kurumlarla koordinasyonu sağlamak,
 
-d)
-Çayır, mera, yaylaklar ve kışlakların ıslah ve muhafazasını sağlamak, korumak
-ve gerekli tedbirleri almak,
+d) Çayır, mera, yaylaklar ve kışlakların ıslah ve muhafazasını
+sağlamak, korumak ve gerekli tedbirleri almak,
 
-e)
-Bitkisel üretim ile ilgili bilgi sistemlerini kurmak ve kullanılmasını
-sağlamak,
+e) Bitkisel üretim ile ilgili bilgi sistemlerini kurmak ve
+kullanılmasını sağlamak,
 
-f) Tarım
-havzalarının faaliyet ve işleyişi ile ilgili hizmetleri yürütmek,
+f) Tarım havzalarının faaliyet ve işleyişi ile ilgili hizmetleri
+yürütmek,
 
-g) Bakan
-tarafından verilen diğer görevleri yapmak.
+g) Bakan tarafından verilen diğer görevleri yapmak.
 
-Hayvancılık
-Genel Müdürlüğü
+Hayvancılık Genel Müdürlüğü
 
-MADDE
-415 -
-(1)
-Hayvancılık Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 415 -
+(1) Hayvancılık Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 
 [200]
 
-a)
-Hayvancılığı geliştirmek, teşvik etmek ve teşvik esaslarını belirlemek,
+a) Hayvancılığı geliştirmek, teşvik etmek ve teşvik esaslarını belirlemek,
 
-b)
-Hayvansal üretim girdileri ile hayvancılık işletmelerinin niteliklerini ve
-bunlara ilişkin izin ve onay esaslarını belirlemek, izin ve her türlü onay
-işlemlerini yürütmek,
+b) Hayvansal üretim girdileri ile hayvancılık işletmelerinin
+niteliklerini ve bunlara ilişkin izin ve onay esaslarını belirlemek, izin ve
+her türlü onay işlemlerini yürütmek,
 
-c)
-Yüksek vasıflı hayvan ırklarını yaygınlaştırmak,
+c) Yüksek vasıflı hayvan ırklarını yaygınlaştırmak,
 
-ç)
-Hayvansal üretimin insan sağlığı ve ekolojik dengeyi koruyucu yöntemlerle
-yapılmasına ilişkin çalışmalar yapmak ve bunları denetlemek,
+ç) Hayvansal üretimin insan sağlığı ve ekolojik dengeyi koruyucu
+yöntemlerle yapılmasına ilişkin çalışmalar yapmak ve bunları denetlemek,
 
-d)
-Hayvansal üretimin artırılmasına yönelik faaliyetlerde bulunmak,
+d) Hayvansal üretimin artırılmasına yönelik faaliyetlerde
+bulunmak,
 
-e)
-Hayvansal üretim ve geliştirme projeleri ile ilgili çalışmalar yapmak,
+e) Hayvansal üretim ve geliştirme projeleri ile ilgili çalışmalar
+yapmak,
 
-f)
-Hayvan ıslah programları hazırlamak, uygulamak ve uygulatmak,
+f) Hayvan ıslah programları hazırlamak, uygulamak ve uygulatmak,
 
 [201]
 
 g)
-(Değişik:RG-18/7/2025-32959-CK-187/3
-md.)
-İnsan gıdası ve yem olarak kullanılanlar dışında kalan hayvansal yan
-ürünler ile canlı hayvan ithalat ve ihracatında teknik kriterleri ve sağlık
-şartlarını belirlemek, veteriner sınır kontrol noktalarını ve bunların çalışma
-esaslarını belirlemek ve yürütmek,
+(Değişik:RG-18/7/2025-32959-CK-187/3 md.)
+İnsan gıdası
+ve yem olarak kullanılanlar dışında kalan hayvansal yan ürünler ile canlı
+hayvan ithalat ve ihracatında teknik kriterleri ve sağlık şartlarını
+belirlemek, veteriner sınır kontrol noktalarını ve bunların çalışma esaslarını
+belirlemek ve yürütmek,
 
-ğ)
-Hayvancılıkla ilgili bilgi sistemi oluşturmak,
+ğ) Hayvancılıkla ilgili bilgi sistemi oluşturmak,
 
-h)
-Hayvansal ürünlerin pazarlanması ile ilgili çalışmalar yapmak,
+h) Hayvansal ürünlerin pazarlanması ile ilgili çalışmalar yapmak,
 
 ı)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvancılığa yönelik politikaların belirlenmesi amacıyla çalışmalar
-yapmak, uygulanmasını izlemek ve denetlemek, hayvansal üretimi
-planlamak,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvancılığa
+yönelik politikaların belirlenmesi amacıyla çalışmalar yapmak, uygulanmasını
+izlemek ve denetlemek, hayvansal üretimi planlamak,
 
 i)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan sağlığı konusunda yapılacak faaliyetleri diğer birim ve
-kuruluşlar ile koordine etmek,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan sağlığı
+konusunda yapılacak faaliyetleri diğer birim ve kuruluşlar ile koordine etmek,
 
 j)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan kimlik sistemini kurmak ve hayvan hareketlerini kontrol etmek,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan kimlik
+sistemini kurmak ve hayvan hareketlerini kontrol etmek,
 
 k)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan sağlığını gözeterek tüketiciyi ve halk sağlığını korumak amacıyla
-tedbirler almak,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan sağlığını
+gözeterek tüketiciyi ve halk sağlığını korumak amacıyla tedbirler almak,
 
 l)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan refahını sağlamaya yönelik çalışmalar yapmak,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan refahını
+sağlamaya yönelik çalışmalar yapmak,
 
 m)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
 
-(İptal bent: Anayasa Mahkemesinin 15/1/2026
-tarihli ve E.: 2025/202; K.: 2026/10 sayılı Kararı ile)
+(İptal bent: Anayasa Mahkemesinin 15/1/2026 tarihli ve
+E.: 2025/202; K.: 2026/10 sayılı Kararı ile)
 
 n)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan hastalıkları ile mücadele ve hayvan sağlığı hizmetlerini
-yürütmek ve buna ilişkin esasları belirlemek,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan hastalıkları
+ile mücadele ve hayvan sağlığı hizmetlerini yürütmek ve buna ilişkin esasları
+belirlemek,
 
 o)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
 
-(İptal bent: Anayasa Mahkemesinin 15/1/2026 tarihli ve E.: 2025/202;
-K.: 2026/10 sayılı Kararı ile)
+(İptal bent:
+Anayasa Mahkemesinin 15/1/2026 tarihli ve E.: 2025/202; K.: 2026/10 sayılı
+Kararı ile)
 
 ö)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan sağlığı, teşhis ve tedavi hizmetleri ile ilgili faaliyet
-gösteren kurum ve kuruluşlar ile hayvan satış, kesim ve eğitim yerleri ve
-barınaklara ilişkin esasları belirlemek,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan sağlığı,
+teşhis ve tedavi hizmetleri ile ilgili faaliyet gösteren kurum ve kuruluşlar
+ile hayvan satış, kesim ve eğitim yerleri ve barınaklara ilişkin esasları
+belirlemek,
 
 p)
-(Ek:RG-18/7/2025-32959-CK-187/3
-md.)
-Hayvan sağlığını korumak amacıyla risk yönetimi esaslarını belirlemek,
-risk değerlendirmesi yapmak ve risk iletişimini sağlamak,
+(Ek:RG-18/7/2025-32959-CK-187/3 md.)
+Hayvan sağlığını
+korumak amacıyla risk yönetimi esaslarını belirlemek, risk değerlendirmesi
+yapmak ve risk iletişimini sağlamak,
 
-r) Bakan
-tarafından verilen diğer görevleri yapmak.
+r) Bakan tarafından verilen diğer görevleri yapmak.
 
-Balıkçılık
-ve Su Ürünleri Genel Müdürlüğü
+Balıkçılık ve Su Ürünleri Genel Müdürlüğü
 
-MADDE
-416-
-(1) Balıkçılık
-ve Su Ürünleri Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 416-
+(1) Balıkçılık ve Su Ürünleri Genel Müdürlüğünün görev ve
+yetkileri şunlardır:
 
-a)
-Denizlerde ve iç sularda sürdürülebilir balıkçılık ve su ürünleri
-yetiştiriciliği ile avcılığının esaslarını belirlemek ve bunları teşvik etmek,
+a) Denizlerde ve iç sularda sürdürülebilir balıkçılık ve su
+ürünleri yetiştiriciliği ile avcılığının esaslarını belirlemek ve bunları
+teşvik etmek,
 
-b)
-Balıkçı barınakları ve balıkçılık altyapı tesisleri kurulması, işletilmesi ve
-denetlenmesine ilişkin usûl ve esasları belirlemek ve denetimini yapmak,
+b) Balıkçı barınakları ve balıkçılık altyapı tesisleri kurulması,
+işletilmesi ve denetlenmesine ilişkin usûl ve esasları belirlemek ve denetimini
+yapmak,
 
-c)
-Balıkçılık ve su ürünleri kaynaklarını korumak, koruma, üretim ve
-yetiştiricilik alanlarını belirlemek ve bu alanları zararlardan koruyacak
+c) Balıkçılık ve su ürünleri kaynaklarını korumak, koruma, üretim
+ve yetiştiricilik alanlarını belirlemek ve bu alanları zararlardan koruyacak
 tedbirleri almak,
 
 ç) İthal ve ihraç
 edilecek balıkçılık ve su ürünleri ile girdilerine ilişkin esasları belirlemek
 ,
 
-d)
-Balıkçılık ve su ürünleri üretim kaynaklarının geliştirilmesi ve verimliliğin
-arttırılması ile ilgili faaliyetlerde bulunmak, kontrol ve denetimleri yapmak
-ve yaptırmak,
+d) Balıkçılık ve su ürünleri üretim kaynaklarının geliştirilmesi
+ve verimliliğin arttırılması ile ilgili faaliyetlerde bulunmak, kontrol ve
+denetimleri yapmak ve yaptırmak,
 
-e)
-Balıkçılık ve su ürünleri üretiminin ve verimliliğin arttırılması için gerekli
-girdilerin tedarikine ilişkin tedbirleri almak,
+e) Balıkçılık ve su ürünleri üretiminin ve verimliliğin
+arttırılması için gerekli girdilerin tedarikine ilişkin tedbirleri almak,
 
-f)
-Balıkçılık ve su ürünleri yetiştiriciliğine uygun istihsal sahalarına ilişkin
-esasları belirlemek, istihsal vasıtalarının asgari vasıf ve şartlarını,
-kiralanma ve kullanılma esaslarını belirlemek,
+f) Balıkçılık ve su ürünleri yetiştiriciliğine uygun istihsal
+sahalarına ilişkin esasları belirlemek, istihsal vasıtalarının asgari vasıf ve
+şartlarını, kiralanma ve kullanılma esaslarını belirlemek,
 
-g) Balıkçılık ve su ürünleri üretim, geliştirme ve
-araştırma projeleri ile ilgili çalışmalar yapmak,
+g) Balıkçılık ve su ürünleri üretim,
+geliştirme ve araştırma projeleri ile ilgili çalışmalar yapmak,
 
-ğ)
-Balıkçılık ve su ürünleri avcılığı ve yetiştiriciliği ile ilgili bilgi sistemi
-oluşturmak,
+ğ) Balıkçılık ve su ürünleri avcılığı ve yetiştiriciliği ile
+ilgili bilgi sistemi oluşturmak,
 
-h) Bakan
-tarafından verilen diğer görevleri yapmak.
+h) Bakan tarafından verilen diğer görevleri yapmak.
 
-Tarım
-Reformu Genel Müdürlüğü
+Tarım Reformu Genel Müdürlüğü
 
-MADDE
-417 -
-(1) Tarım
-Reformu Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 417 -
+(1) Tarım Reformu Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 
-a)
-Rekabetçi bir tarım sektörünün oluşturulması, fiziki potansiyelin, çevre ve
-arazinin geliştirilmesi, kırsal alanlardaki yaşam kalitesinin ve ekonomik
-çeşitliliğin iyileştirilmesi, yerel kırsal kalkınma kapasitesinin oluşturulması
-için programlar hazırlamak, uygulamak ve izlemek,
+a) Rekabetçi bir tarım sektörünün oluşturulması, fiziki
+potansiyelin, çevre ve arazinin geliştirilmesi, kırsal alanlardaki yaşam
+kalitesinin ve ekonomik çeşitliliğin iyileştirilmesi, yerel kırsal kalkınma
+kapasitesinin oluşturulması için programlar hazırlamak, uygulamak ve izlemek,
 
-b)
-Tarımsal ve kırsal kalkınma desteklerinin uygulanmasına ilişkin gerekli
-işlemleri yapmak, kontrol etmek ve ödemeler arasındaki uyumu sağlamak,
+b) Tarımsal ve kırsal kalkınma desteklerinin uygulanmasına ilişkin
+gerekli işlemleri yapmak, kontrol etmek ve ödemeler arasındaki uyumu sağlamak,
 
-c)
-Üreticilerin bilgi düzeyini yükseltmek; kooperatif, birlik ve diğer üretici
-örgütlerinin kurulmasına izin vermek; kooperatif, birlik, oda, üretici
-örgütleri ve bunların iştiraklerini denetlemek, des
-teklemek; bunların eylem ve işlemlerinin hukuka uygun olarak
-sonuçlandırılması için gerekli tedbirleri
+c) Üreticilerin bilgi düzeyini yükseltmek; kooperatif, birlik ve
+diğer üretici örgütlerinin kurulmasına izin vermek; kooperatif, birlik, oda,
+üretici örgütleri ve bunların iştiraklerini denetlemek, des
+teklemek; bunların eylem ve işlemlerinin hukuka
+uygun olarak sonuçlandırılması için gerekli tedbirleri
 almak,
 
-ç)
-Toprak ve sulama suyu analiz laboratuvarlarının kuruluş esaslarını belirlemek;
-arazi, toprak, su kaynakları ile ilgili analizleri ve toprak, arazi ve su
-sınıflandırması yapmak,
+ç) Toprak ve sulama suyu analiz laboratuvarlarının kuruluş
+esaslarını belirlemek; arazi, toprak, su kaynakları ile ilgili analizleri ve
+toprak, arazi ve su sınıflandırması yapmak,
 
-d) Arazi
-edindirme işlemlerini yapmak, tarımsal arazilerin parçalanmasını önlemek,
+d) Arazi edindirme işlemlerini yapmak, tarımsal arazilerin
+parçalanmasını önlemek,
 
-e)
-Tarımsal mekanizasyon konusunda politika ve stratejilerin belirlenmesi amacıyla
-çalışmalar yapmak, plan ve projeler hazırlamak ve uygulamaya aktarılmasını
-sağlamak, tarımsal mekanizasyon düzeyinin yükseltilmesi için gerekli
-çalışmaları yapmak,
+e) Tarımsal mekanizasyon konusunda politika ve stratejilerin
+belirlenmesi amacıyla çalışmalar yapmak, plan ve projeler hazırlamak ve
+uygulamaya aktarılmasını sağlamak, tarımsal mekanizasyon düzeyinin
+yükseltilmesi için gerekli çalışmaları yapmak,
 
-f)
-Çiftlik muhasebe veri ağını kurmak ve işletmek,
+f) Çiftlik muhasebe veri ağını kurmak ve işletmek,
 
-g)
-Tarımsal verileri toplamak ve istatistikleri oluşturmak,
+g) Tarımsal verileri toplamak ve istatistikleri oluşturmak,
 
 ğ)
-(Değişik:RG-6/2/2021-31387-CK-70/21
-md.)
-Entegre idare ve kontrol sistemini işletmek,
+(Değişik:RG-6/2/2021-31387-CK-70/21 md.)
+Entegre idare
+ve kontrol sistemini işletmek,
 
-h)
-Tarımsal sulamada verimliliği arttırmak, uygun sulama tekniklerinin
-kullanılmasını sağlamak, toprak kaynaklarını korumak,
+h) Tarımsal sulamada verimliliği arttırmak, uygun sulama
+tekniklerinin kullanılmasını sağlamak, toprak kaynaklarını korumak,
 
-ı)
-Küresel iklim değişiklikleri, tarımsal çevre kirliliği, kuraklık, çölleşme ve
-benzeri sebeplerden kaynaklanan tarımsal afetler ve tarım sigortası ile ilgili
-hizmetleri yürütmek, tabii afetlerden zarar gören çiftçilere özel mevzuatında
-yer alan esaslar çerçevesinde yardım yapmak,
+ı) Küresel iklim değişiklikleri, tarımsal çevre kirliliği,
+kuraklık, çölleşme ve benzeri sebeplerden kaynaklanan tarımsal afetler ve tarım
+sigortası ile ilgili hizmetleri yürütmek, tabii afetlerden zarar gören
+çiftçilere özel mevzuatında yer alan esaslar çerçevesinde yardım yapmak,
 [202]
 
-i) El
-sanatlarını geliştirmek,
+i) El sanatlarını geliştirmek,
 
-j)
-Tarımsal ürünlerin pazarlanması ile ilgili çalışmalar yapmak,
+j) Tarımsal ürünlerin pazarlanması ile ilgili çalışmalar yapmak,
 
-k)
-Avrupa Birliği kaynakları ve diğer uluslararası kaynaklarla yürütülen kırsal
-kalkınma programlarına ilişkin koordinasyonu sağlamak,
+k) Avrupa Birliği kaynakları ve diğer uluslararası kaynaklarla
+yürütülen kırsal kalkınma programlarına ilişkin koordinasyonu sağlamak,
 
-l)
-3/7/2005 tarihli ve 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu ile
-verilen görevleri yapmak,
+l) 3/7/2005 tarihli ve 5403 sayılı Toprak Koruma ve Arazi
+Kullanımı Kanunu ile verilen görevleri yapmak,
 
-m)
-4/5/2007 tarihli ve 5648 sayılı Tarım ve Kırsal Kalkınmayı Destekleme Kurumu
-Kuruluş ve Görevleri Hakkında Kanun uyarınca kurulan İzleme Komitesinin
-sekretarya işlemlerini yürütmek,
+m) 4/5/2007 tarihli ve 5648 sayılı Tarım ve Kırsal Kalkınmayı
+Destekleme Kurumu Kuruluş ve Görevleri Hakkında Kanun uyarınca kurulan İzleme
+Komitesinin sekretarya işlemlerini yürütmek,
 
-n) Tarım
-sektörüne ve kırsal kesimlere verilecek desteklere ilişkin çalışmalar yapmak,
-teklifte bulunmak,
+n) Tarım sektörüne ve kırsal kesimlere verilecek desteklere
+ilişkin çalışmalar yapmak, teklifte bulunmak,
 
 o)
-(Ek:RG-14/9/2024-32662-
-CK- 163/13 md.)
+(Ek:RG-14/9/2024-32662- CK- 163/13 md.)
 [203]
+Genel Müdürlüğün görev alanı ile
+ilgili bilgi sistemlerini kurmak ve işletmek,
 
-Genel Müdürlüğün görev alanı ile ilgili bilgi sistemlerini kurmak ve işletmek,
-
-ö) Bakan
-tarafından verilen diğer görevleri yapmak.
+ö) Bakan tarafından verilen diğer görevleri yapmak.
 
 (2)
-(Ek:RG-18/4/2019-30749-C.K.-32/15
-md.)
-Genel Müdürlükte, Genel Müdürlüğün iş ve işlemleri ile kooperatif,
-birlik, oda, üretici örgütleri ve bunların iştiraklerinin denetimiyle
-görevlendirilmek üzere 375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü
-maddesi uyarınca kontrolör ve kontrolör yardımcısı istihdam edilebilir.
+(Ek:RG-18/4/2019-30749-C.K.-32/15 md.)
+Genel
+Müdürlükte, Genel Müdürlüğün iş ve işlemleri ile kooperatif, birlik, oda,
+üretici örgütleri ve bunların iştiraklerinin denetimiyle görevlendirilmek üzere
+375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi uyarınca kontrolör ve
+kontrolör yardımcısı istihdam edilebilir.
 
-Tarımsal
-Araştırmalar ve Politikalar
+Tarımsal Araştırmalar ve Politikalar
 
 Genel Müdürlüğü
 
-MADDE
-418 -
-(1) Tarımsal
-Araştırmalar ve Politikalar Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 418 -
+(1) Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğünün
+görev ve yetkileri şunlardır:
 
-a)
-Ulusal kalkınma planları doğrultusunda tarımsal araştırma ve geliştirme
-stratejilerini ve önceliklerini belirlemek amacıyla çalışmalar yapmak, projeler
-hazırlamak, hazırlatmak, uygulamak ve uygulatmak,
+a) Ulusal kalkınma planları doğrultusunda tarımsal araştırma ve
+geliştirme stratejilerini ve önceliklerini belirlemek amacıyla çalışmalar
+yapmak, projeler hazırlamak, hazırlatmak, uygulamak ve uygulatmak,
 
-b) Çeşit
-ve ırk geliştirmek, tescil ettirmek ve bunların nüve materyallerini üretmek,
+b) Çeşit ve ırk geliştirmek, tescil ettirmek ve bunların nüve
+materyallerini üretmek,
 
-c) Yerli
-gen kaynaklarını korumak ve geliştirmek, gen kaynaklarına erişim ve bunların
-yararının paylaşımını sağlamak; yetkilendirme, izleme ve denetleme çalışmalarını
-yapmak,
+c) Yerli gen kaynaklarını korumak ve geliştirmek, gen kaynaklarına
+erişim ve bunların yararının paylaşımını sağlamak; yetkilendirme, izleme ve
+denetleme çalışmalarını yapmak,
 
-ç)
-Tarımsal ürün piyasalarındaki ulusal ve uluslararası gelişmeleri izlemek,
-Bakanlığın görev alanına giren konularda araştırmalar yapmak ve yaptırmak,
+ç) Tarımsal ürün piyasalarındaki ulusal ve uluslararası
+gelişmeleri izlemek, Bakanlığın görev alanına giren konularda araştırmalar
+yapmak ve yaptırmak,
 
-d) Toprak ve su kaynaklarının geliştirilmesi ve rasyonel
-kullanımı amacıyla araştırmalar yapmak,
+d) Toprak ve su kaynaklarının geliştirilmesi
+ve rasyonel kullanımı amacıyla araştırmalar yapmak,
 
-e)
-Bakanlığa bağlı araştırma kuruluşlarının araştırma hedeflerini belirlemek ve bu
-kuruluşları denetlemek,
+e) Bakanlığa bağlı araştırma kuruluşlarının araştırma hedeflerini
+belirlemek ve bu kuruluşları denetlemek,
 
-f)
-Hayvan ve bitki hastalıklarında kullanılan aşı, serum, biyolojik ve kimyasal
-maddeler ile koruma ilaçları hakkında ve bunların bileşimine giren etkili ve
-yardımcı maddeler konusunda araştırmalar yapmak,
+f) Hayvan ve bitki hastalıklarında kullanılan aşı, serum,
+biyolojik ve kimyasal maddeler ile koruma ilaçları hakkında ve bunların
+bileşimine giren etkili ve yardımcı maddeler konusunda araştırmalar yapmak,
 
-g)
-Denizlerde ve iç sularda su ürünlerine ilişkin bilimsel araştırmalar yapmak ve
-yapılmasını desteklemek,
+g) Denizlerde ve iç sularda su ürünlerine ilişkin bilimsel
+araştırmalar yapmak ve yapılmasını desteklemek,
 
-ğ) Gıda,
-yem ve mekanizasyon konusunda araştırmalar yapmak,
+ğ) Gıda, yem ve mekanizasyon konusunda araştırmalar yapmak,
 
-h)
-Ulusal ve uluslararası alanda Ar-Ge faaliyetleri yürütmek ve bu kapsamdaki
-projeleri desteklemek,
+h) Ulusal ve uluslararası alanda Ar-Ge faaliyetleri yürütmek ve bu
+kapsamdaki projeleri desteklemek,
 
-ı) Bakan
-tarafından verilen diğer görevleri yapmak.
+ı) Bakan tarafından verilen diğer görevleri yapmak.
 
 Çölleşme ve Erozyonla
 Mücadele Genel Müdürlüğü
@@ -20450,13 +20338,11 @@ kuruluşları sahip oldukları su ile ilgili bilgi ve verileri, talep edilmesi
 halinde, su veri tabanına işlenmek üzere Su Yönetimi Genel Müdürlüğüne vermekle
 mükelleftir.
 
-Avrupa
-Birliği ve Dış İlişkiler Genel Müdürlüğü
+Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü
 
-MADDE
-422 -
-(1) Avrupa
-Birliği ve Dış İlişkiler Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 422 -
+(1) Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün görev
+ve yetkileri şunlardır:
 
 a) Bakanlığın görev ve
 faaliyet alanına giren, Avrupa Birliği ile ilgili konularda; müzakerelere
@@ -20490,122 +20376,100 @@ verilen diğer görevleri yapmak.
 Personel Genel
 Müdürlüğü
 
-MADDE
-423-
+MADDE 423-
 (1)
 
-Personel
-Genel Müdürlüğünün görev ve yetkileri şunlardır:
+Personel Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 
-a)
-Bakanlığın personel politikası ve planlaması ile personel sisteminin
-geliştirilmesi ve performans ölçütlerinin oluşturulması konusunda çalışmalar
-yapmak ve tekliflerde bulunmak,
+a) Bakanlığın personel politikası ve planlaması ile personel
+sisteminin geliştirilmesi ve performans ölçütlerinin oluşturulması konusunda
+çalışmalar yapmak ve tekliflerde bulunmak,
 
 b)
-(Değişik:RG-18/9/2020-31248-C.K.-67/1
-md.)
-Bakanlık personelinin atama, nakil, terfi, emeklilik ve benzeri özlük
-işlemleri ile personel eğitim faaliyetlerini yürütmek,
+(Değişik:RG-18/9/2020-31248-C.K.-67/1 md.)
+Bakanlık
+personelinin atama, nakil, terfi, emeklilik ve benzeri özlük işlemleri ile
+personel eğitim faaliyetlerini yürütmek,
 
-c) Bakan
-tarafından verilen diğer görevleri yapmak.
+c) Bakan tarafından verilen diğer görevleri yapmak.
 
-Hukuk
-Hizmetleri Genel Müdürlüğü
+Hukuk Hizmetleri Genel Müdürlüğü
 
-MADDE
-423/A
+MADDE 423/A
 -
-(Ek
-:RG-10/1/2019-30651-CK-27/68 md.)
+(Ek :RG-10/1/2019-30651-CK-27/68 md.)
 
-(1)
-Hukuk Hizmetleri Genel Müdürlüğünün görev ve yetkileri şunlardır:
+(1) Hukuk Hizmetleri Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 
-a)
-26/9/2011 tarihli ve 659 sayılı Kanun Hükmünde Kararname hükümlerine göre hukuk
-birimlerine verilen görevleri yapmak,
+a) 26/9/2011 tarihli ve 659 sayılı Kanun Hükmünde Kararname
+hükümlerine göre hukuk birimlerine verilen görevleri yapmak,
 
-b) Bakan
-tarafından verilen diğer görevleri yapmak.
+b) Bakan tarafından verilen diğer görevleri yapmak.
 
-Bilgi
-Teknolojileri Genel Müdürlüğü
+Bilgi Teknolojileri Genel Müdürlüğü
 
-MADDE
-423/B
+MADDE 423/B
 -
-(Ek:RG-29/10/2021-31643-C.K-85/14
-md.)
+(Ek:RG-29/10/2021-31643-C.K-85/14 md.)
 
-(1)
-Bilgi Teknolojileri Genel Müdürlüğünün görev ve yetkileri şunlardır:
+(1) Bilgi Teknolojileri Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 
-a)
-Bakanlığın hedef ve politikaları doğrultusunda iş modelleri ve yürütülen iş
-süreçlerine uygun olarak bilişim hedeflerini belirleyerek tasarlamak ve
-yayımlamak, iş planlarını, mali planları ve kaynak planlarını hazırlamak, bu
-hususlarda gerekli bilişim standartlarını tespit etmek,
+a) Bakanlığın hedef ve politikaları doğrultusunda iş modelleri ve
+yürütülen iş süreçlerine uygun olarak bilişim hedeflerini belirleyerek
+tasarlamak ve yayımlamak, iş planlarını, mali planları ve kaynak planlarını
+hazırlamak, bu hususlarda gerekli bilişim standartlarını tespit etmek,
 
-b)
-Bilişim çözümlerinin sürdürülebilirliğinin sağlanması için Bakanlıkça
-belirlenen eylem planlarında yer alan bilgi teknolojileri ile ilgili
+b) Bilişim çözümlerinin sürdürülebilirliğinin sağlanması için
+Bakanlıkça belirlenen eylem planlarında yer alan bilgi teknolojileri ile ilgili
 stratejilerin Bakanlık teşkilatı ile bağlı, ilgili ve ilişkili kuruluşlar
 nezdinde koordine ederek uygulanmasını sağlamak ve mevzuat oluşturma
 çalışmalarına katılmak,
 
-c)
-Bakanlık hizmetlerine ilişkin veri ve bilgi akışını içeren her türden bilgi
-sistemleri ve projelerini yapmak ve yaptırmak, ulusal ve uluslararası kapsamda,
-sistemler arası çevrimiçi ve çevrimdışı veri akışını, paylaşımını ve
+c) Bakanlık hizmetlerine ilişkin veri ve bilgi akışını içeren her
+türden bilgi sistemleri ve projelerini yapmak ve yaptırmak, ulusal ve uluslararası
+kapsamda, sistemler arası çevrimiçi ve çevrimdışı veri akışını, paylaşımını ve
 koordinasyonu sağlamak ve buna ilişkin usul ve esasları belirlemek,
 
-ç)
-Bakanlığın bilişim altyapısının kurulumu, bakımı, ikmali, geliştirilmesi ve
-güncellenmesi ile ilgili işleri yürütmek, haberleşme ve siber güvenliği
-sağlamak, güvenlik politikaları geliştirmek, güvenlik katmanları oluşturmak,
+ç) Bakanlığın bilişim altyapısının kurulumu, bakımı, ikmali,
+geliştirilmesi ve güncellenmesi ile ilgili işleri yürütmek, haberleşme ve siber
+güvenliği sağlamak, güvenlik politikaları geliştirmek, güvenlik katmanları
+oluşturmak,
 
-d)
-Bilişim çözümlerinin gerektirdiği lojistik, idari ve teknik desteği sağlamak,
+d) Bilişim çözümlerinin gerektirdiği lojistik, idari ve teknik
+desteği sağlamak,
 
-e)
-Bakanlığın internet sayfaları, elektronik imza ve elektronik belge uygulamaları
-ile ilgili teknik çalışmaları yapmak,
+e) Bakanlığın internet sayfaları, elektronik imza ve elektronik
+belge uygulamaları ile ilgili teknik çalışmaları yapmak,
 
-f)
-Bakanlık mekânsal veri altyapısının oluşturulması, geliştirilmesi ve işlenmesi
-ile Bakanlığın ihtiyaç duyacağı her türlü verinin iletilmesi ve temin edilmesi
-konularında çalışmalar yürütmek,
+f) Bakanlık mekânsal veri altyapısının oluşturulması,
+geliştirilmesi ve işlenmesi ile Bakanlığın ihtiyaç duyacağı her türlü verinin
+iletilmesi ve temin edilmesi konularında çalışmalar yürütmek,
 
-g)
-Bakanlık konularına ait bilgi sistemleri ve teknolojileri, yapay zekâ, büyük
-veri alanlarında uluslararası gelişmeleri izlemek, ülke uygulamalarını ve
-tecrübelerini paylaşmak, gerektiğinde uluslararası kuruluşlarla işbirliği
-yapmak, edinilen tecrübeleri gerekli uygulamalara yansıtmak,
+g) Bakanlık konularına ait bilgi sistemleri ve teknolojileri,
+yapay zekâ, büyük veri alanlarında uluslararası gelişmeleri izlemek, ülke
+uygulamalarını ve tecrübelerini paylaşmak, gerektiğinde uluslararası
+kuruluşlarla işbirliği yapmak, edinilen tecrübeleri gerekli uygulamalara
+yansıtmak,
 
-ğ) Bakan
-tarafından verilen diğer görevleri yapmak.
+ğ) Bakan tarafından verilen diğer görevleri yapmak.
 
-Rehberlik
-ve Teftiş Başkanlığı
+Rehberlik ve Teftiş Başkanlığı
 
-MADDE
-424 -
-(1) Rehberlik
-ve Teftiş Başkanlığı Bakanın emri veya onayı üzerine aşağıdaki görevleri yapar:
+MADDE 424 -
+(1) Rehberlik ve Teftiş Başkanlığı Bakanın emri veya onayı
+üzerine aşağıdaki görevleri yapar:
 
-a)
-Bakanlık teşkilatının her türlü faaliyet ve işlemlerinin teftiş, inceleme ve
-soruşturma işlerini yürütmek,
+a) Bakanlık teşkilatının her türlü faaliyet ve işlemlerinin
+teftiş, inceleme ve soruşturma işlerini yürütmek,
 
-b)
-Bakanlığın amaçlarını daha iyi gerçekleştirmek, mevzuata, plan ve programa
-uygun çalışmasını temin etmek üzere gerekli teklifleri hazırlamak ve Bakana
-sunmak,
+b) Bakanlığın amaçlarını daha iyi gerçekleştirmek, mevzuata, plan
+ve programa uygun çalışmasını temin etmek üzere gerekli teklifleri hazırlamak
+ve Bakana sunmak,
 
-c) Bakan
-tarafından verilen diğer görevleri yapmak.
+c) Bakan tarafından verilen diğer görevleri yapmak.
 
 (2) Başkanlıkta 375
 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi uyarınca müfettiş ve
@@ -20672,38 +20536,32 @@ yerine getirmek,
 b) Bakan tarafından
 verilen diğer görevleri yapmak.
 
-Destek
-Hizmetleri Dairesi Başkanlığı
+Destek Hizmetleri Dairesi Başkanlığı
 
-MADDE
-428 -
-(1) Destek
-Hizmetleri Dairesi Başkanlığının görev ve yetkileri şunlardır:
+MADDE 428 -
+(1) Destek Hizmetleri Dairesi Başkanlığının görev ve
+yetkileri şunlardır:
 
-a) 5018
-sayılı Kanun hükümleri çerçevesinde, kiralama ve satın alma işlerini yürütmek,
-temizlik, güvenlik, aydınlatma, ısınma, onarım, taşıma ve benzeri hizmetleri
-yapmak veya yaptırmak,
+a) 5018 sayılı Kanun hükümleri çerçevesinde, kiralama ve satın
+alma işlerini yürütmek, temizlik, güvenlik, aydınlatma, ısınma, onarım, taşıma
+ve benzeri hizmetleri yapmak veya yaptırmak,
 
-b)
-Bakanlığın taşınır ve taşınmazlarına ilişkin işlemleri ilgili mevzuat
-çerçevesinde yürütmek,
+b) Bakanlığın taşınır ve taşınmazlarına ilişkin işlemleri ilgili
+mevzuat çerçevesinde yürütmek,
 
-c)
-Bakanlığın
+c) Bakanlığın
 
-genel evrak ve arşiv faaliyetlerini düzenlemek ve
-yürütmek,
+genel evrak ve arşiv
+faaliyetlerini düzenlemek ve yürütmek,
 
-ç) Bakan
-tarafından verilen diğer görevleri yapmak.
+ç) Bakan tarafından verilen diğer görevleri yapmak.
 
 Eğitim ve Yayın
 Dairesi Başkanlığı
 
 MADDE 429 –
-(1) Eğitim ve Yayın Dairesi Başkanlığının görev ve yetkileri
-şunlardır:
+(1) Eğitim ve Yayın Dairesi Başkanlığının
+görev ve yetkileri şunlardır:
 
 a) Bakanlığın görev
 alanına giren konularda görsel, işitsel ve yazılı dokümanların basım ve
@@ -20736,7 +20594,8 @@ Başkanlığı
 
 MADDE 430 –
 
-(Mülga:RG-29/10/2021-31643-C.K-85/15 md.)
+(Mülga:RG-29/10/2021-31643-C.K-85/15
+md.)
 
 Acil
 Durumlar ve Savunma Planlaması Dairesi Başkanlığı
@@ -20779,43 +20638,33 @@ akışını sağlamak,
 e)
 Bakan tarafından verilen diğer görevleri yapmak.
 
-Basın
-ve Halkla İlişkiler Müşavirliği
+Basın ve Halkla İlişkiler Müşavirliği
 
-MADDE
-432 -
-(1) Basın ve
-Halkla İlişkiler Müşavirliğinin görev ve yetkileri şunlardır:
+MADDE 432 -
+(1) Basın ve Halkla İlişkiler Müşavirliğinin görev ve
+yetkileri şunlardır:
 
-a)
-Bakanlığın basın ve halkla ilişkilerle ilgili faaliyetlerini planlamak ve bu
-faaliyetlerin belirlenecek usûl ve esaslara göre yürütülmesini sağlamak,
+a) Bakanlığın basın ve halkla ilişkilerle ilgili faaliyetlerini
+planlamak ve bu faaliyetlerin belirlenecek usûl ve esaslara göre yürütülmesini
+sağlamak,
 
-b)
-9/10/2003 tarihli ve 4982 sayılı Bilgi Edinme Hakkı Kanununa göre yapılacak
-bilgi edinme başvurularını etkin, süratli ve doğru bir şekilde sonuçlandırmak
-üzere gerekli tedbirleri almak,
+b) 9/10/2003 tarihli ve 4982 sayılı Bilgi Edinme Hakkı Kanununa
+göre yapılacak bilgi edinme başvurularını etkin, süratli ve doğru bir şekilde
+sonuçlandırmak üzere gerekli tedbirleri almak,
 
-c) Bakan
-tarafından verilen diğer görevleri yapmak.
+c) Bakan tarafından verilen diğer görevleri yapmak.
 
-Özel
-Kalem Müdürlüğü
+Özel Kalem Müdürlüğü
 
-MADDE
-433 -
-(1) Özel Kalem
-Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 433 -
+(1) Özel Kalem Müdürlüğünün görev ve yetkileri şunlardır:
 
-a)
-Bakanın çalışma programını düzenlemek,
+a) Bakanın çalışma programını düzenlemek,
 
-b)
-Bakanın resmî ve özel yazışmalarını, protokol ve tören işlerini düzenlemek ve
-yürütmek,
+b) Bakanın resmî ve özel yazışmalarını, protokol ve tören işlerini
+düzenlemek ve yürütmek,
 
-c) Bakan
-tarafından verilen diğer görevleri yapmak.
+c) Bakan tarafından verilen diğer görevleri yapmak.
 
 Taşra
 teşkilatı
@@ -20835,78 +20684,89 @@ MADDE
 435 -
 (1) Bakanlık yurtdışı teşkilatı kurmaya yetkilidir.
 
-Ulusal Su Kurulu ile havza ve il su kurulları
+Ulusal
+Su Kurulu ile havza ve il su kurulları
 
-MADDE 435/A-
+MADDE
+435/A-
 
 (Ek:RG-29/11/2023-32384-CK-157/5 md.)
 
-(1) Su kaynaklarının etkin yönetimi ve verimli kullanımının temini için
-üst düzeyde koordinasyon ve işbirliğini sağlamak üzere Bakanlık bünyesinde
-Ulusal Su Kurulu kurulmuştur. Ulusal Su Kurulu; Tarım ve Orman Bakanı
-başkanlığında, Tarım ve Orman Bakan Yardımcısı, Çevre, Şehircilik ve İklim
-Değişikliği Bakan Yardımcısı, Dışişleri Bakan Yardımcısı, Enerji ve Tabii
-Kaynaklar Bakan Yardımcısı, Hazine ve Maliye Bakan Yardımcısı, İçişleri Bakan
-Yardımcısı, Kültür ve Turizm Bakan Yardımcısı, Milli Eğitim Bakan Yardımcısı,
-Sağlık Bakan Yardımcısı, Sanayi ve Teknoloji Bakan Yardımcısı, Ulaştırma ve
-Altyapı Bakan Yardımcısı ile Strateji ve Bütçe Başkanı, Türkiye Bilimsel ve
-Teknolojik Araştırma Kurumu Başkanı, Türkiye İstatistik Kurumu Başkanı, Türkiye
-Odalar ve Borsalar Birliği Başkanı ve Türkiye Belediyeler Birliği Başkanından
-oluşur.
+(1)
+Su kaynaklarının etkin yönetimi ve verimli kullanımının temini için üst düzeyde
+koordinasyon ve işbirliğini sağlamak üzere Bakanlık bünyesinde Ulusal Su Kurulu
+kurulmuştur. Ulusal Su Kurulu; Tarım ve Orman Bakanı başkanlığında, Tarım ve
+Orman Bakan Yardımcısı, Çevre, Şehircilik ve İklim Değişikliği Bakan
+Yardımcısı, Dışişleri Bakan Yardımcısı, Enerji ve Tabii Kaynaklar Bakan
+Yardımcısı, Hazine ve Maliye Bakan Yardımcısı, İçişleri Bakan Yardımcısı,
+Kültür ve Turizm Bakan Yardımcısı, Milli Eğitim Bakan Yardımcısı, Sağlık Bakan
+Yardımcısı, Sanayi ve Teknoloji Bakan Yardımcısı, Ulaştırma ve Altyapı Bakan
+Yardımcısı ile Strateji ve Bütçe Başkanı, Türkiye Bilimsel ve Teknolojik Araştırma
+Kurumu Başkanı, Türkiye İstatistik Kurumu Başkanı, Türkiye Odalar ve Borsalar
+Birliği Başkanı ve Türkiye Belediyeler Birliği Başkanından oluşur.
 
-(2) Ulusal Su Kurulunun görev ve yetkileri şunlardır:
+(2)
+Ulusal Su Kurulunun görev ve yetkileri şunlardır:
 
-a) Kentlerde ve kırsalda su-gıda-enerji-ekosistem ilişkisini temel alan
-su arzına ilişkin kısa ve uzun vadeli plan, politika ve stratejileri
-oluşturmak,
+a)
+Kentlerde ve kırsalda su-gıda-enerji-ekosistem ilişkisini temel alan su arzına
+ilişkin kısa ve uzun vadeli plan, politika ve stratejileri oluşturmak,
 
-b) Su kaynaklarının sürdürülebilir yönetimine ilişkin alınacak tedbirlere
-ve uygulanacak politikalara yönelik önerilerde bulunmak,
+b)
+Su kaynaklarının sürdürülebilir yönetimine ilişkin alınacak tedbirlere ve
+uygulanacak politikalara yönelik önerilerde bulunmak,
 
-c) Su kaynaklarının kalitesinin ve miktarının korunmasına ilişkin
-planların uygulanmasında karşılaşılan sorunların çözümüne yönelik kararlar
-almak,
+c)
+Su kaynaklarının kalitesinin ve miktarının korunmasına ilişkin planların
+uygulanmasında karşılaşılan sorunların çözümüne yönelik kararlar almak,
 
-ç) Su kaynaklarının korunması ve iyileştirilmesine ilişkin planlarda
-belirlenen tedbirlerin önceliklendirilmesi ve uygulanması için kamu
-kaynaklarının etkin ve verimli kullanılmasına yönelik kararlar almak,
+ç)
+Su kaynaklarının korunması ve iyileştirilmesine ilişkin planlarda belirlenen
+tedbirlerin önceliklendirilmesi ve uygulanması için kamu kaynaklarının etkin ve
+verimli kullanılmasına yönelik kararlar almak,
 
-d) Su tahsisinde arz ve talep dengesini sağlamaya ve sektörel su
-paylaşımına yönelik kararlar almak,
+d)
+Su tahsisinde arz ve talep dengesini sağlamaya ve sektörel su paylaşımına
+yönelik kararlar almak,
 
-e) Su konusundaki arz ve talepleri değerlendirmek ve karara bağlamak,
+e)
+Su konusundaki arz ve talepleri değerlendirmek ve karara bağlamak,
 
-f) Ulusal su planı, havza ölçekli yönetim planları, su verimliliği il
-planları ile içme ve kullanma suyu güvenliği planlarını karara bağlamak.
+f)
+Ulusal su planı, havza ölçekli yönetim planları, su verimliliği il planları ile
+içme ve kullanma suyu güvenliği planlarını karara bağlamak.
 
-(3) Kurul, Başkan ve en az 12 üyenin katılımı ile toplanır ve üye tam
-sayısının salt çoğunluğu ile karar alır. Alınan kararlardan ulusal, havza ve il
-ölçekli olanlar ile Kurul tarafından mahiyetine göre Cumhurbaşkanı onayına
-sunulması kararlaştırılanlar Cumhurbaşkanı onayı ile yürürlüğe girer.
+(3)
+Kurul, Başkan ve en az 12 üyenin katılımı ile toplanır ve üye tam sayısının
+salt çoğunluğu ile karar alır. Alınan kararlardan ulusal, havza ve il ölçekli
+olanlar ile Kurul tarafından mahiyetine göre Cumhurbaşkanı onayına sunulması
+kararlaştırılanlar Cumhurbaşkanı onayı ile yürürlüğe girer.
 
-(4) Kurul, gerekli gördüğünde diğer bakanlıklar, kamu kurum ve
-kuruluşları, üniversiteler, sivil toplum kuruluşları ile sektör temsilcilerini
-toplantılara davet edebilir. Kurul tarafından konu bazında alt kurullar ve
-çalışma grupları oluşturulabilir. Kurulun sekretarya hizmetleri, alınan
-kararların uygulanmasının takibi ve koordinasyonu Su Yönetimi Genel Müdürlüğü
-tarafından yürütülür.
+(4)
+Kurul, gerekli gördüğünde diğer bakanlıklar, kamu kurum ve kuruluşları, üniversiteler,
+sivil toplum kuruluşları ile sektör temsilcilerini toplantılara davet edebilir.
+Kurul tarafından konu bazında alt kurullar ve çalışma grupları oluşturulabilir.
+Kurulun sekretarya hizmetleri, alınan kararların uygulanmasının takibi ve
+koordinasyonu Su Yönetimi Genel Müdürlüğü tarafından yürütülür.
 
-(5) Su konusundaki arz ve talepler her yıl Şubat ve Eylül aylarında
-Bakanlığa gönderilir. Bu hususlar Bakanlık tarafından değerlendirilerek Kurula
-sunulur.
+(5)
+Su konusundaki arz ve talepler her yıl Şubat ve Eylül aylarında Bakanlığa
+gönderilir. Bu hususlar Bakanlık tarafından değerlendirilerek Kurula sunulur.
 
-(6) Havza ölçekli yönetim planları, su verimliliği il planları ile içme
-ve kullanma suyu güvenliği planlarının hazırlanmasına katkıda bulunmak, su
-kaynaklarının korunması ve etkin yönetimine yönelik uygulamaların izlenmesi ve
+(6)
+Havza ölçekli yönetim planları, su verimliliği il planları ile içme ve kullanma
+suyu güvenliği planlarının hazırlanmasına katkıda bulunmak, su kaynaklarının
+korunması ve etkin yönetimine yönelik uygulamaların izlenmesi ve
 değerlendirilmesiyle ilgili çalışmaları yürütmek üzere ilgili bakanlıklar, kamu
 kurum ve kuruluşları, meslek odaları, sivil toplum kuruluşları, sektör
 temsilcileri ve konu ile ilgili uzmanların katılımı ile her su havzasında
 Bakanlıkça belirlenen koordinatör il valisi başkanlığında Havza Su Kurulu, her
 ilde il valisi başkanlığında İl Su Kurulu kurulur.
 
-(7) Kamu kurum ve kuruluşları yapacakları iş ve işlemlerde ulusal su
-planı, havza ölçekli yönetim planları, su verimliliği il planları ile içme ve
-kullanma suyu güvenliği planlarını esas alırlar.
+(7)
+Kamu kurum ve kuruluşları yapacakları iş ve işlemlerde ulusal su planı, havza
+ölçekli yönetim planları, su verimliliği il planları ile içme ve kullanma suyu
+güvenliği planlarını esas alırlar.
 
 (8)
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından
@@ -20915,28 +20775,26 @@ Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından
 Yüksek Komiserler Kurulu
 
 MADDE 436
-- (1) Bakanlığın sürekli kurulu, Yüksek
-Komiserler Kuruludur.
+- (1) Bakanlığın
+sürekli kurulu, Yüksek Komiserler Kuruludur.
 
 Çalışma grupları
 
 MADDE 437
-- (1) Bakanlık, görev alanına giren
-konularla ilgili olarak çalışmalarda bulunmak üzere diğer bakanlıklar, kamu
-kurum ve kuruluşları, sivil toplum kuruluşları, özel sektör temsilcileri ve
-konu ile ilgili uzmanların katılımıyla geçici çalışma grupları oluşturabilir.
+- (1) Bakanlık,
+görev alanına giren konularla ilgili olarak çalışmalarda bulunmak üzere diğer
+bakanlıklar, kamu kurum ve kuruluşları, sivil toplum kuruluşları, özel sektör
+temsilcileri ve konu ile ilgili uzmanların katılımıyla geçici çalışma grupları
+oluşturabilir.
 
 Kadrolar
 
-MADDE
-438 -
-(1) Kadroların
-tespiti, ihdası, kullanımı ve iptali ile kadrolara ilişkin diğer hususlar,
-Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesi hükümlerine göre
-düzenlenir.
+MADDE 438 -
+(1) Kadroların tespiti, ihdası, kullanımı ve iptali ile
+kadrolara ilişkin diğer hususlar, Genel Kadro ve Usulü Hakkında
+Cumhurbaşkanlığı Kararnamesi hükümlerine göre düzenlenir.
 
-Döner
-sermaye
+Döner sermaye
 
 MADDE 439 –
 (1) Bakanlık ihtiyaç duyduğu
@@ -20957,14 +20815,11 @@ alanları, gelirleri, giderleri, merkeze aktarılacak tutarların harcanması ve
 denetimi ile ilgili hususlar Hazine ve Maliye Bakanlığının uygun görüşü üzerine
 Bakanlıkça çıkarılacak yönetmelikle düzenlenir.
 
-Uzman
-İstihdamı
+Uzman İstihdamı
 
-MADDE
-440-
-(1) Bakanlıkta 657
-sayılı Kanunun ek 41 inci maddesine göre Tarım ve Orman Uzmanı ile Tarım ve
-Orman Uzman Yardımcısı istihdam edilebilir.
+MADDE 440-
+(1) Bakanlıkta 657 sayılı Kanunun ek 41 inci maddesine göre
+Tarım ve Orman Uzmanı ile Tarım ve Orman Uzman Yardımcısı istihdam edilebilir.
 
 (2)
 
@@ -20972,18 +20827,16 @@ Orman Uzman Yardımcısı istihdam edilebilir.
 
 Atıflar
 
-GEÇİCİ
-MADDE 1
+GEÇİCİ MADDE 1
 -
-(Ek:RG-29/10/2021-31643-C.K-85/16
-md.)
+(Ek:RG-29/10/2021-31643-C.K-85/16 md.)
 
-(1)
-Mevzuatta Bilgi İşlem Dairesi Başkanlığına ve yöneticisine yapılan atıflar
-Bilgi Teknolojileri Genel Müdürlüğüne ve yöneticisine yapılmış sayılır.
+(1) Mevzuatta Bilgi İşlem Dairesi Başkanlığına ve yöneticisine
+yapılan atıflar Bilgi Teknolojileri Genel Müdürlüğüne ve yöneticisine yapılmış
+sayılır.
 
-(I) Sayılı
-Liste
+(I)
+Sayılı Liste
 
 (Değişik:
 RG-15/7/2018-30479 - CK-4/799 md.)
@@ -21018,11 +20871,11 @@ Tarımsal Ekonomi ve Politika Geliştirme Enstitüsü Müdürlüğü -Ankara
 9.
 Uluslararası Tarımsal Araştırma ve Eğitim Merkezi Müdürlüğü -Menemen /İzmir
 
-10.
-Veteriner Kontrol Merkez Araştırma Enstitüsü Müdürlüğü -Etlik /Ankara
+10. Veteriner Kontrol Merkez Araştırma Enstitüsü Müdürlüğü -Etlik
+/Ankara
 
-11. GAP
-Uluslararası Tarımsal Araştırma ve Eğitim Merkezi Müdürlüğü —Diyarbakır
+11. GAP Uluslararası Tarımsal Araştırma ve Eğitim Merkezi
+Müdürlüğü —Diyarbakır
 
 12. Türkiye Milli Botanik
 Bahçesi Müdürlüğü-Ankara
@@ -21164,244 +21017,169 @@ Araştırma Enstitüsü Müdürlüğü – Adıyaman
 (II)
 SAYILI LİSTE
 
-1.
-Ulusal Gıda Referans Laboratuvar Müdürlüğü
+1. Ulusal Gıda Referans Laboratuvar Müdürlüğü
 
-2. Adana
-Gıda Kontrol Laboratuvar Müdürlüğü
+2. Adana Gıda Kontrol Laboratuvar Müdürlüğü
 
-3.
-Afyonkarahisar Gıda Kontrol Laboratuvar Müdürlüğü
+3. Afyonkarahisar Gıda Kontrol Laboratuvar Müdürlüğü
 
-4.
-Amasya Gıda Kontrol Laboratuvar Müdürlüğü
+4. Amasya Gıda Kontrol Laboratuvar Müdürlüğü
 
-5.
-Ankara Gıda Kontrol Laboratuvar Müdürlüğü
+5. Ankara Gıda Kontrol Laboratuvar Müdürlüğü
 
-6.
-Antalya Gıda Kontrol Laboratuvar Müdürlüğü
+6. Antalya Gıda Kontrol Laboratuvar Müdürlüğü
 
-7.
-Artvin Gıda Kontrol Laboratuvar Müdürlüğü
+7. Artvin Gıda Kontrol Laboratuvar Müdürlüğü
 
-8. Aydın
-Gıda ve Kontrol Laboratuvar Müdürlüğü
+8. Aydın Gıda ve Kontrol Laboratuvar Müdürlüğü
 
-9.
-Balıkesir Gıda Kontrol Laboratuvar Müdürlüğü
+9. Balıkesir Gıda Kontrol Laboratuvar Müdürlüğü
 
-10. Bolu
-Gıda Kontrol Laboratuvar Müdürlüğü
+10. Bolu Gıda Kontrol Laboratuvar Müdürlüğü
 
-11.
-Burdur Gıda Kontrol Laboratuvar Müdürlüğü
+11. Burdur Gıda Kontrol Laboratuvar Müdürlüğü
 
-12.
-Çanakkale Gıda Kontrol Laboratuvar Müdürlüğü
+12. Çanakkale Gıda Kontrol Laboratuvar Müdürlüğü
 
-13.
-Çorum Gıda Kontrol Laboratuvar Müdürlüğü
+13. Çorum Gıda Kontrol Laboratuvar Müdürlüğü
 
-14.
-Denizli Gıda Kontrol Laboratuvar Müdürlüğü
+14. Denizli Gıda Kontrol Laboratuvar Müdürlüğü
 
-15.
-Diyarbakır Gıda Kontrol Laboratuvar Müdürlüğü
+15. Diyarbakır Gıda Kontrol Laboratuvar Müdürlüğü
 
-16.
-Edirne Gıda Kontrol Laboratuvar Müdürlüğü
+16. Edirne Gıda Kontrol Laboratuvar Müdürlüğü
 
-17.
-Elazığ Gıda Kontrol Laboratuvar Müdürlüğü
+17. Elazığ Gıda Kontrol Laboratuvar Müdürlüğü
 
-18.
-Erzincan Gıda Kontrol Laboratuvar Müdürlüğü
+18. Erzincan Gıda Kontrol Laboratuvar Müdürlüğü
 
-19.
-Erzurum Gıda Kontrol Laboratuvar Müdürlüğü
+19. Erzurum Gıda Kontrol Laboratuvar Müdürlüğü
 
-20.
-Eskişehir Gıda Kontrol Laboratuvar Müdürlüğü
+20. Eskişehir Gıda Kontrol Laboratuvar Müdürlüğü
 
-21. Kastamonu
-Gıda Kontrol Laboratuvar Müdürlüğü
+21. Kastamonu Gıda Kontrol Laboratuvar Müdürlüğü
 
-22.
-Giresun Gıda Kontrol Laboratuvar Müdürlüğü
+22. Giresun Gıda Kontrol Laboratuvar Müdürlüğü
 
-23.
-Hatay Gıda Kontrol Laboratuvar Müdürlüğü
+23. Hatay Gıda Kontrol Laboratuvar Müdürlüğü
 
-24.
-Isparta Gıda Kontrol Laboratuvar Müdürlüğü
+24. Isparta Gıda Kontrol Laboratuvar Müdürlüğü
 
-25.
-Mersin Gıda Kontrol Laboratuvar Müdürlüğü
+25. Mersin Gıda Kontrol Laboratuvar Müdürlüğü
 
-26.
-İstanbul Gıda Kontrol Laboratuvar Müdürlüğü
+26. İstanbul Gıda Kontrol Laboratuvar Müdürlüğü
 
-27.
-İzmir Gıda Kontrol Laboratuvar Müdürlüğü
+27. İzmir Gıda Kontrol Laboratuvar Müdürlüğü
 
-28.
-Gaziantep Gıda Kontrol Laboratuvar Müdürlüğü
+28. Gaziantep Gıda Kontrol Laboratuvar Müdürlüğü
 
-29.
-Kayseri Gıda Kontrol Laboratuvar Müdürlüğü
+29. Kayseri Gıda Kontrol Laboratuvar Müdürlüğü
 
-30.
-Sivas Gıda Kontrol Laboratuvar Müdürlüğü
+30. Sivas Gıda Kontrol Laboratuvar Müdürlüğü
 
-31.
-Kocaeli Gıda Kontrol Laboratuvar Müdürlüğü
+31. Kocaeli Gıda Kontrol Laboratuvar Müdürlüğü
 
-32.
-Konya Gıda Kontrol Laboratuvar Müdürlüğü
+32. Konya Gıda Kontrol Laboratuvar Müdürlüğü
 
-33.
-Muğla Gıda Kontrol Laboratuvar Müdürlüğü
+33. Muğla Gıda Kontrol Laboratuvar Müdürlüğü
 
-34. Ordu
-Gıda Kontrol Laboratuvar Müdürlüğü
+34. Ordu Gıda Kontrol Laboratuvar Müdürlüğü
 
-35. Rize
-Gıda Kontrol Laboratuvar Müdürlüğü
+35. Rize Gıda Kontrol Laboratuvar Müdürlüğü
 
-36. Kars
-Gıda Kontrol Laboratuvar Müdürlüğü
+36. Kars Gıda Kontrol Laboratuvar Müdürlüğü
 
-37.
-Samsun Gıda Kontrol Laboratuvar Müdürlüğü
+37. Samsun Gıda Kontrol Laboratuvar Müdürlüğü
 
-38.
-Şanlıurfa Gıda Kontrol Laboratuvar Müdürlüğü
+38. Şanlıurfa Gıda Kontrol Laboratuvar Müdürlüğü
 
-39.
-Tekirdağ Gıda Kontrol Laboratuvar Müdürlüğü
+39. Tekirdağ Gıda Kontrol Laboratuvar Müdürlüğü
 
-40.
-Tokat Gıda Kontrol Laboratuvar Müdürlüğü
+40. Tokat Gıda Kontrol Laboratuvar Müdürlüğü
 
-41.
-Trabzon Gıda Kontrol Laboratuvar Müdürlüğü
+41. Trabzon Gıda Kontrol Laboratuvar Müdürlüğü
 
-42. Van
-Gıda Kontrol Laboratuvar Müdürlüğü
+42. Van Gıda Kontrol Laboratuvar Müdürlüğü
 
 (III)
 SAYILI LİSTE
 
-1. Şap
-Enstitüsü Müdürlüğü
+1. Şap Enstitüsü Müdürlüğü
 
-2.
-Antalya Zirai Karantina Müdürlüğü
+2. Antalya Zirai Karantina Müdürlüğü
 
-3. Hatay
-Zirai Karantina Müdürlüğü
+3. Hatay Zirai Karantina Müdürlüğü
 
-4.
-Mersin Zirai Karantina Müdürlüğü
+4. Mersin Zirai Karantina Müdürlüğü
 
-5.
-İstanbul Zirai Karantina Müdürlüğü
+5. İstanbul Zirai Karantina Müdürlüğü
 
-6. İzmir
-Zirai Karantina Müdürlüğü
+6. İzmir Zirai Karantina Müdürlüğü
 
-7.
-Trabzon Zirai Karantina Müdürlüğü
+7. Trabzon Zirai Karantina Müdürlüğü
 
-8. Samsun
-Zirai Karantina Müdürlüğü
+8. Samsun Zirai Karantina Müdürlüğü
 
-9. Ağrı
-Zirai Karantina Müdürlüğü
+9. Ağrı Zirai Karantina Müdürlüğü
 
-10.
-Ankara Zirai Karantina Müdürlüğü
+10. Ankara Zirai Karantina Müdürlüğü
 
-11.
-Bursa Zirai Karantina Müdürlüğü
+11. Bursa Zirai Karantina Müdürlüğü
 
-12.
-Artvin Zirai Karantina Müdürlüğü
+12. Artvin Zirai Karantina Müdürlüğü
 
-13.
-Şırnak Zirai Karantina Müdürlüğü
+13. Şırnak Zirai Karantina Müdürlüğü
 
-14.
-Adana Veteriner Kontrol Enstitüsü Müdürlüğü
+14. Adana Veteriner Kontrol Enstitüsü Müdürlüğü
 
-15.
-Elazığ Veteriner Kontrol Enstitüsü Müdürlüğü
+15. Elazığ Veteriner Kontrol Enstitüsü Müdürlüğü
 
-16.
-Erzurum Veteriner Kontrol Enstitüsü Müdürlüğü
+16. Erzurum Veteriner Kontrol Enstitüsü Müdürlüğü
 
-17.
-İstanbul/Pendik Veteriner Kontrol Enstitüsü Müdürlüğü
+17. İstanbul/Pendik Veteriner Kontrol Enstitüsü Müdürlüğü
 
-18.
-İzmir/Bornova Veteriner Kontrol Enstitüsü Müdürlüğü
+18. İzmir/Bornova Veteriner Kontrol Enstitüsü Müdürlüğü
 
-19.
-Konya Veteriner Kontrol Enstitüsü Müdürlüğü
+19. Konya Veteriner Kontrol Enstitüsü Müdürlüğü
 
-20.
-Samsun Veteriner Kontrol Enstitüsü Müdürlüğü
+20. Samsun Veteriner Kontrol Enstitüsü Müdürlüğü
 
-21.
-Tohumluk Tescil ve Sertifikasyon Merkez Müdürlüğü
+21. Tohumluk Tescil ve Sertifikasyon Merkez Müdürlüğü
 
-22.
-Çayırova Tohum Sertifikasyon Test Müdürlüğü
+22. Çayırova Tohum Sertifikasyon Test Müdürlüğü
 
-23.
-Beydere Tohum Sertifikasyon Test Müdürlüğü
+23. Beydere Tohum Sertifikasyon Test Müdürlüğü
 
-24.
-İstanbul-Sabiha Gökçen Veteriner Sınır Kontrol Noktası Müdürlüğü
+24. İstanbul-Sabiha Gökçen Veteriner Sınır Kontrol Noktası
+Müdürlüğü
 
-25.
-İstanbul-Ambarlı Veteriner Sınır Kontrol Noktası Müdürlüğü
+25. İstanbul-Ambarlı Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-26.
-Artvin-Sarp Veteriner Sınır Kontrol Noktası Müdürlüğü
+26. Artvin-Sarp Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-27.
-Şırnak-Habur Veteriner Sınır Kontrol Noktası Müdürlüğü
+27. Şırnak-Habur Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-28.
-Ağrı-Gürbulak Veteriner Sınır Kontrol Noktası Müdürlüğü
+28. Ağrı-Gürbulak Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-29.
-Edirne-Kapıkule Veteriner Sınır Kontrol Noktası Müdürlüğü
+29. Edirne-Kapıkule Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-30.
-Hatay-Cilvegözü Veteriner Sınır Kontrol Noktası Müdürlüğü
+30. Hatay-Cilvegözü Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-31.
-Mersin Veteriner Sınır Kontrol Noktası Müdürlüğü
+31. Mersin Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-32.
-İzmir Veteriner Sınır Kontrol Noktası Müdürlüğü
+32. İzmir Veteriner Sınır Kontrol Noktası Müdürlüğü
 
-33.
-Antalya Tohum Sertifikasyon Test Müdürlüğü
+33. Antalya Tohum Sertifikasyon Test Müdürlüğü
 
-34.
-Samsun Tohum Sertifikasyon Test Müdürlüğü
+34. Samsun Tohum Sertifikasyon Test Müdürlüğü
 
-35.
-Adana Tohum Sertifikasyon Test Müdürlüğü
+35. Adana Tohum Sertifikasyon Test Müdürlüğü
 
 36.
-(Ek: RG-15/7/2018-30479 -
-CK-4/799 md.)
-Adıyaman Tohum Sertifikasyon Test Müdürlüğü
+(Ek:
+RG-15/7/2018-30479 - CK-4/799 md.)
+Adıyaman Tohum Sertifikasyon Test
+Müdürlüğü
 
 37.
 (Ek:
@@ -21484,85 +21262,70 @@ Iğdır Dilucu Sınır Kapısı Veteriner
 Sınır Kontrol Noktası Müdürlüğü – Iğdır
 
 50.
-(Ek:
-RG-15/7/2018-30479 - CK-4/799 md.)
-Edirne-İpsala Sınır Kapısı Veteriner
-Sınır Kontrol Noktası Müdürlüğü – İpsala/Edirne
+(Ek: RG-15/7/2018-30479 - CK-4/799 md.)
+Edirne-İpsala
+Sınır Kapısı Veteriner Sınır Kontrol Noktası Müdürlüğü – İpsala/Edirne
 
 51.
-(Ek:RG-18/4/2019-30749-C.K.-32/16
-md.)
-Ardahan Zirai Karantina Müdürlüğü
+(Ek:RG-18/4/2019-30749-C.K.-32/16 md.)
+Ardahan Zirai
+Karantina Müdürlüğü
 
 52.
-(Ek:RG-18/4/2019-30749-C.K.-32/16
-md.)
-Edirne Zirai Karantina Müdürlüğü
+(Ek:RG-18/4/2019-30749-C.K.-32/16 md.)
+Edirne Zirai
+Karantina Müdürlüğü
 
 53.
-(Ek:RG-18/4/2019-30749-C.K.-32/16
-md.)
-Ardahan Veteriner Sınır Kontrol Noktası Müdürlüğü-Ardahan
+(Ek:RG-18/4/2019-30749-C.K.-32/16 md.)
+Ardahan
+Veteriner Sınır Kontrol Noktası Müdürlüğü-Ardahan
 
 54.
-(Ek:RG-18/4/2019-30749-C.K.-32/16
-md.)
-İstanbul Havalimanı Veteriner Sınır Kontrol Noktası Müdürlüğü-İstanbul
+(Ek:RG-18/4/2019-30749-C.K.-32/16 md.)
+İstanbul
+Havalimanı Veteriner Sınır Kontrol Noktası Müdürlüğü-İstanbul
 
 55.
-(Ek:RG-18/4/2019-30749-C.K.-32/16
-md.)
-Van Veteriner Sınır Kontrol Noktası Müdürlüğü-Van
+(Ek:RG-18/4/2019-30749-C.K.-32/16 md.)
+Van Veteriner
+Sınır Kontrol Noktası Müdürlüğü-Van
 
 (IV)
 SAYILI LİSTE
 
-1.
-Uluslararası Tarımsal Eğitim Merkezi Müdürlüğü-Ankara
+1. Uluslararası Tarımsal Eğitim Merkezi Müdürlüğü-Ankara
 
-2. Zirai
-Üretim İşletmesi Tarımsal Yayım ve Hizmetiçi Eğitim Merkezi Müdürlüğü-Adana
+2. Zirai Üretim İşletmesi Tarımsal Yayım ve Hizmetiçi Eğitim
+Merkezi Müdürlüğü-Adana
 
-3. Zirai
-Üretim İşletmesi Tarımsal Yayım ve Hizmetiçi Eğitim Merkezi Müdürlüğü- Söke/
-Aydın
+3. Zirai Üretim İşletmesi Tarımsal Yayım ve Hizmetiçi Eğitim
+Merkezi Müdürlüğü- Söke/ Aydın
 
-4. El
-Sanatları Eğitim Merkezi Müdürlüğü-Kastamonu
+4. El Sanatları Eğitim Merkezi Müdürlüğü-Kastamonu
 
-5.
-Atatürk El Sanatları Eğitim Merkezi Müdürlüğü-Silifke/Mersin
+5. Atatürk El Sanatları Eğitim Merkezi Müdürlüğü-Silifke/Mersin
 
-6. El
-Sanatları Eğitim Merkezi Müdürlüğü-Düzce
+6. El Sanatları Eğitim Merkezi Müdürlüğü-Düzce
 
-7. El
-Sanatları Eğitim Merkezi Müdürlüğü- Bilecik
+7. El Sanatları Eğitim Merkezi Müdürlüğü- Bilecik
 
-8. El
-Sanatları Eğitim Merkezi Müdürlüğü- Elazığ
+8. El Sanatları Eğitim Merkezi Müdürlüğü- Elazığ
 
-9. El
-Sanatları Eğitim Merkezi Müdürlüğü- Sivas
+9. El Sanatları Eğitim Merkezi Müdürlüğü- Sivas
 
-10.
-Tarım Alet ve Makine Test Merkezi Müdürlüğü- Ankara
+10. Tarım Alet ve Makine Test Merkezi Müdürlüğü- Ankara
 
-11.
-Fidan ve Fide Test Merkezi Müdürlüğü- Karacabey/Bursa
+11. Fidan ve Fide Test Merkezi Müdürlüğü- Karacabey/Bursa
 
-12.
-Zeytincilik Üretme İstasyonu Müdürlüğü- Edremit/Balıkesir
+12. Zeytincilik Üretme İstasyonu Müdürlüğü- Edremit/Balıkesir
 
-13.
-Kafkas Arısı Üretim, Eğitim ve Gen Merkezi Müdürlüğü- Ardahan
+13. Kafkas Arısı Üretim, Eğitim ve Gen Merkezi Müdürlüğü- Ardahan
 
-14.
-Merkez İkmal Müdürlüğü-Ankara
+14. Merkez İkmal Müdürlüğü-Ankara
 
 15.
-(Mülga:
-RG-15/7/2018-30479 - CK-4/799 md.)
+(Mülga: RG-15/7/2018-30479 - CK-4/799 md.)
 
 ONALTINCI
 BÖLÜM
@@ -21834,57 +21597,51 @@ Basın ve Halkla İlişkiler Müşavirliği,
 ş)
 Özel Kalem Müdürlüğü.
 
-İhracat
-Genel Müdürlüğü
+İhracat Genel Müdürlüğü
 
-MADDE
-444- (Başlığı ile birlikte değişik:RG-10/1/2019-30651-CK-27/73 md.)
+MADDE 444- (Başlığı ile birlikte
+değişik:RG-10/1/2019-30651-CK-27/73 md.)
 
-(1)
-İhracat Genel Müdürlüğünün görev ve yetkileri şunlardır:
+(1) İhracat Genel Müdürlüğünün görev ve yetkileri şunlardır:
 [208]
 
-a)
-İhracatın kalkınma planları ve yıllık programlardaki ilke, hedef ve politikalar
-yönünde ülke ekonomisi yararına düzenlenmesini, desteklenmesini ve
-geliştirilmesini sağlamak,
+a) İhracatın kalkınma planları ve yıllık programlardaki ilke,
+hedef ve politikalar yönünde ülke ekonomisi yararına düzenlenmesini,
+desteklenmesini ve geliştirilmesini sağlamak,
 
-b) Kamu
-kurum ve kuruluşlarına çeşitli mevzuatla verilmiş yetkilerin kullanımında
-ihracata ilişkin politikaların uygulanmasına dair esasları düzenlemek,
-uygulamalarla ilgili kuruluşlar arasında koordinasyonu temin etmek ve anılan
-kurumların ihracata ilişkin yeni düzenlemeleri ile ilgili görüş bildirmek,
+b) Kamu kurum ve kuruluşlarına çeşitli mevzuatla verilmiş
+yetkilerin kullanımında ihracata ilişkin politikaların uygulanmasına dair
+esasları düzenlemek, uygulamalarla ilgili kuruluşlar arasında koordinasyonu
+temin etmek ve anılan kurumların ihracata ilişkin yeni düzenlemeleri ile ilgili
+görüş bildirmek,
 
-c)
-İhracatın geliştirilmesi ve yönlendirilmesine ilişkin madde ve ülke bazında
-gerekli tedbirleri almak ve düzenlemeleri yapmak, ihracatın madde ve ülke
-bazında geliştirilmesi imkânlarını ve bu imkânlardan azami döviz gelirleri
+c) İhracatın geliştirilmesi ve yönlendirilmesine ilişkin madde ve
+ülke bazında gerekli tedbirleri almak ve düzenlemeleri yapmak, ihracatın madde ve
+ülke bazında geliştirilmesi imkânlarını ve bu imkânlardan azami döviz gelirleri
 sağlama yollarını araştırmak ve önerilerde bulunmak, ihracatçıları bu konularda
 eğitmek, (…)
 
-ç) Ülke
-ihracatında veya dünya ithalatında öne çıkan pazarları düzenli olarak izlemek;
-bu pazarları ihracatçılara duyurmak, ihraç potansiyeli arz eden ürün ve ürün
-gruplarını tespit etmek ve ihracatı bu alanlara yönlendirmek amacı ile gerekli
-düzenlemeleri yapmak ve oluşumları sağlamak,
+ç) Ülke ihracatında veya dünya ithalatında öne çıkan pazarları
+düzenli olarak izlemek; bu pazarları ihracatçılara duyurmak, ihraç potansiyeli
+arz eden ürün ve ürün gruplarını tespit etmek ve ihracatı bu alanlara
+yönlendirmek amacı ile gerekli düzenlemeleri yapmak ve oluşumları sağlamak,
 
-d)
-İhracat Rejimi Kararı da dâhil olmak üzere, ihracata dair mevzuatı hazırlamak
-ve uygulamak, ihracatın desteklenmesi ve yönlendirilmesi konularında gerekli
-tedbirleri hazırlamak, uygulamak, uygulamayı takip etmek ve değerlendirmek,
+d) İhracat Rejimi Kararı da dâhil olmak üzere, ihracata dair
+mevzuatı hazırlamak ve uygulamak, ihracatın desteklenmesi ve yönlendirilmesi
+konularında gerekli tedbirleri hazırlamak, uygulamak, uygulamayı takip etmek ve
+değerlendirmek,
 
-e)
-İhracata konu tarım ürünlerinin destekleme alım fiyatlarının belirlenmesine
-yönelik hazırlıkları yapmak ve destekleme stoklarının ihracat yoluyla
-değerlendirilmesine ilişkin esasları tespit etmek, uygulamak ve uygulanmasını
-sağlamak,
+e) İhracata konu tarım ürünlerinin destekleme alım fiyatlarının
+belirlenmesine yönelik hazırlıkları yapmak ve destekleme stoklarının ihracat
+yoluyla değerlendirilmesine ilişkin esasları tespit etmek, uygulamak ve
+uygulanmasını sağlamak,
 
-f) İhracata yönelik krediler ve diğer Devlet destekleri
-ile ilgili olarak madde ve ülke politikalarına ilişkin esasların belirlenmesi
-amacıyla çalışmalar yapmak ve ilgili birim ve kuruluşlara iletmek,
+f) İhracata yönelik krediler ve diğer Devlet
+destekleri ile ilgili olarak madde ve ülke politikalarına ilişkin esasların
+belirlenmesi amacıyla çalışmalar yapmak ve ilgili birim ve kuruluşlara iletmek,
 
-g) Bağlı muamele ve off-set gibi karşılıklı ticaret
-uygulamalarının usul ve esaslarını belirlemek,
+g) Bağlı muamele ve off-set gibi karşılıklı
+ticaret uygulamalarının usul ve esaslarını belirlemek,
 
 ğ) (…)
 [209]
@@ -21895,65 +21652,60 @@ Fonundan ihracata yönelik Devlet destekleri ile Dahilde İşleme Rejimi
 konularında Türkiye İhracatçılar Meclisi, İhracatçı Birlikleri ve ilgili diğer
 kurum ve kuruluşları görevlendirmek,
 
-h)
-Destekleme ve Fiyat İstikrar Fonundan ihracata yönelik Devlet destekleri ile
-Dahilde İşleme Rejimi konularında uygulama stratejileri belirlemek,
+h) Destekleme ve Fiyat İstikrar Fonundan ihracata yönelik Devlet
+destekleri ile Dahilde İşleme Rejimi konularında uygulama stratejileri
+belirlemek,
 
-ı) Ülke
-ihracatının geliştirilmesini teminen yurtiçinde ve yurtdışında ticaret ve alım
-heyetlerini ve yurtdışı fuar ve sergi düzenlenmesine ilişkin esasları
-belirlemek, yurtdışı fuar ve sergiler düzenlemek veya düzenlettirmek,
+ı) Ülke ihracatının geliştirilmesini teminen yurtiçinde ve yurtdışında
+ticaret ve alım heyetlerini ve yurtdışı fuar ve sergi düzenlenmesine ilişkin
+esasları belirlemek, yurtdışı fuar ve sergiler düzenlemek veya düzenlettirmek,
 
 i)
-(Ek:RG-7/7/2021-31534-C.K-79/3
-md.)
-Mal ihracatının geliştirilmesi, Türk malı algısının yurtdışı
-pazarlarda güçlendirilmesi ve ihraç pazarlarımızın çeşitlendirilmesi amacıyla
-tanıtım faaliyetlerini yürütmek, bu kapsamda uluslararası EXPO, fuar, kongre,
-konferans, seminer, sergi, reklam kampanyaları ve benzeri faaliyetleri organize
-etmek, tanıtıma yönelik diğer kurum ve kuruluşlarla ilgili çalışmaları takip ve
-koordine etmek,
+(Ek:RG-7/7/2021-31534-C.K-79/3 md.)
+Mal ihracatının
+geliştirilmesi, Türk malı algısının yurtdışı pazarlarda güçlendirilmesi ve
+ihraç pazarlarımızın çeşitlendirilmesi amacıyla tanıtım faaliyetlerini
+yürütmek, bu kapsamda uluslararası EXPO, fuar, kongre, konferans, seminer,
+sergi, reklam kampanyaları ve benzeri faaliyetleri organize etmek, tanıtıma
+yönelik diğer kurum ve kuruluşlarla ilgili çalışmaları takip ve koordine etmek,
 
 j)
-(Ek:RG-7/7/2021-31534-C.K-79/3
-md.)
-Uluslararası EXPO, fuar, kongre, sergi, konferans, ticaret ve alım
-heyeti, tanıtım organizasyonu ve benzeri programlara yönelik sponsorluk,
-reklam, tanıtım, danışmanlık, organizasyon ve benzeri faaliyetlere ilişkin
-destek programlarını hazırlamak, uygulamak veya uygulanmasını sağlamak,
+(Ek:RG-7/7/2021-31534-C.K-79/3 md.)
+Uluslararası EXPO,
+fuar, kongre, sergi, konferans, ticaret ve alım heyeti, tanıtım organizasyonu
+ve benzeri programlara yönelik sponsorluk, reklam, tanıtım, danışmanlık,
+organizasyon ve benzeri faaliyetlere ilişkin destek programlarını hazırlamak,
+uygulamak veya uygulanmasını sağlamak,
 
-k) Sınır
-ve kıyı ticareti ile ilgili düzenlemeleri yapmak, kalkınma planları ve yıllık
-programlardaki ilke, hedef ve politikalar yönünden ihracatın; ihracat ve
-ithalat politikalarının hedefleri de gözetilerek teşvik ve yönlendirilmesi
-konularında öngörülen ihracatı teşvik tedbirlerini hazırlamak, uygulamak,
-uygulamayı takip etmek ve değerlendirerek gerekli tedbirleri almak, ihracatı
-teşvik kararları ve bu kararlara istinaden ilgili mevzuatı düzenlemek, ihracat
-projelerini değerlendirerek uygun görülenleri İhracatı Teşvik Belgesine
-bağlamak, uygulamada çıkan ihtilaflarda ilgili kuruluşlara görüş vermek, ihracatı
-teşvik belgesi şart ve niteliklerine aykırı davrananlara gerekli müeyyideleri
-uygulamak,
+k) Sınır ve kıyı ticareti ile ilgili düzenlemeleri yapmak,
+kalkınma planları ve yıllık programlardaki ilke, hedef ve politikalar yönünden
+ihracatın; ihracat ve ithalat politikalarının hedefleri de gözetilerek teşvik
+ve yönlendirilmesi konularında öngörülen ihracatı teşvik tedbirlerini
+hazırlamak, uygulamak, uygulamayı takip etmek ve değerlendirerek gerekli
+tedbirleri almak, ihracatı teşvik kararları ve bu kararlara istinaden ilgili
+mevzuatı düzenlemek, ihracat projelerini değerlendirerek uygun görülenleri
+İhracatı Teşvik Belgesine bağlamak, uygulamada çıkan ihtilaflarda ilgili
+kuruluşlara görüş vermek, ihracatı teşvik belgesi şart ve niteliklerine aykırı
+davrananlara gerekli müeyyideleri uygulamak,
 
-l)
-İhracatın desteklenmesine ve ihraç ürünlerinin ülke ve pazarlarının
-çeşitlendirilmesini sağlamaya yönelik markalaşma ve kümeleşme faaliyetleri,
-Ar-Ge ve teknoloji geliştirme, elektronik ticaret, yurtdışı pazarlara giriş,
-yurtiçi ve yurtdışı uluslararası fuarlara katılım, organizasyon ve benzeri her
-türlü destek programlarını hazırlamak, uygulamak, diğer kurum ve kuruluşlar
-eliyle uygulanmasını sağlamak,
+l) İhracatın desteklenmesine ve ihraç ürünlerinin ülke ve
+pazarlarının çeşitlendirilmesini sağlamaya yönelik markalaşma ve kümeleşme
+faaliyetleri, Ar-Ge ve teknoloji geliştirme, elektronik ticaret, yurtdışı
+pazarlara giriş, yurtiçi ve yurtdışı uluslararası fuarlara katılım,
+organizasyon ve benzeri her türlü destek programlarını hazırlamak, uygulamak,
+diğer kurum ve kuruluşlar eliyle uygulanmasını sağlamak,
 
-m) İhracatın desteklenmesi amacıyla, uluslararası
-uygulamalar da dikkate alınarak dahilde işleme ve hariçte işleme rejimlerine
-ilişkin dış ticaret politikalarının belirlenmesi amacıyla çalışmalar yapmak,
+m) İhracatın desteklenmesi amacıyla,
+uluslararası uygulamalar da dikkate alınarak dahilde işleme ve hariçte işleme
+rejimlerine ilişkin dış ticaret politikalarının belirlenmesi amacıyla
+çalışmalar yapmak,
 
-n) Bakan
-tarafından verilen diğer görevleri yapmak.
+n) Bakan tarafından verilen diğer görevleri yapmak.
 
-(2) Kalkınma
-planı ve programlarına uygun olarak ihracatın teşviki ve döviz gelirlerinin
-artırılması maksadıyla ihracatın kalkınma planı ve yıllık programlar dairesinde
-geliştirilmesi ve düzenlenmesi için alınması gerekli tedbirler Cumhurbaşkanınca
-belirlenir.
+(2) Kalkınma planı ve programlarına uygun olarak ihracatın teşviki
+ve döviz gelirlerinin artırılması maksadıyla ihracatın kalkınma planı ve yıllık
+programlar dairesinde geliştirilmesi ve düzenlenmesi için alınması gerekli
+tedbirler Cumhurbaşkanınca belirlenir.
 
 İthalat
 Genel Müdürlüğü
@@ -22021,310 +21773,261 @@ menfaatlerini ilgili uluslararası platformlarda savunmak üzere gerekli
 h)
 Bakan tarafından verilen diğer görevleri yapmak.
 
-İç
-Ticaret Genel Müdürlüğü
+İç Ticaret Genel Müdürlüğü
 
-MADDE
-446 -
-(1) İç Ticaret
-Genel Müdürlüğünün görev ve yetkileri şunlardır:
+MADDE 446 -
+(1) İç Ticaret Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
 [211]
 [
 
-a)
-Ticarete ilişkin politikaların oluşturulmasına yardımcı olmak, ticari
-faaliyetleri teşvik etmek, gerekli düzenlemeleri yapmak ve bunların
+a) Ticarete ilişkin politikaların oluşturulmasına yardımcı olmak,
+ticari faaliyetleri teşvik etmek, gerekli düzenlemeleri yapmak ve bunların
 uygulanmasını sağlamak,
 
-b)
-13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu ve ilgili diğer mevzuat
-gereğince Bakanlıkça yapılması gereken işlemleri yürütmek,
+b) 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu ve ilgili
+diğer mevzuat gereğince Bakanlıkça yapılması gereken işlemleri yürütmek,
 
-c)
-Kuruluşuna izin verilecek anonim şirketler ile genel kurul toplantılarında
-Bakanlık temsilcisi bulunacak anonim şirketleri belirlemek ve bunların
-işlemlerini yürütmek,
+c) Kuruluşuna izin verilecek anonim şirketler ile genel kurul
+toplantılarında Bakanlık temsilcisi bulunacak anonim şirketleri belirlemek ve
+bunların işlemlerini yürütmek,
 
-ç)
-Türkiye Odalar ve Borsalar Birliği ile odalar ve borsalarla ilgili mevzuat ve
-uygulamalara ilişkin iş ve işlemleri yürütmek ve bunlarla ilgili düzenlemeler
-yapmak,
+ç) Türkiye Odalar ve Borsalar Birliği ile odalar ve borsalarla
+ilgili mevzuat ve uygulamalara ilişkin iş ve işlemleri yürütmek ve bunlarla
+ilgili düzenlemeler yapmak,
 
-d) Sebze
-ve meyveler ile yeterli arz ve talep derinliği bulunan diğer malların
-ticaretini düzenlemek, toptancı halleri ile pazar yerlerinin çağdaş bir yapıya
-kavuşturulmasını ve işletilmesini sağlamak ve bu konularda mevzuatla verilen
-görevleri yapmak,
-
-e)
-Depolamaya uygun temel ve işlenmiş tarım ürünlerinin ticaretine ilişkin
-düzenlemeler yapmak, lisanslı depoculuk ve ürün ihtisas borsacılığının teşvik
-edilmesi, geliştirilmesi ve yaygınlaştırılmasına yönelik çalışmalarda bulunmak
-ve lisanslı depoculuk, ürün ihtisas borsacılığı ve umumi mağazacılığa ilişkin
+d) Sebze ve meyveler ile yeterli arz ve talep derinliği bulunan
+diğer malların ticaretini düzenlemek, toptancı halleri ile pazar yerlerinin
+çağdaş bir yapıya kavuşturulmasını ve işletilmesini sağlamak ve bu konularda
 mevzuatla verilen görevleri yapmak,
 
-f)
-Elektronik ticarete yönelik düzenlemeler yapmak, bu konuda mevzuatla verilen
-görevleri yerine getirmek, elektronik ticaretin gelişimine ilişkin çalışmalar
+e) Depolamaya uygun temel ve işlenmiş tarım ürünlerinin ticaretine
+ilişkin düzenlemeler yapmak, lisanslı depoculuk ve ürün ihtisas borsacılığının
+teşvik edilmesi, geliştirilmesi ve yaygınlaştırılmasına yönelik çalışmalarda
+bulunmak ve lisanslı depoculuk, ürün ihtisas borsacılığı ve umumi mağazacılığa
+ilişkin mevzuatla verilen görevleri yapmak,
+
+f) Elektronik ticarete yönelik düzenlemeler yapmak, bu konuda
+mevzuatla verilen görevleri yerine getirmek, elektronik ticaretin gelişimine
+ilişkin çalışmalar yapmak ve gerekli tedbirleri almak,
+
+g) İlgili Kanun kapsamında, esnaf ve sanatkâr işletmelerinin
+ticari faaliyetlerini ilgilendiren hususlarda ilgili Genel Müdürlükle işbirliği
+içinde hareket etmek suretiyle perakende ticarete yönelik düzenlemeler yapmak,
+perakende ticarete ilişkin mevzuatla verilen görevleri yerine getirmek,
+perakende sektörünün sağlıklı bir şekilde büyümesi ve gelişmesine yönelik çalışmalar
 yapmak ve gerekli tedbirleri almak,
 
-g)
-İlgili Kanun kapsamında, esnaf ve sanatkâr işletmelerinin ticari faaliyetlerini
-ilgilendiren hususlarda ilgili Genel Müdürlükle işbirliği içinde hareket etmek
-suretiyle perakende ticarete yönelik düzenlemeler yapmak, perakende ticarete
-ilişkin mevzuatla verilen görevleri yerine getirmek, perakende sektörünün
-sağlıklı bir şekilde büyümesi ve gelişmesine yönelik çalışmalar yapmak ve
-gerekli tedbirleri almak,
+ğ) Sergi, panayır ve tanıtım günleri gibi organizasyonların
+düzenlenmesine izin vermek ve bu organizasyonların düzenlenmesi ile
+faaliyetlerine yönelik düzenlemeler yapmak,
 
-ğ)
-Sergi, panayır ve tanıtım günleri gibi organizasyonların düzenlenmesine izin
-vermek ve bu organizasyonların düzenlenmesi ile faaliyetlerine yönelik
-düzenlemeler yapmak,
+h) Yurt içi fuarlara ilişkin düzenlemeler yapmak,
 
-h) Yurt
-içi fuarlara ilişkin düzenlemeler yapmak,
+ı) Merkezi Sicil Kayıt Sistemini, Hal Kayıt Sistemini ve Perakende
+Bilgi Sistemini kurmak, işletmek, bu sistemlerin diğer kamu kurum ve
+kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşları nezdinde tutulan
+kayıt sistemleriyle bağlanmasına ilişkin çalışmalar yapmak ve gerektiğinde bu
+sistemleri söz konusu kurum ve kuruluşların erişimine açmak ve bu sistemlerce
+üretilen istatistiki bilgileri derlemek ve yayımlamak,
 
-ı)
-Merkezi Sicil Kayıt Sistemini, Hal Kayıt Sistemini ve Perakende Bilgi Sistemini
-kurmak, işletmek, bu sistemlerin diğer kamu kurum ve kuruluşları ile kamu
-kurumu niteliğindeki meslek kuruluşları nezdinde tutulan kayıt sistemleriyle
-bağlanmasına ilişkin çalışmalar yapmak ve gerektiğinde bu sistemleri söz konusu
-kurum ve kuruluşların erişimine açmak ve bu sistemlerce üretilen istatistiki
-bilgileri derlemek ve yayımlamak,
-
-i)
-Lüzumu halinde, ticari faaliyetlere ya da bu ticari faaliyetleri yürütenlere
-yönelik düzenlemeler yapmak ve bunların uygulanmasını sağlamak,
+i) Lüzumu halinde, ticari faaliyetlere ya da bu ticari
+faaliyetleri yürütenlere yönelik düzenlemeler yapmak ve bunların uygulanmasını
+sağlamak,
 
 j)
-(Ek:RG-6/2/2021-31387-CK-70/22
-md.)
-Salgın hastalık ve doğal afet dönemlerinde yaşanan ekonomik
-durgunlukların ticari işletmeler üzerindeki etkilerinin azaltılması amacıyla
-teşvik ve destekler vermek,
+(Ek:RG-6/2/2021-31387-CK-70/22 md.)
+Salgın hastalık ve
+doğal afet dönemlerinde yaşanan ekonomik durgunlukların ticari işletmeler
+üzerindeki etkilerinin azaltılması amacıyla teşvik ve destekler vermek,
 
-k) Görev
-ve yetki alanına giren konularda gerekli inceleme ve araştırmaları yapmak veya
-yaptırmak,
+k) Görev ve yetki alanına giren konularda gerekli inceleme ve
+araştırmaları yapmak veya yaptırmak,
 
 l)
 Bakan tarafından verilen diğer görevleri yapmak.
 
-Gümrükler
-Genel Müdürlüğü
+Gümrükler Genel Müdürlüğü
 
-MADDE
-447- (Başlığı ile Birlikte Değişik:RG-10/1/2019-30651-CK-27/75 md.)
+MADDE 447- (Başlığı ile Birlikte Değişik:RG-10/1/2019-30651-CK-27/75
+md.)
 
-(1)
-Gümrükler Genel Müdürlüğünün görev ve yetkileri şunlardır:
+(1) Gümrükler Genel Müdürlüğünün görev ve yetkileri şunlardır:
 [212]
 
-a)
-Gümrük mevzuatı ve anlaşmalarına uygun olarak uygulamaların gerçekleşmesini
+a) Gümrük mevzuatı ve anlaşmalarına uygun olarak uygulamaların
+gerçekleşmesini sağlamak,
+
+b) Ulusal ve uluslararası mevzuat hükümlerine göre TIR, Transit ve
+Konteyner işlemlerini yürütmek,
+
+c) Türk Gümrük Tarife Cetvelini, eşyanın menşeini, gümrük
+kıymetini, gümrük rejim ve formalitelerini taraf olunan anlaşmalara ve
+uluslararası uygulamalara uygun olarak düzenlemek ve uygulanmasını sağlamak,
+
+ç) Gümrük vergileri ile gümrüklerce tahsil edilen diğer vergi, fon
+ve mali yükleri tahakkuk ettirmek ve tahsil etmek, eksik veya fazla tahsilat ve
+tecil ile ilgili işlemleri yapmak, (…) vergi ve cezalarla ilgili geri verme ve
+kaldırma işlemlerini yürütmek,
+
+d) Dahilde işleme, hariçte işleme, gümrük kontrolü altında işleme,
+geçici ithalat ve antrepo gümrük rejimleriyle ilgili taraf olduğumuz
+uluslararası anlaşmalar ve gümrük mevzuatı çerçevesinde düzenleme yapmak, izin
+vermek ve uygulamanın yürütülmesini sağlamak,
+
+e) Serbest dolaşıma giriş, ihracat, yeniden ihracat, imha, gümrüğe
+terk işlemlerinin uygulanmasını sağlamak ve serbest bölgeler, lojistik dış
+ticaret bölgeleri, dış ticaret merkezlerindeki gümrük işlemlerini yürütmek,
+
+f) Gümrük rejimleri ve işlemlerinin kolaylaştırılmasına ilişkin
+düzenlemeleri yapmak ve bunlarla ilgili işlemleri yürütmek,
+
+g) Diğer birimlerden iletilen risk değerlendirmesi sonuçlarına ve
+ilgili rejim gereklerine göre eşyanın muayene işlemlerini yürütmek,
+
+ğ) Gümrük rejimleri ve gümrükçe onaylanmış işlem ve kullanımların
+elektronik ortamda yürütülmesine ilişkin politika geliştirmek, düzenleme
+yapmak, bunları uygulamak,
+
+h) Gümrüksüz satış mağazaları ile ilgili işlemleri yürütmek,
+
+ı) Geri gelen eşya ile ilgili ihracat rejimi kararlarının
+uygulanmasını sağlamak, çift kullanımlı eşya ve ihracat kontrollerine ilişkin
+görevleri yapmak,
+
+i) Dış ticaret mevzuatı ve sair mevzuatın gümrükle ilgili
+hükümlerinin uygulanmasına ilişkin usul ve esasları belirlemek ve uygulanmasını
 sağlamak,
 
-b)
-Ulusal ve uluslararası mevzuat hükümlerine göre TIR, Transit ve Konteyner
-işlemlerini yürütmek,
-
-c) Türk
-Gümrük Tarife Cetvelini, eşyanın menşeini, gümrük kıymetini, gümrük rejim ve
-formalitelerini taraf olunan anlaşmalara ve uluslararası uygulamalara uygun
-olarak düzenlemek ve uygulanmasını sağlamak,
-
-ç)
-Gümrük vergileri ile gümrüklerce tahsil edilen diğer vergi, fon ve mali yükleri
-tahakkuk ettirmek ve tahsil etmek, eksik veya fazla tahsilat ve tecil ile
-ilgili işlemleri yapmak, (…) vergi ve cezalarla ilgili geri verme ve kaldırma
-işlemlerini yürütmek,
-
-d)
-Dahilde işleme, hariçte işleme, gümrük kontrolü altında işleme, geçici ithalat
-ve antrepo gümrük rejimleriyle ilgili taraf olduğumuz uluslararası anlaşmalar
-ve gümrük mevzuatı çerçevesinde düzenleme yapmak, izin vermek ve uygulamanın
-yürütülmesini sağlamak,
-
-e)
-Serbest dolaşıma giriş, ihracat, yeniden ihracat, imha, gümrüğe terk
-işlemlerinin uygulanmasını sağlamak ve serbest bölgeler, lojistik dış ticaret
-bölgeleri, dış ticaret merkezlerindeki gümrük işlemlerini yürütmek,
-
-f)
-Gümrük rejimleri ve işlemlerinin kolaylaştırılmasına ilişkin düzenlemeleri
-yapmak ve bunlarla ilgili işlemleri yürütmek,
-
-g) Diğer
-birimlerden iletilen risk değerlendirmesi sonuçlarına ve ilgili rejim
-gereklerine göre eşyanın muayene işlemlerini yürütmek,
-
-ğ)
-Gümrük rejimleri ve gümrükçe onaylanmış işlem ve kullanımların elektronik
-ortamda yürütülmesine ilişkin politika geliştirmek, düzenleme yapmak, bunları
-uygulamak,
-
-h)
-Gümrüksüz satış mağazaları ile ilgili işlemleri yürütmek,
-
-ı) Geri
-gelen eşya ile ilgili ihracat rejimi kararlarının uygulanmasını sağlamak, çift
-kullanımlı eşya ve ihracat kontrollerine ilişkin görevleri yapmak,
-
-i) Dış
-ticaret mevzuatı ve sair mevzuatın gümrükle ilgili hükümlerinin uygulanmasına
-ilişkin usul ve esasları belirlemek ve uygulanmasını sağlamak,
-
-j) Sınır
-ve kıyı ticareti ve münasebetleri ile sınır ticaret merkezlerinden yapılacak
-ticarete ilişkin gümrük işlemlerinin yapılmasını sağlamak,
-
-k) Yolcu
-beraberi, posta ve hızlı kargo taşımacılığı yoluyla gelen ve giden eşya ile
-bunlarla ilgili elektronik ticarete konu eşyanın gümrük işlemlerinin yürütülmesini
+j) Sınır ve kıyı ticareti ve münasebetleri ile sınır ticaret
+merkezlerinden yapılacak ticarete ilişkin gümrük işlemlerinin yapılmasını
 sağlamak,
+
+k) Yolcu beraberi, posta ve hızlı kargo taşımacılığı yoluyla gelen
+ve giden eşya ile bunlarla ilgili elektronik ticarete konu eşyanın gümrük
+işlemlerinin yürütülmesini sağlamak,
 
 l)
-(Değişik:RG-7/7/2021-31534-C.K-79/5
-md.)
-Bakanlıkça açılıp işletilecekler hariç olmak üzere; geçici depolama
-yerleri ve antrepoların açılıp işletilmesine ilişkin tüm işlemleri yapmak,
+(Değişik:RG-7/7/2021-31534-C.K-79/5 md.)
+Bakanlıkça
+açılıp işletilecekler hariç olmak üzere; geçici depolama yerleri ve
+antrepoların açılıp işletilmesine ilişkin tüm işlemleri yapmak,
 
-m)
-Gümrük muafiyetine ilişkin işlemleri yapmak,
+m) Gümrük muafiyetine ilişkin işlemleri yapmak,
 
-n) Basitleştirilmiş
-usul uygulamalarına ilişkin düzenlemeleri yapmak ve işlemleri yürütmek,
+n) Basitleştirilmiş usul uygulamalarına ilişkin düzenlemeleri
+yapmak ve işlemleri yürütmek,
 
-o)
-Teşvik mevzuatının gümrük işlemleriyle ilgili hükümlerinin yürütülmesini
-sağlamak,
+o) Teşvik mevzuatının gümrük işlemleriyle ilgili hükümlerinin
+yürütülmesini sağlamak,
 
 ö)
-(Değişik:RG-7/7/2021-31534-C.K-79/5
-md.)
-Gümrük laboratuvarları kurmak, bunların işleyişleri hakkında
-politikalar geliştirmek, bunları uygulamak; tahlil metotlarını hazırlamak ve
-çalışmalarını düzenlemek,
+(Değişik:RG-7/7/2021-31534-C.K-79/5 md.)
+Gümrük
+laboratuvarları kurmak, bunların işleyişleri hakkında politikalar geliştirmek,
+bunları uygulamak; tahlil metotlarını hazırlamak ve çalışmalarını düzenlemek,
 
 p)
-(Mülga:RG-7/7/2021-31534-C.K-79/5
-md.)
+(Mülga:RG-7/7/2021-31534-C.K-79/5 md.)
 
-r)
-Gümrüklerce alınan vergi, ceza ve benzeri mali yüklere ilişkin uzlaşma usul ve
-esaslarını belirlemek ve uygulamayı yürütmek,
+r) Gümrüklerce alınan vergi, ceza ve benzeri mali yüklere ilişkin
+uzlaşma usul ve esaslarını belirlemek ve uygulamayı yürütmek,
 
-s) Taşra
-gümrük idarelerinin kuruluş ve işleyişi hakkında politikalar geliştirmek,
-bunları uygulamak ve bu alanda eşgüdümü sağlamak,
+s) Taşra gümrük idarelerinin kuruluş ve işleyişi hakkında
+politikalar geliştirmek, bunları uygulamak ve bu alanda eşgüdümü sağlamak,
 
 ş)
-(Ek:RG-7/7/2021-31534-C.K-79/5
-md.)
-Gümrük müşaviri ve yardımcıları ile yetkilendirilmiş gümrük
-müşavirlerine ilişkin iş ve işlemleri yürütmek,
+(Ek:RG-7/7/2021-31534-C.K-79/5 md.)
+Gümrük müşaviri ve
+yardımcıları ile yetkilendirilmiş gümrük müşavirlerine ilişkin iş ve işlemleri
+yürütmek,
 
 t)
-(Ek:RG-7/7/2021-31534-C.K-79/5
-md.)
-Gümrük işlemlerine ait yazılı veya elektronik ortamdaki belgelerin,
-kanuni süreler içinde muhafaza edilmesini ve bu sürelerden sonra usulüne göre
-imha edilmesini sağlamak,
+(Ek:RG-7/7/2021-31534-C.K-79/5 md.)
+Gümrük işlemlerine
+ait yazılı veya elektronik ortamdaki belgelerin, kanuni süreler içinde muhafaza
+edilmesini ve bu sürelerden sonra usulüne göre imha edilmesini sağlamak,
 
-u) Bakan
-tarafından verilen diğer görevleri yapmak.
+u) Bakan tarafından verilen diğer görevleri yapmak.
 
-Uluslararası
-Anlaşmalar ve Avrupa Birliği Genel Müdürlüğü
+Uluslararası Anlaşmalar ve Avrupa Birliği Genel Müdürlüğü
 
-MADDE
-448- (Başlığı ile Birlikte Değişik:RG-10/1/2019-30651-CK-27/76 md.)
+MADDE 448- (Başlığı ile Birlikte
+Değişik:RG-10/1/2019-30651-CK-27/76 md.)
 
-(1) Uluslararası Anlaşmalar ve Avrupa Birliği Genel
-Müdürlüğünün görev ve yetkileri şunlardır:
+(1) Uluslararası Anlaşmalar ve Avrupa Birliği
+Genel Müdürlüğünün görev ve yetkileri şunlardır:
 
-a)
-Bakanlığın görev alanına giren konularda; serbest ticaret anlaşmaları, tercihli
-ticaret anlaşmaları, ticari, sınai, teknik ve gümrük işbirliği anlaşmaları ve
-ortaklık anlaşmaları başta olmak üzere, mal ve hizmet ticareti, yatırımlar,
-ticaretle bağlantılı fikri mülkiyet hakları ile kamu alımlarına ilişkin ikili,
-bölgesel, çoklu ve çok taraflı ekonomik ve ticari her türlü anlaşmayı,
-gerektiğinde yurtdışında da koordinasyon sağlayarak ilgili bakanlık ve kuruluşlarla
-işbirliği halinde hazırlamak, müzakerelerini yürütmek, imzalamak, uygulanması
-ile ilgili mevzuatı hazırlamak, yürürlüğe koymak ve uygulanmalarını izlemek ve
-sağlamak,
+a) Bakanlığın görev alanına giren konularda; serbest ticaret
+anlaşmaları, tercihli ticaret anlaşmaları, ticari, sınai, teknik ve gümrük
+işbirliği anlaşmaları ve ortaklık anlaşmaları başta olmak üzere, mal ve hizmet
+ticareti, yatırımlar, ticaretle bağlantılı fikri mülkiyet hakları ile kamu
+alımlarına ilişkin ikili, bölgesel, çoklu ve çok taraflı ekonomik ve ticari her
+türlü anlaşmayı, gerektiğinde yurtdışında da koordinasyon sağlayarak ilgili
+bakanlık ve kuruluşlarla işbirliği halinde hazırlamak, müzakerelerini yürütmek,
+imzalamak, uygulanması ile ilgili mevzuatı hazırlamak, yürürlüğe koymak ve
+uygulanmalarını izlemek ve sağlamak,
 
-b)
-Uluslararası ikili ticari ve ekonomik işbirliği faaliyetlerini Karma Ekonomik
-Komisyonu, Ortak Komite, Ortaklık Konseyi ve benzeri platformlar vasıtasıyla,
-ilgili kurumlarla koordinasyon halinde yürütmek, izlemek ve gerekli tedbirleri
-almak, ülkemizin zikredilen nitelikte anlaşması bulunmayan ülkelerle ticari,
-ekonomik ve gümrük işbirliğini geliştirmek üzere gerekli tedbirleri almak ve
-anlaşmaları imzalamak,
+b) Uluslararası ikili ticari ve ekonomik işbirliği faaliyetlerini
+Karma Ekonomik Komisyonu, Ortak Komite, Ortaklık Konseyi ve benzeri platformlar
+vasıtasıyla, ilgili kurumlarla koordinasyon halinde yürütmek, izlemek ve
+gerekli tedbirleri almak, ülkemizin zikredilen nitelikte anlaşması bulunmayan
+ülkelerle ticari, ekonomik ve gümrük işbirliğini geliştirmek üzere gerekli
+tedbirleri almak ve anlaşmaları imzalamak,
 
-c)
-Türkiye’nin ticari ve ekonomik konularda bölgesel ve çok taraflı örgütlerle
-ilişkilerinde koordinasyonu ve işbirliğini sağlamak, ticari, ekonomik ve gümrük
-anlaşmaları ile ortak program ve projeleri hazırlamak, müzakere etmek ve
-uygulanmasını sağlamak,
+c) Türkiye’nin ticari ve ekonomik konularda bölgesel ve çok
+taraflı örgütlerle ilişkilerinde koordinasyonu ve işbirliğini sağlamak, ticari,
+ekonomik ve gümrük anlaşmaları ile ortak program ve projeleri hazırlamak,
+müzakere etmek ve uygulanmasını sağlamak,
 
-ç) Dünya
-Ticaret Örgütü ve Dünya Gümrük Örgütüne üyeliklerimiz çerçevesinde hak ve
-yükümlülüklerimizin takibini yapmak, ülke pozisyonunu belirlemek ve bu örgütler
-bünyesindeki müzakerelerde ülkemizi temsil etmek,
+ç) Dünya Ticaret Örgütü ve Dünya Gümrük Örgütüne üyeliklerimiz
+çerçevesinde hak ve yükümlülüklerimizin takibini yapmak, ülke pozisyonunu
+belirlemek ve bu örgütler bünyesindeki müzakerelerde ülkemizi temsil etmek,
 
-d)
-Bakanlığın görev ve faaliyet alanına giren konularda Avrupa Birliği ile
-ilişkilerin, kalkınma planları ve yıllık programlarda öngörülen hedefler
-doğrultusunda yürütülmesini sağlamak,
+d) Bakanlığın görev ve faaliyet alanına giren konularda Avrupa
+Birliği ile ilişkilerin, kalkınma planları ve yıllık programlarda öngörülen
+hedefler doğrultusunda yürütülmesini sağlamak,
 
-e)
-Avrupa Birliğine yönelik olarak Cumhurbaşkanınca belirlenen politikalar
-çerçevesinde, ekonomik ve ticari ilişkilerde kısa, orta ve uzun vadede
-uygulanacak politikaların saptanması için gerekli çalışmaları yapmak ve bu
-konularda uygulama ile ilgili tedbirlerin alınmasını sağlamak ve öneriler
+e) Avrupa Birliğine yönelik olarak Cumhurbaşkanınca belirlenen
+politikalar çerçevesinde, ekonomik ve ticari ilişkilerde kısa, orta ve uzun
+vadede uygulanacak politikaların saptanması için gerekli çalışmaları yapmak ve
+bu konularda uygulama ile ilgili tedbirlerin alınmasını sağlamak ve öneriler
 hazırlamak,
 
-f)
-Bakanlığın görev ve faaliyet alanına giren konularda, Gümrük Birliği başta
-olmak üzere, Avrupa Birliği ile müzakerelere ilişkin gerekli hazırlıkları
-yapmak, Avrupa Birliği organları ile gerekli temas ve toplantıları yapmak,
-alınan kararlarla alakalı olarak gerekli uygulama çalışmalarını yerine
+f) Bakanlığın görev ve faaliyet alanına giren konularda, Gümrük
+Birliği başta olmak üzere, Avrupa Birliği ile müzakerelere ilişkin gerekli
+hazırlıkları yapmak, Avrupa Birliği organları ile gerekli temas ve toplantıları
+yapmak, alınan kararlarla alakalı olarak gerekli uygulama çalışmalarını yerine
 getirmek, ortaklık organların çalışmalarının koordinasyonunu sağlamak,
 
-g)
-Bakanlığın görev ve faaliyet alanına giren konularda Avrupa Birliği ile Türkiye
-arasında akdedilen anlaşmalar ile anlaşmaların ek ve protokollerinde yer alan
-hususların takibi ve uygulanmasını sağlamak, bu alanlarda Avrupa Birliği
-müktesebatına uyum çalışmalarını koordine etmek, Bakanlığın Avrupa Birliği
-kaynaklı program ve projelerini hazırlamak, yürütmek ve gerekli koordinasyonu
-sağlamak,
+g) Bakanlığın görev ve faaliyet alanına giren konularda Avrupa
+Birliği ile Türkiye arasında akdedilen anlaşmalar ile anlaşmaların ek ve
+protokollerinde yer alan hususların takibi ve uygulanmasını sağlamak, bu
+alanlarda Avrupa Birliği müktesebatına uyum çalışmalarını koordine etmek,
+Bakanlığın Avrupa Birliği kaynaklı program ve projelerini hazırlamak, yürütmek
+ve gerekli koordinasyonu sağlamak,
 
-ğ)
-Türkiye’nin gümrüklerle ilgili uluslararası anlaşma, protokol ve sözleşmelere
-katılımına dair Bakanlık görüşünü hazırlamak, koordinasyonunu yapmak, müzakere
-etmek ve uygulanmasını sağlamak,
+ğ) Türkiye’nin gümrüklerle ilgili uluslararası anlaşma, protokol
+ve sözleşmelere katılımına dair Bakanlık görüşünü hazırlamak, koordinasyonunu
+yapmak, müzakere etmek ve uygulanmasını sağlamak,
 
-h)
-Avrupa Birliği ile hizmet ticareti alanında yapılan müzakerelere ilişkin
-politikaların genel dış ticaret politikası ile uyumlu şekilde saptanması için
-gerekli çalışmaları yürütmek, müzakereleri yapmak ve gerektiğinde anlaşmalar
-hazırlamak,
+h) Avrupa Birliği ile hizmet ticareti alanında yapılan
+müzakerelere ilişkin politikaların genel dış ticaret politikası ile uyumlu
+şekilde saptanması için gerekli çalışmaları yürütmek, müzakereleri yapmak ve
+gerektiğinde anlaşmalar hazırlamak,
 
-ı) Başta
-Avrupa Birliği ile Türkiye arasındaki Gümrük Birliği olmak üzere ikili, çoklu
-ve çok taraflı ticari ve ekonomik anlaşmalara ilişkin pazara giriş çalışmaları
-yapmak, bu anlaşmaların etkilerini değerlendirmek üzere gerektiğinde diğer
-kuruluşlarla ortak araştırmalar yapmak ve bu konulardaki önerileri değerlendirmek,
+ı) Başta Avrupa Birliği ile Türkiye arasındaki Gümrük Birliği olmak
+üzere ikili, çoklu ve çok taraflı ticari ve ekonomik anlaşmalara ilişkin pazara
+giriş çalışmaları yapmak, bu anlaşmaların etkilerini değerlendirmek üzere
+gerektiğinde diğer kuruluşlarla ortak araştırmalar yapmak ve bu konulardaki
+önerileri değerlendirmek,
 
-i)
-Bakanlığın görev alanına giren konular ile ilgili olarak uluslararası
-kuruluşlar nezdinde çalışmalara katılmak ve gerektiğinde ilgili bakanlık ve
-kuruluşlarla koordinasyonu sağlamak,
+i) Bakanlığın görev alanına giren konular ile ilgili olarak
+uluslararası kuruluşlar nezdinde çalışmalara katılmak ve gerektiğinde ilgili
+bakanlık ve kuruluşlarla koordinasyonu sağlamak,
 
-j)
-Bakanlığın faaliyet alanına giren konulara ilişkin uluslararası örgütler ve
-ikili, çoklu ve çok taraflı anlaşmalar nezdinde ortaya çıkabilecek
+j) Bakanlığın faaliyet alanına giren konulara ilişkin uluslararası
+örgütler ve ikili, çoklu ve çok taraflı anlaşmalar nezdinde ortaya çıkabilecek
 anlaşmazlıklarda, Türkiye aleyhine açılabilecek veya Türkiye’nin açabileceği
 davalarda, ülkemiz menfaatlerini ilgili uluslararası platformlarda savunmak
 üzere gerekli önlemleri almak, ülkemizi temsil etmek, ihraç ürünlerimize veya
@@ -22332,171 +22035,146 @@ davalarda, ülkemiz menfaatlerini ilgili uluslararası platformlarda savunmak
 iyileştirilmesine yönelik çalışmalarda bulunmak ve bu alanlarda gerektiğinde
 hizmet alımı yapmak ve koordinasyonu sağlamak,
 
-k)
-Uluslararası mal ve hizmet ticareti ile uluslararası yatırımlar konusunda Türk
-şirketlerinin yabancı devletler ve uluslararası kuruluşlar karşısındaki hak ve
-menfaatlerinin korunmasına yönelik tedbirler almak ve gerektiğinde bunların
-hukuki yöntemlerle korunmasına destek sağlamak,
+k) Uluslararası mal ve hizmet ticareti ile uluslararası yatırımlar
+konusunda Türk şirketlerinin yabancı devletler ve uluslararası kuruluşlar
+karşısındaki hak ve menfaatlerinin korunmasına yönelik tedbirler almak ve
+gerektiğinde bunların hukuki yöntemlerle korunmasına destek sağlamak,
 
-l)
-Bakanlığın görev alanına giren dış temaslarla ilgili protokol faaliyetlerini
-düzenlemek ve yürütmek,
+l) Bakanlığın görev alanına giren dış temaslarla ilgili protokol
+faaliyetlerini düzenlemek ve yürütmek,
 
-m) Bakan
-tarafından verilen diğer görevleri yapmak.
+m) Bakan tarafından verilen diğer görevleri yapmak.
 
-Uluslararası
-Hizmet Ticareti Genel Müdürlüğü
+Uluslararası Hizmet Ticareti Genel Müdürlüğü
 
-MADDE
-449- (Başlığı ile Birlikte Değişik:RG-7/7/2021-31534-C.K-79/6 md.)
+MADDE 449- (Başlığı ile Birlikte
+Değişik:RG-7/7/2021-31534-C.K-79/6 md.)
 
-(1)
-Uluslararası Hizmet Ticareti Genel Müdürlüğünün görev ve yetkileri şunlardır:
+(1) Uluslararası Hizmet Ticareti Genel Müdürlüğünün görev ve
+yetkileri şunlardır:
 
-a)
-Uluslararası hizmet ticaretinin ülke ekonomisi yararına geliştirilmesini ve
-desteklenmesini sağlamak, bu alana yönelik küresel gelişmeleri takip ederek
-sektörler ve ülkeler bazında gerekli çalışmaları yapmak ve yurtdışı
-müteahhitlik dâhil uluslararası hizmet ticaretine ilişkin politikaların
-uygulanmasında ilgili kurum ve kuruluşlar arasında koordinasyonu sağlamak ve
-gerekli her türlü tedbiri almak,
+a) Uluslararası hizmet ticaretinin ülke ekonomisi yararına
+geliştirilmesini ve desteklenmesini sağlamak, bu alana yönelik küresel
+gelişmeleri takip ederek sektörler ve ülkeler bazında gerekli çalışmaları
+yapmak ve yurtdışı müteahhitlik dâhil uluslararası hizmet ticaretine ilişkin
+politikaların uygulanmasında ilgili kurum ve kuruluşlar arasında koordinasyonu
+sağlamak ve gerekli her türlü tedbiri almak,
 
-b)
-Uluslararası hizmet ticaretine yönelik Devlet destekleri de dâhil ilgili
-mevzuatı hazırlamak, uygulamak, teşvik belgelerini düzenlemek, ilgili sektör ve
-ülke politikalarına ilişkin esasların belirlenmesi amacıyla çalışmalar yapmak,
-diğer kurum ve kuruluşlar eliyle uygulanmasını sağlamak, uygulamayı takip etmek
-ve değerlendirerek gerekli tedbirleri almak, uygulamada çıkan ihtilaflarda
-ilgili kurum ve kuruluşlara görüş vermek, teşvik belgesi şart ve niteliklerine
-aykırı davrananlara gerekli müeyyideleri uygulamak,
+b) Uluslararası hizmet ticaretine yönelik Devlet destekleri de
+dâhil ilgili mevzuatı hazırlamak, uygulamak, teşvik belgelerini düzenlemek,
+ilgili sektör ve ülke politikalarına ilişkin esasların belirlenmesi amacıyla
+çalışmalar yapmak, diğer kurum ve kuruluşlar eliyle uygulanmasını sağlamak,
+uygulamayı takip etmek ve değerlendirerek gerekli tedbirleri almak, uygulamada
+çıkan ihtilaflarda ilgili kurum ve kuruluşlara görüş vermek, teşvik belgesi
+şart ve niteliklerine aykırı davrananlara gerekli müeyyideleri uygulamak,
 
-c)
-Uluslararası hizmet ticaretine ilişkin hizmet sektörleri kapsamında öne çıkan
-pazarları izlemek, bu pazarlarla ilgili ihracatçıları bilgilendirmek,
-ihracatçıları potansiyel hizmet alanlarına ve pazarlara yönlendirmek üzere
-gerekli düzenlemeleri yapmak, hizmet ihracatçılarına yönelik olarak pazar ve
-sektör fırsatları konusunda eğitimler düzenlemek,
+c) Uluslararası hizmet ticaretine ilişkin hizmet sektörleri
+kapsamında öne çıkan pazarları izlemek, bu pazarlarla ilgili ihracatçıları
+bilgilendirmek, ihracatçıları potansiyel hizmet alanlarına ve pazarlara
+yönlendirmek üzere gerekli düzenlemeleri yapmak, hizmet ihracatçılarına yönelik
+olarak pazar ve sektör fırsatları konusunda eğitimler düzenlemek,
 
-ç)
-Uluslararası hizmet ticaretinin geliştirilmesini teminen yurtiçinde ve
-yurtdışında ticaret ve alım heyetleri ile yurtdışı fuar ve sergi düzenlenmesine
-ilişkin esasları belirlemek,
+ç) Uluslararası hizmet ticaretinin geliştirilmesini teminen
+yurtiçinde ve yurtdışında ticaret ve alım heyetleri ile yurtdışı fuar ve sergi
+düzenlenmesine ilişkin esasları belirlemek,
 
-d)
-Yurtdışı pazarlarda Türkiye’nin hizmet ihracatına yönelik bilgi düzeyinin ve
-algının güçlendirilmesi ve pazarlarımızın çeşitlendirilmesi amacıyla düzenlenen
+d) Yurtdışı pazarlarda Türkiye’nin hizmet ihracatına yönelik bilgi
+düzeyinin ve algının güçlendirilmesi ve pazarlarımızın çeşitlendirilmesi
+amacıyla düzenlenen uluslararası EXPO, fuar, sergi, ticaret ve alım heyeti,
+kongre, konferans, tanıtım organizasyonu, festival, seminer ve benzeri
+organizasyonlarda hizmet sektörlerinin tanıtılmasına yönelik yapılacak
+faaliyetleri planlamak ve organize etmek, tanıtıma yönelik diğer kurum ve
+kuruluşlarla ilgili çalışmaları takip ve koordine etmek,
+
+e) Uluslararası hizmet ticaretinin geliştirilmesi amacıyla
 uluslararası EXPO, fuar, sergi, ticaret ve alım heyeti, kongre, konferans,
-tanıtım organizasyonu, festival, seminer ve benzeri organizasyonlarda hizmet
-sektörlerinin tanıtılmasına yönelik yapılacak faaliyetleri planlamak ve
-organize etmek, tanıtıma yönelik diğer kurum ve kuruluşlarla ilgili çalışmaları
-takip ve koordine etmek,
+tanıtım organizasyonu, festival, seminer ve benzeri programları düzenlemek veya
+düzenlettirmek; bu programlara yönelik sponsorluk, reklam, tanıtım,
+danışmanlık, organizasyon ve benzeri faaliyetlere ilişkin destek programlarını
+hazırlamak, uygulamak veya uygulanmasını sağlamak,
 
-e)
-Uluslararası hizmet ticaretinin geliştirilmesi amacıyla uluslararası EXPO,
-fuar, sergi, ticaret ve alım heyeti, kongre, konferans, tanıtım organizasyonu,
-festival, seminer ve benzeri programları düzenlemek veya düzenlettirmek; bu
-programlara yönelik sponsorluk, reklam, tanıtım, danışmanlık, organizasyon ve
-benzeri faaliyetlere ilişkin destek programlarını hazırlamak, uygulamak veya
+f) Yurtdışı müteahhitlik ile teknik müşavirlik hizmetlerinin
+geliştirilmesini sağlamak, ilgili kurum ve kuruluşları koordine etmek, bu
+kapsamda gerekli mevzuatı ilgili kurum ve kuruluşlarla işbirliği halinde
+uygulamak,
+
+g) Yurtdışında lojistik merkezlerinin kurulması, yönetilmesi,
+işletilmesi ile ilgili ilke ve politikaların tespiti konusunda çalışmalar
+yapmak, araştırma, planlama ve koordinasyon faaliyetlerini yürütmek, destek
+programlarını hazırlamak, uygulamak ve uygulanmasını sağlamak,
+
+ğ) Dış pazarlarda uluslararası hizmet ticareti ile ilgili olarak
+karşılaşılan sorunlar ile diğer ülkelerce hizmet ihracatımıza karşı uygulanan
+kısıtlayıcı tedbirler ve diğer ticaret engellerinin tespitine yönelik
+çalışmalar yapmak, bu engellere ilişkin olarak özel sektör ile ilgili kamu
+kurum ve kuruluşlarını bilgilendirmek, söz konusu engellerin ortadan
+kaldırılmasına veya iyileştirilmesine yönelik çalışmalar yapmak ve bu amaçla
+ilgili kurum ve kuruluşlar arasında koordinasyonu sağlamak,
+
+h) Uluslararası hizmet ticaretinin desteklenmesine ve hizmetlerin
+ülke ve pazarlarının çeşitlendirilmesini sağlamaya yönelik markalaşma ve
+kümelenme faaliyetleri, Ar-Ge ve teknoloji geliştirme, yurtdışı pazarlara
+giriş, uluslararası fuarlara katılım ve benzeri her türlü destek programlarını
+hazırlamak, uygulamak ve uygulanmasını sağlamak,
+
+ı) Uluslararası hizmet ticaretine ilişkin olarak firma ve sektör
+kuruluşlarının yabancı devletler ve uluslararası kuruluşlar karşısındaki hak ve
+menfaatlerini korumak,
+
+i) Yurtdışında yapılacak yatırımların planlanması, izlenmesi ve
+yönlendirilmesine yönelik olarak gerekli tedbirleri almak, sektör ve ülkeler
+bazında çalışmalar yapmak ve bu alanda gerekli mevzuat ile destek programlarını
+hazırlamak, uygulamak, diğer kurum ve kuruluşlar eliyle uygulanmasını sağlamak,
+
+j) Bakan tarafından verilen diğer görevleri yapmak.
+
+(2) Uluslararası ticarete konu olan hizmet sektörleri, yurtdışı
+yatırımlar ile yurtdışı lojistik merkezlerin düzenlenmesi, geliştirilmesi ve
+desteklenmesine ilişkin tedbirler Cumhurbaşkanınca belirlenir.
+
+Serbest Bölgeler Genel Müdürlüğü
+
+MADDE 450- (Başlığı ile Birlikte
+Değişik:RG-7/7/2021-31534-C.K-79/7 md.)
+
+(1) Serbest Bölgeler Genel Müdürlüğünün görev ve yetkileri
+şunlardır:
+
+a) Kalkınma planları ve yıllık programlar çerçevesinde yurtiçi ve
+yurtdışında serbest bölgeler, lojistik serbest bölgeleri, ihtisas serbest
+bölgeleri ve özel bölgelerin kurulması, yönetilmesi, işletilmesi ve
+desteklenmesi ile ilgili ilke ve politikaların tespiti konusunda çalışmalar
+yapmak, araştırma, planlama ve koordinasyon faaliyetlerini yürütmek,
+
+b) 6/6/1985 tarihli ve 3218 sayılı Serbest Bölgeler Kanunu ve buna
+ilişkin mevzuat çerçevesinde düzenlemeler yapmak, bunları uygulamak ve
 uygulanmasını sağlamak,
 
-f)
-Yurtdışı müteahhitlik ile teknik müşavirlik hizmetlerinin geliştirilmesini
-sağlamak, ilgili kurum ve kuruluşları koordine etmek, bu kapsamda gerekli
-mevzuatı ilgili kurum ve kuruluşlarla işbirliği halinde uygulamak,
+c) Serbest bölgelerin sevk ve idaresi ile ilgili iş ve işlemleri
+yürütmek ve yürütülmesini sağlamak,
 
-g)
-Yurtdışında lojistik merkezlerinin kurulması, yönetilmesi, işletilmesi ile
-ilgili ilke ve politikaların tespiti konusunda çalışmalar yapmak, araştırma,
-planlama ve koordinasyon faaliyetlerini yürütmek, destek programlarını
-hazırlamak, uygulamak ve uygulanmasını sağlamak,
+ç) Serbest bölgelerde yapılabilecek üretim, alım-satım, depolama,
+kiralama, montaj-demontaj, bakım-onarım, kıyı bankacılığı, bankacılık,
+sigortacılık, finansal kiralama ve diğer faaliyet konularını belirlemek,
 
-ğ) Dış
-pazarlarda uluslararası hizmet ticareti ile ilgili olarak karşılaşılan sorunlar
-ile diğer ülkelerce hizmet ihracatımıza karşı uygulanan kısıtlayıcı tedbirler
-ve diğer ticaret engellerinin tespitine yönelik çalışmalar yapmak, bu engellere
-ilişkin olarak özel sektör ile ilgili kamu kurum ve kuruluşlarını
-bilgilendirmek, söz konusu engellerin ortadan kaldırılmasına veya
-iyileştirilmesine yönelik çalışmalar yapmak ve bu amaçla ilgili kurum ve
-kuruluşlar arasında koordinasyonu sağlamak,
+d) Serbest bölgelerde faaliyet gösteren gerçek ve tüzel kişilere faaliyet
+ruhsatı vermek, bunların süresini uzatmak veya bunları iptal etmek,
 
-h)
-Uluslararası hizmet ticaretinin desteklenmesine ve hizmetlerin ülke ve
-pazarlarının çeşitlendirilmesini sağlamaya yönelik markalaşma ve kümelenme
-faaliyetleri, Ar-Ge ve teknoloji geliştirme, yurtdışı pazarlara giriş,
-uluslararası fuarlara katılım ve benzeri her türlü destek programlarını
-hazırlamak, uygulamak ve uygulanmasını sağlamak,
+e) Serbest bölgelerin elektrik, su, doğalgaz ve benzeri altyapı
+yatırımlarının yapılması ve işletilmesi ile serbest bölge hizmetlerinin
+görülmesine ilişkin işletme sözleşmelerini akdetmek, feshetmek, bu
+sözleşmelerin süresini belirlemek ve uzatmak,
 
-ı) Uluslararası
-hizmet ticaretine ilişkin olarak firma ve sektör kuruluşlarının yabancı
-devletler ve uluslararası kuruluşlar karşısındaki hak ve menfaatlerini korumak,
+f) Serbest bölge arazi, bina ve tesislerinin kiralanması veya sair
+suretle kullanıma verilmesi ile yıkım ve yeniden inşasına ilişkin usul ve
+esasları belirlemek ve uygulamak,
 
-i)
-Yurtdışında yapılacak yatırımların planlanması, izlenmesi ve yönlendirilmesine
-yönelik olarak gerekli tedbirleri almak, sektör ve ülkeler bazında çalışmalar
-yapmak ve bu alanda gerekli mevzuat ile destek programlarını hazırlamak,
-uygulamak, diğer kurum ve kuruluşlar eliyle uygulanmasını sağlamak,
+g) Serbest bölge işleticileri ile serbest bölgelerde faaliyette
+bulunacak firmalara diğer kurum ve kuruluşlar tarafından sağlanan Devlet
+desteklerinin dışında, serbest bölge destek programlarını hazırlamak, uygulamak
+ve diğer kurum ve kuruluşlar eliyle uygulanmasını sağlamak,
 
-j) Bakan
-tarafından verilen diğer görevleri yapmak.
-
-(2)
-Uluslararası ticarete konu olan hizmet sektörleri, yurtdışı yatırımlar ile
-yurtdışı lojistik merkezlerin düzenlenmesi, geliştirilmesi ve desteklenmesine
-ilişkin tedbirler Cumhurbaşkanınca belirlenir.
-
-Serbest
-Bölgeler Genel Müdürlüğü
-
-MADDE
-450- (Başlığı ile Birlikte Değişik:RG-7/7/2021-31534-C.K-79/7 md.)
-
-(1)
-Serbest Bölgeler Genel Müdürlüğünün görev ve yetkileri şunlardır:
-
-a)
-Kalkınma planları ve yıllık programlar çerçevesinde yurtiçi ve yurtdışında
-serbest bölgeler, lojistik serbest bölgeleri, ihtisas serbest bölgeleri ve özel
-bölgelerin kurulması, yönetilmesi, işletilmesi ve desteklenmesi ile ilgili ilke
-ve politikaların tespiti konusunda çalışmalar yapmak, araştırma, planlama ve
-koordinasyon faaliyetlerini yürütmek,
-
-b)
-6/6/1985 tarihli ve 3218 sayılı Serbest Bölgeler Kanunu ve buna ilişkin mevzuat
-çerçevesinde düzenlemeler yapmak, bunları uygulamak ve uygulanmasını sağlamak,
-
-c)
-Serbest bölgelerin sevk ve idaresi ile ilgili iş ve işlemleri yürütmek ve
-yürütülmesini sağlamak,
-
-ç)
-Serbest bölgelerde yapılabilecek üretim, alım-satım, depolama, kiralama,
-montaj-demontaj, bakım-onarım, kıyı bankacılığı, bankacılık, sigortacılık,
-finansal kiralama ve diğer faaliyet konularını belirlemek,
-
-d)
-Serbest bölgelerde faaliyet gösteren gerçek ve tüzel kişilere faaliyet ruhsatı
-vermek, bunların süresini uzatmak veya bunları iptal etmek,
-
-e)
-Serbest bölgelerin elektrik, su, doğalgaz ve benzeri altyapı yatırımlarının
-yapılması ve işletilmesi ile serbest bölge hizmetlerinin görülmesine ilişkin
-işletme sözleşmelerini akdetmek, feshetmek, bu sözleşmelerin süresini
-belirlemek ve uzatmak,
-
-f)
-Serbest bölge arazi, bina ve tesislerinin kiralanması veya sair suretle
-kullanıma verilmesi ile yıkım ve yeniden inşasına ilişkin usul ve esasları
-belirlemek ve uygulamak,
-
-g)
-Serbest bölge işleticileri ile serbest bölgelerde faaliyette bulunacak
-firmalara diğer kurum ve kuruluşlar tarafından sağlanan Devlet desteklerinin
-dışında, serbest bölge destek programlarını hazırlamak, uygulamak ve diğer
-kurum ve kuruluşlar eliyle uygulanmasını sağlamak,
-
-ğ) Bakan
-tarafından verilen diğer görevleri yapmak.
+ğ) Bakan tarafından verilen diğer görevleri yapmak.
 
 Gümrükler
 Muhafaza Genel Müdürlüğü
@@ -22918,18 +22596,18 @@ gerektirdiği önlemleri almak, politikaları ve ilkeleri belirlemek, kamu bili�
 standartlarına uygun çözümler üretmek
 ,
 
-b)
-Bakanlığın bilgi işlem hizmetlerini yürütmek,
+b) Bakanlığın
+bilgi işlem hizmetlerini yürütmek,
 
-c) Bakanlığın internet sayfaları, elektronik imza ve
-elektronik belge uygulamaları ile ilgili teknik çalışmaları yapmak,
+c) Bakanlığın internet sayfaları, elektronik imza ve elektronik
+belge uygulamaları ile ilgili teknik çalışmaları yapmak,
 
 ç) Bakanlık hizmetleriyle ilgili bilgileri toplamak ve ilgili
 birimlerle işbirliği içinde veri tabanları oluşturmak,
 
-d)
-Bakanlık birimlerince ülke çapında işletilen bilgi işlem sistemlerinin sürekli
-çalışır halde tutulmasını sağlamak,
+d) Bakanlık
+birimlerince ülke çapında işletilen bilgi işlem sistemlerinin sürekli çalışır
+halde tutulmasını sağlamak,
 
 e) Bakanlığın bilişim altyapısının kurulumu, bakımı, ikmali,
 geliştirilmesi ve güncellenmesi ile ilgili işleri yürütmek, haberleşme
@@ -22940,8 +22618,7 @@ almalarını sağlamak,
 f) Bakan tarafından
 verilen diğer görevleri yapmak.
 
-Destek Hizmetleri, Tasfiye İşleri ve Döner Sermaye Genel
-Müdürlüğü
+Destek Hizmetleri, Tasfiye İşleri ve Döner Sermaye Genel Müdürlüğü
 
 MADDE 458/B-
 
@@ -22955,19 +22632,19 @@ Bakanlığın kiralama ve
 satın alma işlerini yürütmek; temizlik, aydınlatma, ısıtma, onarım, taşıma ve
 benzeri hizmetleri yapmak veya yaptırmak,
 
-b) Bakanlığın taşınır ve taşınmazlarına ilişkin işlemleri
-ilgili mevzuat çerçevesinde yürütmek,
+b) Bakanlığın taşınır ve taşınmazlarına ilişkin işlemleri ilgili
+mevzuat çerçevesinde yürütmek,
 
 c) Bakanlığın ihtiyaç duyduğu taşınmazların temin edilmesi,
 projelendirilmesi ve inşa edilmesine yönelik iş ve işlemleri yürütmek,
 protokoller hazırlamak ve bunların yürürlük sürecinin takibini sağlamak,
 
-ç) 8/6/1994 tarihli ve 3996 sayılı Bazı Yatırım ve
-Hizmetlerin Yap-İşlet-Devret Modeli Çerçevesinde Yaptırılması Hakkında Kanun
-hükümleri çerçevesinde sınır kapıları ve gümrük tesislerine ilişkin yatırım ve
-hizmetlerin yap-işlet-devret modeliyle yaptırılmasına yönelik iş ve işlemleri
-yürütmek, yap-işlet-devret sözleşmeleri kapsamında alınan Bakanlık payının
-kullanımına yönelik işlemleri yapmak veya yaptırmak,
+ç) 8/6/1994 tarihli ve 3996 sayılı Bazı Yatırım ve Hizmetlerin
+Yap-İşlet-Devret Modeli Çerçevesinde Yaptırılması Hakkında Kanun hükümleri
+çerçevesinde sınır kapıları ve gümrük tesislerine ilişkin yatırım ve hizmetlerin
+yap-işlet-devret modeliyle yaptırılmasına yönelik iş ve işlemleri yürütmek,
+yap-işlet-devret sözleşmeleri kapsamında alınan Bakanlık payının kullanımına
+yönelik işlemleri yapmak veya yaptırmak,
 
 d) Sosyal tesislere ilişkin iş ve işlemleri yürütmek,
 
@@ -22976,9 +22653,9 @@ faaliyetlerini düzenlemek ve yürütmek,
 
 f) Döner sermaye işletmelerini idari ve mali yönden yönetmek,
 
-g) 4458 sayılı Kanuna göre tasfiye edilecek hale gelen
-eşyanın tasfiyesini yapmak, tasfiyelik eşyanın satışa sunulmasından önce
-özelliklerine göre bakımı, tamiri ve ambalajlamasını yapmak veya yaptırmak,
+g) 4458 sayılı Kanuna göre tasfiye edilecek hale gelen eşyanın
+tasfiyesini yapmak, tasfiyelik eşyanın satışa sunulmasından önce özelliklerine
+göre bakımı, tamiri ve ambalajlamasını yapmak veya yaptırmak,
 
 ğ) Tasfiyelik eşya için depolar, mağazalar ve satış reyonları
 açılmasına ve işletilmesine ilişkin ilke ve standartları belirlemek, bu yerleri
@@ -22995,16 +22672,16 @@ Bakanlığın görev alanına giren konulara ilişkin bilgi ve belgelerin matbu 
 elektronik ortamda alımını, satışını veya bedelsiz dağıtımını yapmak veya
 yaptırmak,
 
-ı) Laboratuvarlarda yapılan tahlillerin ücretlerini tahsil
-etmek ve bu laboratuvarların faaliyetleri için ihtiyaç duyulan tüm giderleri
+ı) Laboratuvarlarda yapılan tahlillerin ücretlerini tahsil etmek
+ve bu laboratuvarların faaliyetleri için ihtiyaç duyulan tüm giderleri
 karşılamak,
 
 i) Kaçak zannı ile yakalanan eşya ve aracın muhafazası için
 konulduğu kamu veya özel depolama yeri ve antrepolar için ücret tarifesi
 belirlemek,
 
-j) Bakanlıkça açılıp işletilecek geçici depolama yerleri
-ve antrepolara ilişkin iş ve işlemleri yürütmek,
+j) Bakanlıkça açılıp işletilecek geçici depolama yerleri ve
+antrepolara ilişkin iş ve işlemleri yürütmek,
 
 k) Gümrük idarelerinin denetimi altındaki alanlarda yükleme,
 boşaltma, nakletme, elleçleme, ambarlama, tartım ve benzeri hizmetleri yapmak
@@ -23061,35 +22738,29 @@ sağlanması amacıyla doğrudan Başkanlığa bağlı olmak ve çalışma usul 
 yönetmelikle belirlenmek üzere grup başkanlıkları kurulur
 .
 
-Strateji
-Geliştirme Başkanlığı
+Strateji Geliştirme Başkanlığı
 
-MADDE
-460- (Başlığı ile Birlikte Değişik:RG-10/1/2019-30651-CK-27/88 md.)
+MADDE 460- (Başlığı ile Birlikte
+Değişik:RG-10/1/2019-30651-CK-27/88 md.)
 
-(1)
-Strateji Geliştirme Başkanlığının görev ve yetkileri şunlardır:
+(1) Strateji Geliştirme Başkanlığının görev ve yetkileri
+şunlardır:
 
-a) 10/12/2003
-tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 22/12/2005 tarihli
-ve 5436 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu ile Bazı Kanun ve Kanun
-Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun 15 inci maddesi,
-Cumhurbaşkanlığı
-kararnameleri ve diğer
-mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen görevleri
-yapmak,
+a) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol
+Kanunu, 22/12/2005 tarihli ve 5436 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu
+ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında
+Kanunun 15 inci maddesi, Cumhurbaşkanlığı
+kararnameleri
+ve diğer mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen
+görevleri yapmak,
 
-b) Bakan
-tarafından verilen diğer görevleri yapmak.
+b) Bakan tarafından verilen diğer görevleri yapmak.
 
-Bilgi
-İşlem Dairesi Başkanlığı
+Bilgi İşlem Dairesi Başkanlığı
 
-MADDE
-461-
+MADDE 461-
 
-(Mülga:RG-7/7/2021-31534-C.K-79/14
-md.)
+(Mülga:RG-7/7/2021-31534-C.K-79/14 md.)
 
 Acil Durumlar ve Savunma Planlaması
 Dairesi Başkanlığı
@@ -25105,9 +24776,11 @@ Bolu
 Bartın, Düzce, Karabük, Kastamonu,
 Sakarya, Zonguldak
 
-BÖLGE LİMAN BAŞKANLIKLARI
+BÖLGE LİMAN
+BAŞKANLIKLARI
 
-(Ek:RG-7/4/2022-31802-CK-98/13 md.)
+(Ek:RG-7/4/2022-31802-CK-98/13
+md.)
 
 SIRA NO
 
@@ -25115,7 +24788,8 @@ ADI
 
 MERKEZİ
 
-BAĞLI LİMAN BAŞKANLIKLARI
+BAĞLI LİMAN
+BAŞKANLIKLARI
 
 1
 
@@ -25241,8 +24915,8 @@ Samsun Bölge Liman Başkanlığı
 
 Samsun
 
-Ayancık, Fatsa, Gerze, İnebolu, Ordu,
-Sinop, Ünye
+Ayancık, Fatsa, Gerze, İnebolu, Ordu, Sinop,
+Ünye
 
 17
 
@@ -25258,8 +24932,8 @@ Trabzon Bölge Liman Başkanlığı
 
 Trabzon
 
-Giresun, Görele, Hopa, Pazar, Rize,
-Sürmene, Tirebolu, Vakfıkebir
+Giresun, Görele, Hopa, Pazar, Rize, Sürmene,
+Tirebolu, Vakfıkebir
 
 19
 
@@ -25281,10 +24955,10 @@ Zonguldak
 
 Amasra, Bartın, Cide
 
-ULUSAL
-DENİZ EMNİYETİ BAŞKANLIĞI
+ULUSAL DENİZ EMNİYETİ BAŞKANLIĞI
 
-(Ek:RG-7/4/2022-31802-CK-98/13 md.)
+(Ek:RG-7/4/2022-31802-CK-98/13
+md.)
 
 SIRA NO
 
@@ -25518,8 +25192,7 @@ d) Taşra teşkilatı ilçe kuruluşlarında:
 
 2) İlçe Müdürlüğü,
 
-3) İhtiyaç bulunan ilçelerde Şube
-Müdürlüğü,
+3) İhtiyaç bulunan ilçelerde Şube Müdürlüğü,
 
 4) Şeflik.
 
@@ -25532,45 +25205,44 @@ veya taşımayan bütün kuruluşlarıdır.
 
 (2)
 
-Dış temsilcilik; diplomatik
-temsilciliklerle konsolosluklardır.
+Dış temsilcilik; diplomatik temsilciliklerle
+konsolosluklardır.
 
 (3)
 
-Diplomatik temsilcilik;
-büyükelçilik, daimi temsilcilik, temsilcilik, elçilik, ortaelçilik,
-büyükelçilik ve elçilik büroları ve daimi maslahatgüzarlıklarıdır.
+Diplomatik temsilcilik; büyükelçilik, daimi temsilcilik,
+temsilcilik, elçilik, ortaelçilik, büyükelçilik ve elçilik büroları ve daimi
+maslahatgüzarlıklarıdır.
 
 (4)
 
-Konsolosluk; başkonsolosluk,
-konsolosluk, muavin konsolosluk, konsolosluk ajanlığı ve büyükelçilik
-konsolosluk şubeleri ile fahri başkonsolosluk ve fahri konsolosluklardır.
+Konsolosluk; başkonsolosluk, konsolosluk, muavin
+konsolosluk, konsolosluk ajanlığı ve büyükelçilik konsolosluk şubeleri ile
+fahri başkonsolosluk ve fahri konsolosluklardır.
 
 (5)
 
-İhtisas birimleri; dış
-temsilciliklerin bünyesinde çalışan ve Dışişleri Bakanlığı dışındaki kamu kurum
-ve kuruluşlarına mensup memur ve diğer görevlilerden meydana gelen birimlerdir.
+İhtisas birimleri; dış temsilciliklerin bünyesinde
+çalışan ve Dışişleri Bakanlığı dışındaki kamu kurum ve kuruluşlarına mensup
+memur ve diğer görevlilerden meydana gelen birimlerdir.
 
 (6)
 
-Dış temsilcilik niteliği taşımayan
-yurtdışı teşkilatı; kamu kurum ve kuruluşlarının dış temsilcilik veya ihtisas
-birimi niteliğini taşımayan yurtdışı teşkilatıdır.
+Dış temsilcilik niteliği taşımayan yurtdışı
+teşkilatı; kamu kurum ve kuruluşlarının dış temsilcilik veya ihtisas birimi
+niteliğini taşımayan yurtdışı teşkilatıdır.
 
 (7)
 
-Misyon şefi; diplomatik
-temsilciliklerin, büyükelçi, daimi temsilci, temsilci, elçi, ortaelçi,
-maslahatgüzar unvanlarından birini taşıyan en üst yöneticisidir.
+Misyon şefi; diplomatik temsilciliklerin,
+büyükelçi, daimi temsilci, temsilci, elçi, ortaelçi, maslahatgüzar unvanlarından
+birini taşıyan en üst yöneticisidir.
 
 (8)
 
-Konsolosluk şefi;
-konsoloslukların, başkonsolos, konsolos, muavin konsolos, konsolosluk ajanı,
-fahri başkonsolos, fahri konsolos unvanlarından birini taşıyan en üst
-yöneticisidir.
+Konsolosluk şefi; konsoloslukların, başkonsolos,
+konsolos, muavin konsolos, konsolosluk ajanı, fahri başkonsolos, fahri konsolos
+unvanlarından birini taşıyan en üst yöneticisidir.
 
 Geçici yurtdışı
 teşkilatı
@@ -25608,60 +25280,57 @@ süresi, Cumhurbaşkanı kararında belirtilir.
 Dış Temsilciliklerin görevleri
 
 MADDE 511
-- (1) Yurtdışı
-teşkilatından;
+- (1) Yurtdışı teşkilatından;
 
-a) Elçilik niteliğindeki dış
-temsilciliklerin görevleri şunlardır:
+a) Elçilik niteliğindeki dış temsilciliklerin görevleri
+şunlardır:
 
-1)
-Kuruldukları veya akredite edildikleri Devlet nezdinde Türkiye Cumhuriyetini
-temsil etmek,
+1) Kuruldukları veya akredite
+edildikleri Devlet nezdinde Türkiye Cumhuriyetini temsil etmek,
 
-2) Türkiye Cumhuriyetinin ve
-vatandaşlarının, hak ve menfaatlerini korumak ve takip etmek,
+2) Türkiye Cumhuriyetinin ve vatandaşlarının, hak ve
+menfaatlerini korumak ve takip etmek,
 
-3) Nezdinde bulundukları veya akredite
-edildikleri Devletlerin hükümetleri ve ilgili kuruluşları ile gerekli temas ve
-görüşmeleri yapmak,
+3) Nezdinde bulundukları veya akredite edildikleri
+Devletlerin hükümetleri ve ilgili kuruluşları ile gerekli temas ve görüşmeleri
+yapmak,
 
-4)
-Görevleri ile ilgili bilgileri toplamak, değerlendirmek ve sonuçları ile
-birlikte merkeze iletmek,
+4) Görevleri ile ilgili
+bilgileri toplamak, değerlendirmek ve sonuçları ile birlikte merkeze iletmek,
 
-5) Türkiye Cumhuriyeti ile nezdinde
-bulundukları veya akredite edildikleri Devlet arasında dostluk ilişkileri
-kurulmasına ve siyasi, askeri, ekonomik, kültürel, ilmi ve diğer alanlardaki
-ilişkilerin geliştirilmesine çalışmak,
+5) Türkiye Cumhuriyeti ile nezdinde bulundukları veya
+akredite edildikleri Devlet arasında dostluk ilişkileri kurulmasına ve siyasi,
+askeri, ekonomik, kültürel, ilmi ve diğer alanlardaki ilişkilerin
+geliştirilmesine çalışmak,
 
-6) Cumhurbaşkanı, Cumhurbaşkanı
-yardımcıları, Dışişleri Bakanlığı ve ilgili bakanlıklar tarafından verilecek
-diğer görevleri yerine getirmek.
+6) Cumhurbaşkanı, Cumhurbaşkanı yardımcıları, Dışişleri
+Bakanlığı ve ilgili bakanlıklar tarafından verilecek diğer görevleri yerine
+getirmek.
 
-b) Daimi temsilciliklerin ve
-temsilciliklerin görevleri şunlardır:
+b) Daimi temsilciliklerin ve temsilciliklerin görevleri
+şunlardır:
 
-1) Milletlerarası kuruluşlarda Türkiye
-Cumhuriyetini temsil etmek, Devletin menfaatlerini korumak ve takip etmek,
+1) Milletlerarası kuruluşlarda Türkiye Cumhuriyetini temsil
+etmek, Devletin menfaatlerini korumak ve takip etmek,
 
-2) Bu kuruluşlar ile temas ve görüşmeler
-yapmak, kuruluşlardaki gelişme ve eğilimler hakkında bilgi toplamak,
-değerlendirmek ve sonuçları ile birlikte merkeze iletmek,
+2) Bu kuruluşlar ile temas ve görüşmeler yapmak,
+kuruluşlardaki gelişme ve eğilimler hakkında bilgi toplamak, değerlendirmek ve
+sonuçları ile birlikte merkeze iletmek,
 
-3) Kuruluşlar ile Türkiye Cumhuriyeti
-arasındaki münasebetleri geliştirmek,
+3) Kuruluşlar ile Türkiye Cumhuriyeti arasındaki
+münasebetleri geliştirmek,
 
-4) Cumhurbaşkanı, Cumhurbaşkanı
-yardımcıları, Dışişleri Bakanlığı ve ilgili bakanlıklar tarafından verilen
-diğer görevleri yerine getirmek,
+4) Cumhurbaşkanı, Cumhurbaşkanı yardımcıları, Dışişleri
+Bakanlığı ve ilgili bakanlıklar tarafından verilen diğer görevleri yerine
+getirmek,
 
-c) Konsolosluklar, bulundukları ülkelerde
-Türkiye Cumhuriyetinin ve vatandaşlarının hak ve menfaatlerini korurlar ve
-bunlarla ilgili idari, ticari ve hukuki işlemleri yürütürler.
+c) Konsolosluklar, bulundukları ülkelerde Türkiye
+Cumhuriyetinin ve vatandaşlarının hak ve menfaatlerini korurlar ve bunlarla
+ilgili idari, ticari ve hukuki işlemleri yürütürler.
 
-ç) İhtisas birimleri, kendi alanlarındaki
-görevlerle, bağlı oldukları kamu kurum ve kuruluşları misyon ve konsolosluk
-şeflerince kendilerine verilen görevleri yerine getirirler.
+ç) İhtisas birimleri, kendi alanlarındaki görevlerle, bağlı
+oldukları kamu kurum ve kuruluşları misyon ve konsolosluk şeflerince
+kendilerine verilen görevleri yerine getirirler.
 
 d) Dış temsilcilik
 niteliğini taşımayan yurtdışı teşkilatı; kuruluş amaçlarına uygun olarak, bağlı
@@ -25671,33 +25340,30 @@ Dış Temsilciliklerdeki memur ve
 diğer görevliler
 
 MADDE 512
-- (1) Diplomatik
-temsilciliklerdeki memur ve diğer görevliler aşağıda gösterilen unvan veya
-nitelikleri taşıyan personelden meydana gelir:
+- (1) Diplomatik temsilciliklerdeki memur ve
+diğer görevliler aşağıda gösterilen unvan veya nitelikleri taşıyan personelden
+meydana gelir:
 
-a) Dışişleri Bakanlığına mensup
-diplomatik statüye haiz büyükelçi, daimi temsilci, daimi temsilci yardımcısı,
-temsilci, elçi, ortaelçi, maslahatgüzar, elçi müsteşar, birinci müsteşar,
-müsteşar, hukuk müşaviri, başkatip, ikinci katip, üçüncü katip, ataşe ve ataşe
-yardımcıları,
+a) Dışişleri Bakanlığına mensup diplomatik statüye haiz
+büyükelçi, daimi temsilci, daimi temsilci yardımcısı, temsilci, elçi, ortaelçi,
+maslahatgüzar, elçi müsteşar, birinci müsteşar, müsteşar, hukuk müşaviri,
+başkatip, ikinci katip, üçüncü katip, ataşe ve ataşe yardımcıları,
 
-b) Diğer kamu kurum ve kuruluşlarına
-mensup diplomatik statüye haiz daimi temsilci yardımcısı, müşavir, müşavir
-yardımcısı, ataşe ve ataşe yardımcıları,
+b) Diğer kamu kurum ve kuruluşlarına mensup diplomatik
+statüye haiz daimi temsilci yardımcısı, müşavir, müşavir yardımcısı, ataşe ve
+ataşe yardımcıları,
 
-c) Diplomatik statüye haiz olmayan idari
-teknik ve hizmetli personel.
+c) Diplomatik statüye haiz olmayan idari teknik ve hizmetli
+personel.
 
-(2) Konsolosluktaki memur ve diğer
-görevliler aşağıda gösterilen unvan veya nitelikleri taşıyan personelden
-meydana gelir.
+(2) Konsolosluktaki memur ve diğer görevliler aşağıda
+gösterilen unvan veya nitelikleri taşıyan personelden meydana gelir.
 
-a) Konsolosluk memuru statüsündeki
-başkonsolos, başkonsolos yardımcısı, konsolos, muavin konsolos, konsolosluk
-ajanı, ataşeler,
+a) Konsolosluk memuru statüsündeki başkonsolos, başkonsolos
+yardımcısı, konsolos, muavin konsolos, konsolosluk ajanı, ataşeler,
 
-b) Diğer kamu kurum ve kuruluşlarına
-mensup konsolosluk memuru statüsündeki ataşeler ve ataşe yardımcıları,
+b) Diğer kamu kurum ve kuruluşlarına mensup konsolosluk
+memuru statüsündeki ataşeler ve ataşe yardımcıları,
 
 c) Konsolosluk memuru
 statüsünde olmayan idari, teknik ve hizmetli personel.
@@ -25717,45 +25383,41 @@ Yurtdışı görevlere atanacaklarda
 aranacak nitelikler
 
 MADDE 514
-- (1) Yurtdışı
-teşkilatında bir göreve atanacak memurların gerekli ve yeterli mesleki bilgi,
-yabancı dil bilgisi ve temsil yeteneğine sahip olmaları gereklidir.
+- (1) Yurtdışı teşkilatında bir göreve
+atanacak memurların gerekli ve yeterli mesleki bilgi, yabancı dil bilgisi ve
+temsil yeteneğine sahip olmaları gereklidir.
 
-(2) Bu nitelikler ve bunların tespiti ile
-ilgili hususlar Cumhurbaşkanlığınca yürürlüğe konulacak yönetmelikle
-düzenlenir.
+(2) Bu nitelikler ve bunların tespiti ile ilgili hususlar
+Cumhurbaşkanlığınca yürürlüğe konulacak yönetmelikle düzenlenir.
 
 Yurtdışı teşkilatı arasındaki
 ilişkiler
 
 MADDE 515
-- (1) Misyon ve
-konsolosluk şefleri kendilerine bağlı olarak kurulan yurtdışı teşkilatındaki
-memur ve diğer görevlilerin amiridir; bu sıfatla söz konusu memur ve diğer görevliler
-üzerinde amirin sahip bulunduğu bütün yetkileri kullanırlar.
+- (1) Misyon ve konsolosluk şefleri
+kendilerine bağlı olarak kurulan yurtdışı teşkilatındaki memur ve diğer
+görevlilerin amiridir; bu sıfatla söz konusu memur ve diğer görevliler üzerinde
+amirin sahip bulunduğu bütün yetkileri kullanırlar.
 
-(2) Misyon ve konsolosluk şefleri, dış
-temsilcilik niteliği taşımayan yurtdışı teşkilatı üzerinde aşağıdaki yetkilere
-sahiptir:
+(2) Misyon ve konsolosluk şefleri, dış temsilcilik niteliği
+taşımayan yurtdışı teşkilatı üzerinde aşağıdaki yetkilere sahiptir:
 
-a) Bu teşkilatın teftiş veya
-denetlemelerini yetkili makam ve mercilerden ister, denetler veya
-denetlettirebilir.
+a) Bu teşkilatın teftiş veya denetlemelerini yetkili makam ve
+mercilerden ister, denetler veya denetlettirebilir.
 
-b) Bu teşkilatın yöneticilerinden bilgi
-ve görüş ister.
+b) Bu teşkilatın yöneticilerinden bilgi ve görüş ister.
 
-c) İhtiyaç duyulması halinde, bu
-teşkilatın yöneticilerini toplantıya çağırır.
+c) İhtiyaç duyulması halinde, bu teşkilatın yöneticilerini
+toplantıya çağırır.
 
-İhtisas birimleri ve dış temsilcilik
-niteliği taşımayan yurtdışı teşkilatının yöneticileri
+İhtisas birimleri ve dış temsilcilik niteliği taşımayan
+yurtdışı teşkilatının yöneticileri
 
 MADDE 516
-- (1) Bir dış
-temsilcilik bünyesinde aynı kamu kurum veya kuruluşuna bağlı birden fazla
-görevli bulunması halinde, bunlardan hangisinin ihtisas biriminin yöneticisi
-olacağı ilgili kamu kurum veya kuruluşunca belirlenir.
+- (1) Bir dış temsilcilik bünyesinde aynı
+kamu kurum veya kuruluşuna bağlı birden fazla görevli bulunması halinde,
+bunlardan hangisinin ihtisas biriminin yöneticisi olacağı ilgili kamu kurum
+veya kuruluşunca belirlenir.
 
 (2) Bir kamu kurum ve
 kuruluşunun aynı coğrafi görev alanı içinde dış temsilcilik niteliği taşımayan
@@ -25771,8 +25433,7 @@ MADDE 517
 konsolosluk şefliğine Dışişleri Bakanlığınca belirlenecek bir görevli vekalet
 eder.
 
-Yurtdışı teşkilatında protokolle
-ilgili esaslar
+Yurtdışı teşkilatında protokolle ilgili esaslar
 
 MADDE 518
 - (1) Diplomatik temsilciliklerde
@@ -25784,25 +25445,24 @@ Yurtdışı teşkilatı ile merkez
 arasındaki yazışmalar
 
 MADDE 519
-- (1) Yurtdışı teşkilatı
-ile merkez arasındaki yazışmalarda aşağıdaki esaslar uygulanır:
+- (1) Yurtdışı teşkilatı ile merkez
+arasındaki yazışmalarda aşağıdaki esaslar uygulanır:
 
-a) Bir misyon veya konsolosluk şefine
-bağlı yurtdışı teşkilatı ile merkez arasındaki yazışmalar, ilgili misyon veya
-konsolosluk şefi aracılığı ile yapılır. Askeri ataşeler ile özel görevlilere
-dair düzenlemeler saklıdır.
+a) Bir misyon veya konsolosluk şefine bağlı yurtdışı
+teşkilatı ile merkez arasındaki yazışmalar, ilgili misyon veya konsolosluk şefi
+aracılığı ile yapılır. Askeri ataşeler ile özel görevlilere dair düzenlemeler
+saklıdır.
 
-b) Dışişleri Bakanlığına doğrudan bağlı
-bulunan dış temsilciliklerin misyon ve konsolosluk şefleri, ihtisas
-birimlerinin kendileri aracılığı ile gönderecekleri yazıları, ilgili kamu kurum
-veya kuruluşlarına intikal ettirirler. Ancak, bunlardan gerekli gördüklerinin
-bir örneğini Dışişleri Bakanlığına da gönderebilirler.
+b) Dışişleri Bakanlığına doğrudan bağlı bulunan dış
+temsilciliklerin misyon ve konsolosluk şefleri, ihtisas birimlerinin kendileri
+aracılığı ile gönderecekleri yazıları, ilgili kamu kurum veya kuruluşlarına
+intikal ettirirler. Ancak, bunlardan gerekli gördüklerinin bir örneğini
+Dışişleri Bakanlığına da gönderebilirler.
 
-c) Dış temsilcilik niteliği taşımayan
-yurtdışı teşkilatı merkezde bağlı bulundukları kamu kurum ve kuruluşları ile
-doğrudan yazışabilirler. Ancak bunlar, irtibatlı olduğu misyon ve konsolosluk
-şeflerini ilgilendiren yazıların birer suretini kendilerine göndermek veya
-vermekle yükümlüdürler.
+c) Dış temsilcilik niteliği taşımayan yurtdışı teşkilatı merkezde
+bağlı bulundukları kamu kurum ve kuruluşları ile doğrudan yazışabilirler. Ancak
+bunlar, irtibatlı olduğu misyon ve konsolosluk şeflerini ilgilendiren yazıların
+birer suretini kendilerine göndermek veya vermekle yükümlüdürler.
 
 ç) Yurtdışı teşkilatı ile
 merkez arasındaki haberleşme ve yazışmalara ilişkin diğer hususlar
@@ -26580,24 +26240,21 @@ MADDE 534 –
 Ofis Başkanlığı; görev, yetki ve sorumluluk alanına giren konularda idarî düzenlemeler
 yapabilir.
 
-Yurtdışı
-teşkilatı
+Yurtdışı teşkilatı
 
-MADDE
-535 –
-(1) Başkanlık
-yurtdışı teşkilatı ile ilgili Cumhurbaşkanlığı kararnamesi doğrultusunda
-yurtdışı teşkilatı kurabilir.
+MADDE 535 –
+(1) Başkanlık yurtdışı teşkilatı ile ilgili Cumhurbaşkanlığı
+kararnamesi doğrultusunda yurtdışı teşkilatı kurabilir.
 
 Atıflar
 
 MADDE
 
 536
-– (1) Başkanlığın görev
-alanına giren konulara ilişkin olmak kaydıyla mevzuatta Türkiye Yatırım Destek
-ve Tanıtım Ajansına yapılan atıflar ile Finans Ofisi ve Yatırım Ofisine yapılan
-atıflar Yatırım ve Finans Ofisi Başkanlığına yapılmış sayılır.
+– (1) Başkanlığın görev alanına giren konulara ilişkin
+olmak kaydıyla mevzuatta Türkiye Yatırım Destek ve Tanıtım Ajansına yapılan
+atıflar ile Finans Ofisi ve Yatırım Ofisine yapılan atıflar Yatırım ve Finans
+Ofisi Başkanlığına yapılmış sayılır.
 [265]
 
 Kapatılan ofislere ilişkin
@@ -26611,22 +26268,21 @@ Ofisinde, İnsan Kaynakları Ofisinde ve Finans Ofisinde başkan ve başkan
 yardımcısı kadrolarında bulunanların görevleri başkaca bir işleme gerek
 kalmaksızın sona erer.
 
-(2) Kapatılan ofislere ait her
-türlü taşınır, taşıt, araç, gereç ve malzeme, yazılı ve elektronik ortamdaki
-her türlü kayıt ve doküman, borç ve alacaklar ile hak ve yükümlülüklerin devir
-ve tasfiye işlemleri Cumhurbaşkanlığınca yerine getirilir.
+(2) Kapatılan ofislere ait
+her türlü taşınır, taşıt, araç, gereç ve malzeme, yazılı ve elektronik
+ortamdaki her türlü kayıt ve doküman, borç ve alacaklar ile hak ve
+yükümlülüklerin devir ve tasfiye işlemleri Cumhurbaşkanlığınca yerine
+getirilir.
 
-(3)
-Kapatılan ofislerde istihdam edilen ve geçici görevlendirilen personel hakkında
-yapılacak iş ve işlemler Cumhurbaşkanlığı tarafından yerine getirilir.
-Bunlardan 21/6/2006 tarihli ve 5523 sayılı Cumhurbaşkanlığına Bağlı Ofislere
-İlişkin Bazı Düzenlemeler Yapılması Hakkında Kanunun 10 uncu maddesinin üçüncü
-fıkrası kapsamında istihdam edilen personel hakkında mezkûr maddenin üçüncü
-fıkrasının dördüncü ila yedinci cümlelerinin uygulanmasına yönelik işlem
-yapılır.
+(3) Kapatılan ofislerde istihdam edilen ve geçici görevlendirilen
+personel hakkında yapılacak iş ve işlemler Cumhurbaşkanlığı tarafından yerine
+getirilir. Bunlardan 21/6/2006 tarihli ve 5523 sayılı Cumhurbaşkanlığına Bağlı
+Ofislere İlişkin Bazı Düzenlemeler Yapılması Hakkında Kanunun 10 uncu
+maddesinin üçüncü fıkrası kapsamında istihdam edilen personel hakkında mezkûr
+maddenin üçüncü fıkrasının dördüncü ila yedinci cümlelerinin uygulanmasına
+yönelik işlem yapılır.
 
-SEKİZİNCİ
-KISIM
+SEKİZİNCİ KISIM
 [266]
 
 ÇEŞİTLİ VE SON HÜKÜMLER
@@ -27807,9 +27463,9 @@ göre teselsül ettirilmiştir.
 
 [41]
 10/1/2019 tarihli ve 30651 sayılı Resmî Gazete’de
-yayımlanan ve 27 sayılı Cumhurbaşkanlığı Kararnamesinin 18 inci maddesi ile bu fıkranın
-(c) bendinden sonra gelmek üzere bentler eklenmiş ve sonraki bent buna göre
-teselsül ettirilmiştir.
+yayımlanan ve 27 sayılı Cumhurbaşkanlığı Kararnamesinin 18 inci maddesi ile bu
+fıkranın (c) bendinden sonra gelmek üzere bentler eklenmiş ve sonraki bent buna
+göre teselsül ettirilmiştir.
 
 [42]
 
@@ -28123,10 +27779,9 @@ eklenmiştir.
 
 [87]
 
-17/1/2020 tarihli ve 31011 sayılı Resmî Gazete’de yayımlanan 56 sayılı
-Cumhurbaşkanlığı Kararnamesinin 1 inci maddesiyle bu fıkraya (g) bendinden
-sonra gelmek üzere (ğ) bendi eklenmiş ve sonraki bentler buna göre teselsül
-ettirilmiştir.
+17/1/2020 tarihli ve 31011 sayılı Resmî Gazete’de yayımlanan 56 sayılı Cumhurbaşkanlığı
+Kararnamesinin 1 inci maddesiyle bu fıkraya (g) bendinden sonra gelmek üzere
+(ğ) bendi eklenmiş ve sonraki bentler buna göre teselsül ettirilmiştir.
 
 [88]
 
@@ -28561,10 +28216,10 @@ teselsül ettirilmiştir.
 [152]
 
 16/5/2019 tarihli ve 30776 sayılı Resmî Gazete’ de yayımlanan 37 sayılı
-Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi ile bu fıkranın birinci
-cümlesinde yer alan “kontrolör” ibaresinden sonra gelmek üzere “ve stajyer
-kontrolör” ibaresi ve ikinci cümlesinde yer alan “Kontrolörlerin” ibaresinden
-sonra gelmek üzere “ve stajyer kontrolörlerin” ibaresi eklenmiştir.
+Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi ile bu fıkranın birinci cümlesinde
+yer alan “kontrolör” ibaresinden sonra gelmek üzere “ve stajyer kontrolör”
+ibaresi ve ikinci cümlesinde yer alan “Kontrolörlerin” ibaresinden sonra gelmek
+üzere “ve stajyer kontrolörlerin” ibaresi eklenmiştir.
 
 [153]
 
@@ -28664,8 +28319,8 @@ göre:” şeklinde değiştirilmiştir.
 [166]
 
 Bu madde başlığı “Kuvvet komutanlıklarının bağlılığı” iken, 15/7/2018 tarihli
-ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesinin
-799 uncu maddesiyle metne işlendiği şekilde değiştirilmiştir.
+ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı
+Kararnamesinin 799 uncu maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
 [167]
 
@@ -28908,7 +28563,8 @@ ve benzeri sebeplerden kaynaklanan” şeklinde değiştirilmiştir.
 
 14/9/2024 tarihli ve 32662 sayılı Resmî Gazete’de yayımlanan 163 sayılı
 Cumhurbaşkanlığı Kararnamesinin 13 üncü maddesi ile bu fıkraya (n) bendinden
-sonra gelmek üzere (o) bendi eklenmiş ve sonraki bent buna göre teselsül ettirilmiştir.
+sonra gelmek üzere (o) bendi eklenmiş ve sonraki bent buna göre teselsül
+ettirilmiştir.
 
 [204]
 
@@ -29141,9 +28797,9 @@ Teknolojileri Uzman Yardımcısı” ibareleri yürürlükten kaldırılmıştı
 
 [235]
 
-13/9/2018 tarihli ve 30534 sayılı Resmi Gazete’de yayımlanan 17 sayılı Cumhurbaşkanlığı
-Kararnamesiyle bu maddede geçen “ile Toptancı Hal Konseyinin” ibaresi “,
-Toptancı Hal Konseyi ile Göç Kurulunun” şeklinde değiştirilmiştir.
+13/9/2018 tarihli ve 30534 sayılı Resmi Gazete’de yayımlanan 17 sayılı
+Cumhurbaşkanlığı Kararnamesiyle bu maddede geçen “ile Toptancı Hal Konseyinin”
+ibaresi “, Toptancı Hal Konseyi ile Göç Kurulunun” şeklinde değiştirilmiştir.
 
 [236]
 
