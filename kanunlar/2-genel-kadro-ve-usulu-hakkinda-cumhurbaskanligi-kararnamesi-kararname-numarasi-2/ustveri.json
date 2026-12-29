@@ -13,6 +13,6 @@
   "tags": [],
   "source_mevzuat_id": "114822",
   "source_type": "CB_KARARNAME",
-  "content_sha256": "9dc817a7e53853eaa7d36075f08dc947f77a012a55887021cc42925ffb783ef1",
+  "content_sha256": "ba2da330571fd774eea79f8807776d6c1fa6f24c50ce7474497a33cce63eaba0",
   "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
 }

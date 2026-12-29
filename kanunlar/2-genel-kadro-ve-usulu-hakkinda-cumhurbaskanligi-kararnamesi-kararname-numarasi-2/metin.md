@@ -1611,15 +1611,14 @@ eklenmiştir.
 Gazete’de yayımlanan 107 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi:
 [36]
 
-MADDE
-2-
-Ekli listede yer alan
-kadrolar ihdas edilerek 2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı
-Kararnamesinin eki (I) sayılı Cetvelin ilgili bölümüne eklenmiştir.
+MADDE 2-
+Ekli listede yer alan kadrolar ihdas edilerek 2 sayılı Genel Kadro
+ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesinin eki (I) sayılı Cetvelin ilgili
+bölümüne eklenmiştir.
 
 73-
-16/8/2022 tarihli ve 31925 sayılı Resmî
-Gazete’de yayımlanan 2022/417 sayılı Cumhurbaşkanı Kararı:
+16/8/2022 tarihli ve 31925 sayılı Resmî Gazete’de yayımlanan 2022/417
+sayılı Cumhurbaşkanı Kararı:
 [37]
 
 Bazı
@@ -2052,12 +2051,12 @@ Ekli (1) ve (2) sayılı listelerde yer alan kadrolar ihdas
 edilerek 2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesinin
 eki (I) sayılı Cetvelin ilgili bölümlerine eklenmiştir.
 
-Ekli (2)
-sayılı listede yer alan kadro, bu kadrolara atama yapılmasını müteakip herhangi
-bir şekilde boşalması halinde başka bir işleme gerek olmaksızın iptal edilmiş
-ve 2 sayılı Cumhurbaşkanlığı Kararnamesi eki (I) sayılı Cetvelin ilgili
-bölümünden çıkarılmış sayılır. Söz konusu kadrolar boşaldığı tarihten itibaren
-bir ay içinde Kamu Personeli Bilgi Sisteminin bulunduğu kuruma bildirilir.
+Ekli (2) sayılı listede
+yer alan kadro, bu kadrolara atama yapılmasını müteakip herhangi bir şekilde
+boşalması halinde başka bir işleme gerek olmaksızın iptal edilmiş ve 2 sayılı
+Cumhurbaşkanlığı Kararnamesi eki (I) sayılı Cetvelin ilgili bölümünden
+çıkarılmış sayılır. Söz konusu kadrolar boşaldığı tarihten itibaren bir ay
+içinde Kamu Personeli Bilgi Sisteminin bulunduğu kuruma bildirilir.
 
 106-
 3/9/2025
@@ -2330,6 +2329,19 @@ MADDE
 Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesinin eki (I) sayılı
 Cetvelin Siber Güvenlik Başkanlığı bölümüne eklenmiştir.
 
+126-
+28/11/2026 tarihli ve 33444 sayılı Resmî
+Gazete’ de yayımlanan 2026/413 sayılı Cumhurbaşkanı Kararı:
+[92]
+
+Bazı
+kamu kurum ve kuruluşlarına ait dolu ve boş kadrolarda ekli listede gösterildiği
+
+şekilde değişiklik
+yapılmasına 2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı
+Kararnamesinin 7 nci maddesi gereğince karar
+verilmiştir.
+
 2 SAYILI CUMHURBAŞKANLIĞI KARANAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI
 KARARNAMELERİNE İLİŞKİN TABLO
 
@@ -2534,10 +2546,10 @@ Strateji ve Bütçe Başkanlığı ile Devlet Personel Başkanlığının müşt
 
 [8]
 
-21/4/2021 tarihli ve 31461 sayılı Resmî Gazete’ de yayımlanan 73 sayılı
-Cumhurbaşkanlığı Kararnamesinin 45 inci maddesiyle bu fıkrada yer alan “Birinci
-fıkra kapsamında” ibaresi “Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren
-kurum ve kuruluşlarca” şeklinde ve “Devlet Personel Başkanlığından” ibaresi
+21/4/2021 tarihli ve 31461 sayılı Resmî Gazete’ de yayımlanan 73 sayılı Cumhurbaşkanlığı
+Kararnamesinin 45 inci maddesiyle bu fıkrada yer alan “Birinci fıkra
+kapsamında” ibaresi “Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve
+kuruluşlarca” şeklinde ve “Devlet Personel Başkanlığından” ibaresi
 “Cumhurbaşkanlığından” şeklinde değiştirilmiştir.
 
 [9]
@@ -2571,8 +2583,8 @@ Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakını
 Anayasa Mahkemesinin 8/11/2023 Tarihli ve E: 2020/65, K: 2023/187 Sayılı
 Kararı ile Adalet Bakanlığı Merkez Teşkilatına ilişkin ekli listenin “Adli
 Destek ve Mağdur Hizmetleri Daire Başkanı” ile “Tetkik Hâkimi” kadrolarına
-ilişkin kısmının, ihdas edilmesinin ve (2) sayılı Cumhurbaşkanlığı
-Kararnamesi’nin ilgili bölümüne eklenmesinin iptaline karar verilmiştir.
+ilişkin kısmının, ihdas edilmesinin ve (2) sayılı Cumhurbaşkanlığı Kararnamesi’nin
+ilgili bölümüne eklenmesinin iptaline karar verilmiştir.
 
 [14]
 
@@ -2617,8 +2629,8 @@ Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakını
 
 [21]
 
-Bu maddede belirtilen ekli listeyi veya listeleri görmek için ilgili
-Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri görmek için ilgili Cumhurbaşkanlığı
+Kararnamesinin yayımlandığı Resmî Gazete’ye bakınız.
 
 [22]
 
@@ -2697,8 +2709,8 @@ Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakını
 
 [36]
 
-Bu maddede belirtilen ekli listeyi veya listeleri görmek için ilgili Cumhurbaşkanlığı
-Kararnamesinin yayımlandığı Resmî Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri görmek için ilgili
+Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakınız.
 
 [37]
 
@@ -2821,12 +2833,12 @@ bakınız.
 
 [60]
 
-Anayasa Mahkemesinin 26/11/2025 tarihli ve E.: 2024/115,
-K.: 2025/235 sayılı Kararı ile Ekli Liste’de yer alan Milli Savunma
-Üniversitesine ilişkin kadroların ihdas edilerek (2) numaralı Cumhurbaşkanlığı
-Kararnamesi’nin eki (I) Sayılı Cetvel’in ilgili bölümüne eklenmesinin iptaline
-karar verilmiştir. Bu Karar Resmî Gazete’de yayımlanmasından başlayarak dokuz
-ay sonra (17/12/2026) yürürlüğe girer.
+Anayasa Mahkemesinin 26/11/2025
+tarihli ve E.: 2024/115, K.: 2025/235 sayılı Kararı ile Ekli Liste’de yer alan
+Milli Savunma Üniversitesine ilişkin kadroların ihdas edilerek (2) numaralı
+Cumhurbaşkanlığı Kararnamesi’nin eki (I) Sayılı Cetvel’in ilgili bölümüne
+eklenmesinin iptaline karar verilmiştir. Bu Karar Resmî Gazete’de
+yayımlanmasından başlayarak dokuz ay sonra (17/12/2026) yürürlüğe girer.
 
 [61]
 Söz konusu değişiklik 1/9/2024 tarihinde yürürlüğe
@@ -2835,64 +2847,63 @@ ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye b
 
 [62]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [63]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [64]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [65]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [66]
 
-Söz konusu değişiklik 1/1/2025 tarihinde
-yürürlüğe girecektir. Bu maddede belirtilen ekli listeyi veya listeleri görmek
-için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
-bakınız.
+Söz konusu değişiklik 1/1/2025 tarihinde yürürlüğe
+girecektir. Bu maddede belirtilen ekli listeyi veya listeleri görmek için
+ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakınız.
 
 [67]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [68]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [69]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [70]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [71]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanı Kararının yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanı Kararının yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [72]
 
@@ -2950,12 +2961,12 @@ bakınız.
 
 [81]
 
-Anayasa Mahkemesinin 26/2/2026 tarihli ve E: 2026/50, K:
-2026/49 sayılı Kararı ile Ekli Liste’de yer alan İstanbul Üniversitesine
-ilişkin kadroların ihdas edilerek (2) numaralı Cumhurbaşkanlığı Kararnamesi’nin
-eki (I) Sayılı Cetvel’in ilgili bölümüne eklenmesinin iptaline karar
-verilmiştir. Bu Karar Resmî Gazete’de yayımlanmasından başlayarak dokuz ay
-sonra (25/2/2027) yürürlüğe girer.
+Anayasa Mahkemesinin 26/2/2026 tarihli
+ve E: 2026/50, K: 2026/49 sayılı Kararı ile Ekli Liste’de yer alan İstanbul
+Üniversitesine ilişkin kadroların ihdas edilerek (2) numaralı Cumhurbaşkanlığı
+Kararnamesi’nin eki (I) Sayılı Cetvel’in ilgili bölümüne eklenmesinin iptaline
+karar verilmiştir. Bu Karar Resmî Gazete’de yayımlanmasından başlayarak dokuz
+ay sonra (25/2/2027) yürürlüğe girer.
 
 [82]
 
@@ -2965,16 +2976,15 @@ bakınız.
 
 [83]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [84]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî
-Gazete’ye bakınız
-.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye
+bakınız.
 
 [85]
 
@@ -2991,9 +3001,8 @@ Gazete’ye bakınız
 
 [87]
 
-Bu maddede belirtilen ekli listeyi veya
-listeleri görmek için ilgili Cumhurbaşkanı Kararının yayımlandığı Resmî
-Gazete’ye bakınız.
+Bu maddede belirtilen ekli listeyi veya listeleri
+görmek için ilgili Cumhurbaşkanı Kararının yayımlandığı Resmî Gazete’ye bakınız.
 
 [88]
 
@@ -3016,3 +3025,9 @@ Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakını
 
 Bu maddede belirtilen ekli listeyi veya listeleri görmek için ilgili
 Cumhurbaşkanlığı Kararnamesinin yayımlandığı Resmî Gazete’ye bakınız.
+
+[92]
+
+Bu maddede belirtilen ekli listeyi veya
+listeleri görmek için ilgili Cumhurbaşkanı Kararının yayımlandığı Resmî
+Gazete’ye bakınız.
