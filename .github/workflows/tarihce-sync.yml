@@ -50,6 +50,15 @@ jobs:
             --delay 0.35 \
             --cache-dir /tmp/acik-mevzuat-tarihce-cache
 
+      - name: TBMM kanun gerekçe üretimi (artırımlı)
+        shell: bash
+        run: |
+          python -u betikler/gerekce_uret.py \
+            --mode incremental \
+            --max-laws 20 \
+            --delay 0.35 \
+            --cache-dir /tmp/acik-mevzuat-gerekce-cache
+
       - name: Metadata doğrulaması
         run: python betikler/dogrula.py
 
@@ -57,15 +66,15 @@ jobs:
         id: changes
         shell: bash
         run: |
-          if [ -z "$(git status --porcelain -- 'kanunlar/*/tarihce.json' tarihce-indeks.json)" ]; then
+          if [ -z "$(git status --porcelain -- 'kanunlar/*/tarihce.json' tarihce-indeks.json 'kanunlar/*/gerekce.json' gerekce-indeks.json)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "Tarihçe dosyaları zaten güncel."
+            echo "Tarihçe ve gerekçe dosyaları zaten güncel."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            git status --short -- 'kanunlar/*/tarihce.json' tarihce-indeks.json | head -n 100
+            git status --short -- 'kanunlar/*/tarihce.json' tarihce-indeks.json 'kanunlar/*/gerekce.json' gerekce-indeks.json | head -n 100
           fi
 
-      - name: Tarihçe dosyalarını main dalına işle
+      - name: Tarihçe ve gerekçe dosyalarını main dalına işle
         if: steps.changes.outputs.changed == 'true'
         shell: bash
         run: |
@@ -73,7 +82,7 @@ jobs:
           DATE="$(date -u +%F)"
           git config user.name "acik-mevzuat-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A -- 'kanunlar/*/tarihce.json' tarihce-indeks.json
-          git commit -m "chore(data): TBMM/AYM tarihçe senkronizasyonu $DATE"
+          git add -A -- 'kanunlar/*/tarihce.json' tarihce-indeks.json 'kanunlar/*/gerekce.json' gerekce-indeks.json
+          git commit -m "chore(data): TBMM/AYM tarihçe ve gerekçe senkronizasyonu $DATE"
           git pull --rebase origin main
           git push origin main

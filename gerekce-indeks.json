@@ -1,0 +1,517 @@
+{
+  "v": 1,
+  "updated_at": "2026-12-30T17:01:17.308293Z",
+  "count": 51,
+  "laws": {
+    "1136-avukatlik-kanunu": {
+      "law_number": "1136",
+      "gerekce_sha256": "14259ce222ee3f59",
+      "genel_var": true,
+      "madde_sayisi": 199,
+      "eslesen_oran": 0.995,
+      "sira_sayisi": "324",
+      "donem": "2",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d02/c032/mm__02032041ss0324.pdf"
+    },
+    "2247-uyusmazlik-mahkemesinin-kurulus-ve-isleyisi-hakkinda-kanun": {
+      "law_number": "2247",
+      "gerekce_sha256": "533be9cff86c815e",
+      "genel_var": false,
+      "madde_sayisi": 26,
+      "eslesen_oran": 0.619,
+      "sira_sayisi": "913",
+      "donem": "18",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/CS__/t18/c043/cs__18043059ss0913.pdf"
+    },
+    "2443-devlet-denetleme-kuruluna-iliskin-bazi-duzenlemeler-hakkinda-kanun": {
+      "law_number": "2443",
+      "gerekce_sha256": "5858fd62602328af",
+      "genel_var": false,
+      "madde_sayisi": 7,
+      "eslesen_oran": 0.583,
+      "sira_sayisi": "181",
+      "donem": "1",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MGK_/d01/c003/mgk_01003047ss0181.pdf"
+    },
+    "2559-polis-vazife-ve-salahiyet-kanunu": {
+      "law_number": "2559",
+      "gerekce_sha256": "786cb44080c5383d",
+      "genel_var": true,
+      "madde_sayisi": 0,
+      "eslesen_oran": 0.0,
+      "sira_sayisi": "205",
+      "donem": "4",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d04/c023/tbmm04023077ss0205.pdf"
+    },
+    "2575-danistay-kanunu": {
+      "law_number": "2575",
+      "gerekce_sha256": "6feb72010b53a333",
+      "genel_var": true,
+      "madde_sayisi": 0,
+      "eslesen_oran": 0.0,
+      "sira_sayisi": "309",
+      "donem": "1",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MGK_/d01/c005/mgk_01005088ss0309.pdf"
+    },
+    "2577-idari-yargilama-usulu-kanunu": {
+      "law_number": "2577",
+      "gerekce_sha256": "e5f5cdcf0f29bb5b",
+      "genel_var": true,
+      "madde_sayisi": 0,
+      "eslesen_oran": 0.0,
+      "sira_sayisi": "312 (ek01)",
+      "donem": "1",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MGK_/d01/c006/mgk_01006091ss0312ek01.pdf"
+    },
+    "2820-siyasi-partiler-kanunu": {
+      "law_number": "2820",
+      "gerekce_sha256": "0921d725f01a9555",
+      "genel_var": true,
+      "madde_sayisi": 93,
+      "eslesen_oran": 0.75,
+      "sira_sayisi": "333",
+      "donem": "2",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/DM__/d02/c014/dm__02014055ss0333.pdf"
+    },
+    "2839-milletvekili-secimi-kanunu": {
+      "law_number": "2839",
+      "gerekce_sha256": "f7db449e3260e4d7",
+      "genel_var": true,
+      "madde_sayisi": 38,
+      "eslesen_oran": 0.776,
+      "sira_sayisi": "386",
+      "donem": "2",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/DM__/d02/c017/dm__02017089ss0386.pdf"
+    },
+    "2872-cevre-kanunu": {
+      "law_number": "2872",
+      "gerekce_sha256": "b2efb94dab8e83bf",
+      "genel_var": false,
+      "madde_sayisi": 26,
+      "eslesen_oran": 0.788,
+      "sira_sayisi": "391",
+      "donem": "2",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/DM__/d02/c018/dm__02018111ss0391.pdf"
+    },
+    "2918-karayollari-trafik-kanunu": {
+      "law_number": "2918",
+      "gerekce_sha256": "568280815148dca2",
+      "genel_var": false,
+      "madde_sayisi": 125,
+      "eslesen_oran": 0.906,
+      "sira_sayisi": "397",
+      "donem": "2",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/DM__/d02/c018/dm__02018114ss0397.pdf"
+    },
+    "2935-olaganustu-hal-kanunu": {
+      "law_number": "2935",
+      "gerekce_sha256": "3c5bcf112c0ea553",
+      "genel_var": false,
+      "madde_sayisi": 30,
+      "eslesen_oran": 0.833,
+      "sira_sayisi": "704",
+      "donem": "1",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MGK_/d01/c011/mgk_01011178ss0704.pdf"
+    },
+    "2942-kamulastirma-kanunu": {
+      "law_number": "2942",
+      "gerekce_sha256": "d3b6a8b0f68a9689",
+      "genel_var": false,
+      "madde_sayisi": 27,
+      "eslesen_oran": 0.628,
+      "sira_sayisi": "591",
+      "donem": "2",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/DM__/d02/c022/dm__02022171ss0591.pdf"
+    },
+    "3065-katma-deger-vergisi-kanunu": {
+      "law_number": "3065",
+      "gerekce_sha256": "eae185b9f0595329",
+      "genel_var": true,
+      "madde_sayisi": 60,
+      "eslesen_oran": 0.952,
+      "sira_sayisi": "130",
+      "donem": "17",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d17/c007/tbmm17007016ss0130.pdf"
+    },
+    "3095-kanuni-faiz-ve-temerrut-faizine-iliskin-kanun": {
+      "law_number": "3095",
+      "gerekce_sha256": "a7e48e33ad769fd7",
+      "genel_var": true,
+      "madde_sayisi": 0,
+      "eslesen_oran": 0.0,
+      "sira_sayisi": "53",
+      "donem": "5",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d05/c015/tbmm05015025ss0053.pdf"
+    },
+    "4483-memurlar-ve-diger-kamu-gorevlilerinin-yargilanmasi-hakkinda-kanun": {
+      "law_number": "4483",
+      "gerekce_sha256": "b5d9663fc489380f",
+      "genel_var": true,
+      "madde_sayisi": 21,
+      "eslesen_oran": 1.05,
+      "sira_sayisi": "",
+      "donem": "21",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D21/Y1/T1/DosyaKomisyonRaporunuVerdi/d1a62578-c713-4692-bf72-ec476c611f63.htm"
+    },
+    "4632-bireysel-emeklilik-tasarruf-ve-yatirim-sistemi-kanunu": {
+      "law_number": "4632",
+      "gerekce_sha256": "511d3e298fcb3a3c",
+      "genel_var": true,
+      "madde_sayisi": 25,
+      "eslesen_oran": 0.893,
+      "sira_sayisi": "",
+      "donem": "21",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D21/Y2/T1/DosyaKomisyonRaporunuVerdi/f5826d5c-b312-465e-9e07-bcac9fc7ea0c.htm"
+    },
+    "4721-turk-medeni-kanunu": {
+      "law_number": "4721",
+      "gerekce_sha256": "44d3f1dc88fc09fa",
+      "genel_var": true,
+      "madde_sayisi": 973,
+      "eslesen_oran": 0.945,
+      "sira_sayisi": "723",
+      "donem": "21",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d21/c073/tbmm21073011ss0723.pdf"
+    },
+    "4722-turk-medeni-kanununun-yururlugu-ve-uygulama-sekli-hakkinda-kanun": {
+      "law_number": "4722",
+      "gerekce_sha256": "50216ff7cbe0fd80",
+      "genel_var": true,
+      "madde_sayisi": 25,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "21",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D21/Y2/T1/DosyaKomisyonRaporunuVerdi/29599563-c73b-408c-a1df-350bb1feaf21.htm"
+    },
+    "4734-kamu-ihale-kanunu": {
+      "law_number": "4734",
+      "gerekce_sha256": "92963afd6eacf3ee",
+      "genel_var": true,
+      "madde_sayisi": 73,
+      "eslesen_oran": 1.043,
+      "sira_sayisi": "",
+      "donem": "21",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D21/Y4/T1/DosyaKomisyonRaporunuVerdi/faad2d7a-fe01-47b2-9d8b-205c4c58efc8.htm"
+    },
+    "4760-ozel-tuketim-vergisi-kanunu": {
+      "law_number": "4760",
+      "gerekce_sha256": "0616563d933f77d7",
+      "genel_var": true,
+      "madde_sayisi": 21,
+      "eslesen_oran": 1.05,
+      "sira_sayisi": "",
+      "donem": "21",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D21/Y4/T1/DosyaKomisyonRaporunuVerdi/fa42ff52-f22a-45bf-90c0-a14d929e41ec.htm"
+    },
+    "4857-is-kanunu": {
+      "law_number": "4857",
+      "gerekce_sha256": "0048d123b036ed8d",
+      "genel_var": true,
+      "madde_sayisi": 100,
+      "eslesen_oran": 0.82,
+      "sira_sayisi": "73",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y1/T1/DosyaKomisyonRaporunuVerdi/cf41bf35-a9c3-47ed-a5e5-8e6ecadbc188.htm"
+    },
+    "5018-kamu-mali-yonetimi-ve-kontrol-kanunu": {
+      "law_number": "5018",
+      "gerekce_sha256": "d3252fd5dfaa4943",
+      "genel_var": true,
+      "madde_sayisi": 83,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "302",
+      "donem": "22",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d22/c032/tbmm22032026ss0302.pdf"
+    },
+    "5235-adli-yargi-ilk-derece-mahkemeleri-ile-bolge-adliye-mahkemelerinin-kurulus-gorev-ve-yetkileri-hakkinda-kanun": {
+      "law_number": "5235",
+      "gerekce_sha256": "897c08759099cd41",
+      "genel_var": true,
+      "madde_sayisi": 54,
+      "eslesen_oran": 0.982,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y1/T1/DosyaKomisyonRaporunuVerdi/a2c26579-42d6-4267-a57d-456195564a51.htm"
+    },
+    "5237-turk-ceza-kanunu": {
+      "law_number": "5237",
+      "gerekce_sha256": "17af6f24a373da2a",
+      "genel_var": true,
+      "madde_sayisi": 343,
+      "eslesen_oran": 0.994,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y1/T1/DosyaKomisyonRaporunuVerdi/08f04456-d914-428b-8ee5-49694952fd88.htm"
+    },
+    "5252-turk-ceza-kanununun-yururluk-ve-uygulama-sekli-hakkinda-kanun": {
+      "law_number": "5252",
+      "gerekce_sha256": "2fcfdfda79ff6521",
+      "genel_var": true,
+      "madde_sayisi": 11,
+      "eslesen_oran": 0.786,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y1/T1/DosyaKomisyonRaporunuVerdi/30bcb7e6-9915-4c7c-8a4a-c06bfc78cd01.htm"
+    },
+    "5271-ceza-muhakemesi-kanunu": {
+      "law_number": "5271",
+      "gerekce_sha256": "aa594340dd4a129b",
+      "genel_var": true,
+      "madde_sayisi": 317,
+      "eslesen_oran": 0.946,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y1/T1/DosyaKomisyonRaporunuVerdi/dae0d14f-2705-4057-b986-d564242691d5.htm"
+    },
+    "5275-ceza-ve-guvenlik-tedbirlerinin-infazi-hakkinda-kanun": {
+      "law_number": "5275",
+      "gerekce_sha256": "0c501c621493626d",
+      "genel_var": true,
+      "madde_sayisi": 124,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y3/T1/DosyaKomisyonRaporunuVerdi/2cee5c5d-a8af-4e7e-a9ca-26202e959e2f.htm"
+    },
+    "5320-ceza-muhakemesi-kanununun-yururluk-ve-uygulama-sekli-hakkinda-kanun": {
+      "law_number": "5320",
+      "gerekce_sha256": "3cea2e9263dd1240",
+      "genel_var": true,
+      "madde_sayisi": 20,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "803",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y1/T1/DosyaKomisyonRaporunuVerdi/edb4b166-66c8-419a-96b0-b58a5e28a898.htm"
+    },
+    "5326-kabahatler-kanunu": {
+      "law_number": "5326",
+      "gerekce_sha256": "a58d29c9b2780bf4",
+      "genel_var": true,
+      "madde_sayisi": 39,
+      "eslesen_oran": 0.867,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y3/T1/DosyaKomisyonRaporunuVerdi/3613f152-fd14-4a74-bc36-d87ad492dfed.htm"
+    },
+    "5393-belediye-kanunu": {
+      "law_number": "5393",
+      "gerekce_sha256": "0e62ce7dc799ff04",
+      "genel_var": true,
+      "madde_sayisi": 90,
+      "eslesen_oran": 1.034,
+      "sira_sayisi": "",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y3/T1/DosyaKomisyonRaporunuVerdi/4f6201d3-f32f-4e94-9438-ac7f425d7ac2.htm"
+    },
+    "5651-internet-ortaminda-yapilan-yayinlarin-duzenlenmesi-ve-bu-yayinlar-yoluyla-islenen-suclarla-mucadele-edilmesi-hakkinda-kanun": {
+      "law_number": "5651",
+      "gerekce_sha256": "dad4639cdfa149b9",
+      "genel_var": true,
+      "madde_sayisi": 6,
+      "eslesen_oran": 0.429,
+      "sira_sayisi": "1397",
+      "donem": "22",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d22/c156/tbmm22156099ss1397.pdf"
+    },
+    "5684-sigortacilik-kanunu": {
+      "law_number": "5684",
+      "gerekce_sha256": "8296e79b0920d116",
+      "genel_var": true,
+      "madde_sayisi": 47,
+      "eslesen_oran": 1.022,
+      "sira_sayisi": "1364",
+      "donem": "22",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y4/T1/DosyaKomisyonRaporunuVerdi/085b938d-6e06-4d3a-8644-1c1d74976640.htm"
+    },
+    "5718-milletlerarasi-ozel-hukuk-ve-usul-hukuku-hakkinda-kanun": {
+      "law_number": "5718",
+      "gerekce_sha256": "847767c02e0138b3",
+      "genel_var": true,
+      "madde_sayisi": 65,
+      "eslesen_oran": 0.985,
+      "sira_sayisi": "",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y2/T1/DosyaKomisyonRaporunuVerdi/960d86ab-7f9f-4308-98b0-ded2caa8e9a4.pdf"
+    },
+    "6085-sayistay-kanunu": {
+      "law_number": "6085",
+      "gerekce_sha256": "5555be7d4afcf068",
+      "genel_var": true,
+      "madde_sayisi": 86,
+      "eslesen_oran": 1.024,
+      "sira_sayisi": "",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y4/T2/DosyaKomisyonRaporunuVerdi/43edb11d-7551-4fdc-b249-0ff5a35b426e.pdf"
+    },
+    "6098-turk-borclar-kanunu": {
+      "law_number": "6098",
+      "gerekce_sha256": "141f8282c1c0d9e2",
+      "genel_var": true,
+      "madde_sayisi": 647,
+      "eslesen_oran": 0.997,
+      "sira_sayisi": "",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y2/T1/DosyaKomisyonRaporunuVerdi/fd822fab-0195-410a-b058-eeb74eeb4638.pdf"
+    },
+    "6100-hukuk-muhakemeleri-kanunu": {
+      "law_number": "6100",
+      "gerekce_sha256": "371e86a71474e238",
+      "genel_var": true,
+      "madde_sayisi": 449,
+      "eslesen_oran": 0.993,
+      "sira_sayisi": "",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y2/T1/DosyaKomisyonRaporunuVerdi/b9fb58c2-9265-4e60-8126-a983ec34b9d8.pdf"
+    },
+    "6101-turk-borclar-kanununun-yururlugu-ve-uygulama-sekli-hakkinda-kanun": {
+      "law_number": "6101",
+      "gerekce_sha256": "6280e2782a721f3f",
+      "genel_var": true,
+      "madde_sayisi": 10,
+      "eslesen_oran": 0.833,
+      "sira_sayisi": "",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y3/T1/DosyaKomisyonRaporunuVerdi/0dbba6e7-4c7c-48a9-8252-e3c6aab1e9f2.pdf"
+    },
+    "6103-turk-ticaret-kanununun-yururlugu-ve-uygulama-sekli-hakkinda-kanun": {
+      "law_number": "6103",
+      "gerekce_sha256": "225a6462de84476d",
+      "genel_var": true,
+      "madde_sayisi": 19,
+      "eslesen_oran": 0.432,
+      "sira_sayisi": "",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y2/T1/DosyaKomisyonRaporunuVerdi/8627142b-f516-4b5f-956b-f522c37f7443.pdf"
+    },
+    "6216-anayasa-mahkemesinin-kurulusu-ve-yargilama-usulleri-hakkinda-kanun": {
+      "law_number": "6216",
+      "gerekce_sha256": "ba9b6b8d503721a2",
+      "genel_var": true,
+      "madde_sayisi": 77,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "696",
+      "donem": "23",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D23/Y5/T1/DosyaKomisyonRaporunuVerdi/3ea5fa37-1bec-404e-9212-779e2ee28a83.pdf"
+    },
+    "6271-cumhurbaskani-secimi-kanunu": {
+      "law_number": "6271",
+      "gerekce_sha256": "fded6e09c2c8401e",
+      "genel_var": true,
+      "madde_sayisi": 24,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "24",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D24/Y2/T1/DosyaKomisyonRaporunuVerdi/36a6e048-75af-4b2f-b236-514749ffea8a.pdf"
+    },
+    "6331-is-sagligi-ve-guvenligi-kanunu": {
+      "law_number": "6331",
+      "gerekce_sha256": "2f61a1ca17d524ba",
+      "genel_var": true,
+      "madde_sayisi": 30,
+      "eslesen_oran": 0.769,
+      "sira_sayisi": "277",
+      "donem": "24",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d24/c023/tbmm24023120ss0277.pdf"
+    },
+    "634-kat-mulkiyeti-kanunu": {
+      "law_number": "634",
+      "gerekce_sha256": "da34fab7305e8d34",
+      "genel_var": false,
+      "madde_sayisi": 58,
+      "eslesen_oran": 0.763,
+      "sira_sayisi": "524",
+      "donem": "1",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d01/c036/mm__01036062ss0524.pdf"
+    },
+    "6356-sendikalar-ve-toplu-is-sozlesmesi-kanunu": {
+      "law_number": "6356",
+      "gerekce_sha256": "f05bd7b29cc90c87",
+      "genel_var": true,
+      "madde_sayisi": 83,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "24",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D24/Y2/T1/DosyaKomisyonRaporunuVerdi/7418f38c-76c3-4c23-9b3f-f007cc1d74a7.pdf"
+    },
+    "6458-yabancilar-ve-uluslararasi-koruma-kanunu": {
+      "law_number": "6458",
+      "gerekce_sha256": "b1a9f8d5e6bc61d6",
+      "genel_var": true,
+      "madde_sayisi": 98,
+      "eslesen_oran": 0.778,
+      "sira_sayisi": "310",
+      "donem": "24",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d24/c046/tbmm24046080ss0310.pdf"
+    },
+    "6502-tuketicinin-korunmasi-hakkinda-kanun": {
+      "law_number": "6502",
+      "gerekce_sha256": "20eebc9a88f78fe8",
+      "genel_var": true,
+      "madde_sayisi": 88,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "24",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D24/Y3/T1/DosyaKomisyonRaporunuVerdi/39d9de20-a44a-4c98-8e04-df863c3d37ba.pdf"
+    },
+    "657-devlet-memurlari-kanunu": {
+      "law_number": "657",
+      "gerekce_sha256": "05ca4150cc71dbef",
+      "genel_var": true,
+      "madde_sayisi": 232,
+      "eslesen_oran": 0.983,
+      "sira_sayisi": "977",
+      "donem": "1",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d01/c042/mm__01042129ss0977.pdf"
+    },
+    "6698-kisisel-verilerin-korunmasi-kanunu": {
+      "law_number": "6698",
+      "gerekce_sha256": "2d97135d16ca5879",
+      "genel_var": true,
+      "madde_sayisi": 33,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "26",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D26/Y1/T1/DosyaKomisyonRaporunuVerdi/8eb0033b-4c71-4f30-a072-0b1786a46a66.pdf"
+    },
+    "6706-cezai-konularda-uluslararasi-adli-is-birligi-kanunu": {
+      "law_number": "6706",
+      "gerekce_sha256": "39ed00f58a7a85b1",
+      "genel_var": true,
+      "madde_sayisi": 38,
+      "eslesen_oran": 1.0,
+      "sira_sayisi": "",
+      "donem": "26",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D26/Y1/T1/DosyaKomisyonRaporunuVerdi/fccd8076-1684-4790-b44d-2e0dadb6689f.pdf"
+    },
+    "6750-ticari-islemlerde-tasinir-rehni-kanunu": {
+      "law_number": "6750",
+      "gerekce_sha256": "0cd2b6c4125960e1",
+      "genel_var": true,
+      "madde_sayisi": 22,
+      "eslesen_oran": 1.048,
+      "sira_sayisi": "",
+      "donem": "26",
+      "kaynak_url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D26/Y1/T1/DosyaKomisyonRaporunuVerdi/fdda7247-2bd8-4ceb-8085-9d560a481f2c.pdf"
+    },
+    "7036-is-mahkemeleri-kanunu": {
+      "law_number": "7036",
+      "gerekce_sha256": "8ec6b02f6ec9b41e",
+      "genel_var": true,
+      "madde_sayisi": 13,
+      "eslesen_oran": 0.812,
+      "sira_sayisi": "491",
+      "donem": "26",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d26/c052/tbmm26052003ss0491.pdf"
+    },
+    "7201-tebligat-kanunu": {
+      "law_number": "7201",
+      "gerekce_sha256": "2152ea24658c3b10",
+      "genel_var": true,
+      "madde_sayisi": 0,
+      "eslesen_oran": 0.0,
+      "sira_sayisi": "129",
+      "donem": "11",
+      "kaynak_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d11/c006/tbmm11006015ss0129.pdf"
+    }
+  }
+}
